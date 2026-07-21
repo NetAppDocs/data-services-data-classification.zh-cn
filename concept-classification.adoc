@@ -21,6 +21,7 @@ IMPORTANT: 从 1.31 版开始，数据分类作为NetApp Console中的一项核�
 
 
 
+[[netapp-console]]
 == NetApp Console
 
 可以通过NetApp Console访问数据分类。
@@ -33,6 +34,7 @@ NetApp Console提供企业级跨本地和云环境的NetApp存储和数据服务
 
 
 
+[[features]]
 == 功能
 
 数据分类使用人工智能 (AI)、自然语言处理 (NLP) 和机器学习 (ML) 来理解其扫描的内容，以便提取实体并对内容进行相应的分类。这使得数据分类能够提供以下功能领域。
@@ -65,6 +67,7 @@ link:https://www.netapp.com/data-services/classification/["了解数据分类的
 
 
 
+[[supported-systems-and-data-sources]]
 == 支持的系统和数据源
 
 数据分类可以扫描和分析来自以下类型的系统和数据源的结构化和非结构化数据：
@@ -99,12 +102,14 @@ link:https://www.netapp.com/data-services/classification/["了解数据分类的
 
 
 
+[[cost]]
 == 成本
 
 数据分类可以免费使用。无需分类许可或付费订阅。
 
 
 
+[[infrastructure-costs]]
 === 基础设施成本
 
 * 在云中安装数据分类需要部署云实例，这会导致部署云的云提供商收取费用。看<<数据分类实例,为每个云提供商部署的实例类型>> 。如果您在本地系统上安装数据分类，则无需付费。
@@ -113,6 +118,7 @@ link:https://www.netapp.com/data-services/classification/["了解数据分类的
 
 
 
+[[data-transfer-costs]]
 === 数据传输成本
 
 数据传输成本取决于您的设置。如果数据分类实例和数据源位于同一可用区和区域，则没有数据传输成本。但是，如果数据源（例如Cloud Volumes ONTAP系统）位于不同的可用区或区域，那么您的云提供商将向您收取数据传输费用。请参阅以下链接以了解更多详细信息：
@@ -124,6 +130,7 @@ link:https://www.netapp.com/data-services/classification/["了解数据分类的
 
 
 
+[[the-data-classification-instance]]
 == 数据分类实例
 
 当您在云中部署数据分类时，控制台会将实例部署在与控制台代理相同的子网中。 https://docs.netapp.com/us-en/console-setup-admin/concept-connectors.html["了解有关控制台代理的更多信息。"^]
@@ -161,6 +168,7 @@ TIP: 实例应始终保持运行，因为数据分类会持续扫描数据。
 |===
 
 
+[[how-data-classification-scanning-works]]
 == 数据分类扫描的工作原理
 
 从高层次来看，数据分类扫描的工作原理如下：
@@ -186,6 +194,7 @@ NOTE: 数据分类不会对其可以扫描的数据量施加限制。每个控�
 
 
 
+[[mapping-and-full-scans]]
 == 映射和完整扫描
 
 您可以在数据分类中进行两种类型的扫描：
@@ -198,6 +207,7 @@ NOTE: 数据分类不会对其可以扫描的数据量施加限制。每个控�
 
 
 
+[[information-that-data-classification-categorizes]]
 == 数据分类所分类的信息
 
 数据分类收集、索引并分配以下数据的类别：
@@ -213,6 +223,7 @@ NOTE: 数据分类不会对其可以扫描的数据量施加限制。每个控�
 
 
 
+[[networking-overview]]
 == 网络概述
 
 数据分类可以在您选择的任何地方部署单个服务器或集群：在云端或本地。服务器通过标准协议连接到数据源，并在 Elasticsearch 集群中对结果进行索引，该集群也部署在同一服务器上。这使得能够支持多云、跨云、私有云和本地环境。

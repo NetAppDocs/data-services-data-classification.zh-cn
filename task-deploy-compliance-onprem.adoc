@@ -33,6 +33,7 @@ image:diagram_deploy_onprem_cloud_instance.png["所需控制台和网络组件�
 
 
 
+[[quick-start]]
 == 快速启动
 
 按照以下步骤快速开始，或者向下滚动到其余部分以获取完整详细信息。
@@ -57,6 +58,7 @@ image:diagram_deploy_onprem_cloud_instance.png["所需控制台和网络组件�
 
 
 
+[[create-a-console-agent]]
 == 创建控制台代理
 
 在安装和使用 Data Classification 之前，需要 Console 代理。在大多数情况下，在尝试激活 Data Classification 之前，您可能已经设置了 Console 代理。
@@ -81,6 +83,7 @@ image:diagram_deploy_onprem_cloud_instance.png["所需控制台和网络组件�
 
 
 
+[[prepare-the-linux-host-system]]
 == 准备 Linux 主机系统
 
 数据分类软件必须在满足特定操作系统要求、RAM 要求、软件要求等的主机上运行。  Linux 主机可以在您的网络中，也可以在云中。
@@ -204,6 +207,7 @@ NOTE: 安装后，数据分类主机系统的 IP 地址无法更改。
 
 
 
+[[enable-outbound-internet-access-from-data-classification]]
 == 启用数据分类的出站互联网访问
 
 数据分类需要出站互联网访问。如果您的虚拟或物理网络使用代理服务器进行互联网访问，请确保数据分类实例具有出站互联网访问权限以联系以下端点。
@@ -232,6 +236,7 @@ NOTE: 安装后，数据分类主机系统的 IP 地址无法更改。
 |===
 
 
+[[verify-that-all-required-ports-are-enabled]]
 == 验证所有必需的端口均已启用
 
 您必须确保所有必需的端口都已打开，以便控制台代理、数据分类、Active Directory 和数据源之间进行通信。
@@ -285,6 +290,7 @@ NFS 卷导出策略必须允许从数据分类实例进行访问。
 |===
 
 
+[[install-data-classification-on-the-linux-host]]
 == 在 Linux 主机上安装数据分类
 
 对于典型配置，您将在单个主机系统上安装该软件。<<典型配置的单主机安装,请参阅此处的步骤>> 。
@@ -300,6 +306,7 @@ NOTE: 当软件安装在本地时，数据分类当前无法扫描 S3 存储桶�
 
 
 
+[[single-host-installation-for-typical-configurations]]
 === 典型配置的单主机安装
 
 在单个本地主机上安装数据分类软件时，请查看要求并遵循以下步骤。
@@ -389,6 +396,7 @@ image:screenshot-deploy-classification.png["选择按钮以激活数据分类的
 
 
 
+[[next-steps]]
 == 下一步
 
 * link:task-scanning-overview.html["配置对数据源的扫描"]

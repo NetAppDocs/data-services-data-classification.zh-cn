@@ -4,6 +4,7 @@
 
 
 
+[[enhanced-scan-event-insights-in-the-audit-page]]
 === 审计页面中增强的扫描事件洞察
 
 审计页面现在支持对BlueXP classification的扫描事件的增强洞察。审计页面现在显示系统扫描的开始时间、系统状态以及任何问题。共享和系统的状态仅适用于映射扫描。
@@ -12,6 +13,7 @@
 
 
 
+[[support-for-rhel-9-6]]
 === 支持 RHEL 9.6
 
 此版本增加了对 Red Hat Enterprise Linux v9.6 的支持，用于手动本地安装BlueXP classification，包括暗站部署。

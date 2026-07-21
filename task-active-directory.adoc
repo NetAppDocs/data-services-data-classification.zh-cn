@@ -33,6 +33,7 @@ NOTE: 本地用户 SID 和来自未知域的 SID 不会转换为实际用户名�
 
 
 
+[[supported-data-sources]]
 == 支持的数据源
 
 Active Directory 与数据分类的集成可以识别来自以下数据源的数据：
@@ -45,6 +46,7 @@ Active Directory 与数据分类的集成可以识别来自以下数据源的数
 
 
 
+[[connect-to-your-active-directory-server]]
 == 连接到您的 Active Directory 服务器
 
 部署数据分类并激活数据源扫描后，您可以将数据分类与 Active Directory 集成。可以使用 DNS 服务器 IP 地址或 LDAP 服务器 IP 地址访问 Active Directory。
@@ -105,6 +107,7 @@ LDAP 服务器 IP 地址，或多个 IP 地址
 
 
 
+[[manage-your-active-directory-integration]]
 == 管理您的 Active Directory 集成
 
 如果需要修改 Active Directory 集成中的任何值，则必须在 Data Classification 中更新 Active Directory 配置。返回 Data Classification 中的 **Configuration** 菜单，然后切换到设置选项卡以进行更改。

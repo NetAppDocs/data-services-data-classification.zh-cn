@@ -4,6 +4,7 @@
 
 
 
+[[prioritize-classification-scans]]
 === 优先进行分类扫描
 
 数据分类支持优先处理映射和分类扫描以及仅映射扫描的功能，使您能够选择首先完成哪些扫描。在扫描开始期间和之前支持映射和分类扫描的优先级设置。如果选择在扫描正在进行时对扫描进行优先级排序，则会优先进行映射和分类扫描。
@@ -12,6 +13,7 @@
 
 
 
+[[support-for-canadian-personally-identifiable-information-pii-data-categories]]
 === 支持加拿大个人身份信息 (PII) 数据类别
 
 数据分类扫描识别加拿大 PII 数据类别。这些类别包括加拿大所有省份和地区的银行信息、护照号码、社会保险号码、驾驶执照号码和健康卡号码。
@@ -20,6 +22,7 @@
 
 
 
+[[custom-classification-preview]]
 === 自定义分类（预览）
 
 数据分类支持地图和分类扫描的自定义分类。通过自定义分类，您可以定制数据分类扫描，以使用正则表达式捕获特定于您的组织的数据。此功能目前处于预览状态。
@@ -28,18 +31,21 @@
 
 
 
+[[saved-searches-tab]]
 === 已保存的搜索标签
 
 **政策** 选项卡已重命名link:https://docs.netapp.com/us-en/data-services-data-classification/task-using-policies.html["**已保存的搜索**"]。功能没有改变。
 
 
 
+[[send-scan-events-to-the-audit-page]]
 === 将扫描事件发送到审核页面
 
 Data Classification 支持向 link:https://docs.netapp.com/us-en/console-setup-admin/task-monitor-cm-operations.html#audit-user-activity-from-the-bluexp-timeline["NetApp Console 审核页面"^] 发送分类事件（启动扫描时和扫描结束时）。
 
 
 
+[[security-updates]]
 === 安全更新
 
 * Keras 包已更新，缓解了漏洞（BDSA-2025-0107 和 BDSA-2025-1984）。
@@ -48,12 +54,14 @@ Data Classification 支持向 link:https://docs.netapp.com/us-en/console-setup-a
 
 
 
+[[performance-enhancements]]
 === 性能增强
 
 已经实施了代码增强，以减少 RAM 使用率并提高数据分类的整体性能。
 
 
 
+[[bug-fixes]]
 === 错误修复
 
 导致StorageGRID扫描失败、调查页面过滤选项无法加载以及无法下载大容量评估的数据发现评估的错误已得到修复。

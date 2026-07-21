@@ -4,6 +4,7 @@
 
 
 
+[[support-for-rhel-8-10]]
 === 支持 RHEL 8.10
 
 此版本除了支持以前支持的版本外，还提供对 Red Hat Enterprise Linux v8.10 的支持。这适用于BlueXP classification的任何手动本地安装，包括暗站部署。
@@ -14,6 +15,7 @@
 
 
 
+[[support-for-nfs-v4-1]]
 === 支持 NFS v4.1
 
 此版本除了支持以前支持的版本外，还提供对 NFS v4.1 的支持。

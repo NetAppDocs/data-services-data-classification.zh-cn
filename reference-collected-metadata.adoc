@@ -44,6 +44,7 @@ NetApp Data Classification 在扫描数据源和系统时收集元数据。大�
 ====
 
 
+[[last-accessed-time]]
 == 上次访问时间
 
 当 Data Classification 从文件共享中提取数据时，操作系统将其视为访问事件，并相应地更新"上次访问时间"。扫描后，Data Classification 会尝试将上次访问时间还原为原始时间戳。如果 Data Classification 在 CIFS 中没有写属性权限，或者在 NFS 中没有写权限，则系统无法将上次访问时间还原为原始时间戳。

@@ -22,6 +22,7 @@ summary: 通过 Data Classification，您可以通过识别陈旧数据、重复
 
 
 
+[[review-the-governance-dashboard]]
 == 查看治理仪表板
 
 治理仪表板提供信息，以便您可以提高效率并控制与存储在存储资源上的数据相关的成本。
@@ -38,6 +39,7 @@ image:screenshot_compliance_governance_dashboard.png["数据分类治理仪表�
 
 
 
+[[review-savings-opportunities]]
 === 审查节省机会
 
 _节省机会_组件显示您可以删除或分层到较便宜的对象存储的数据。 《节省机会》中的数据每 2 小时更新一次。您也可以手动更新数据。
@@ -57,6 +59,7 @@ NOTE: 如果您的任何数据源实现了数据分层，则可以在“陈旧�
 
 
 
+[[create-the-data-discovery-assessment-report]]
 == 创建数据发现评估报告
 
 数据发现评估报告对扫描环境进行了高级分析，以显示关注区域和潜在的补救步骤。结果基于数据的映射和分类。本报告的目标是提高您对数据集三个重要方面的认识：
@@ -94,6 +97,7 @@ image:screenshot-compliance-report-buttons.png["治理仪表板的屏幕截图�
 
 
 
+[[create-the-data-mapping-overview-report]]
 == 创建数据映射概览报告
 
 数据映射概览报告提供了存储在公司数据源中的数据的概览，以帮助您做出迁移、备份、安全和合规流程的决策。该报告总结了所有系统和数据源。它还为每个系统提供了分析。
@@ -128,6 +132,7 @@ image:screenshot-compliance-report-buttons.png["治理仪表板的屏幕截图�
 
 
 
+[[review-the-top-data-repositories-listed-by-data-sensitivity]]
 === 查看按数据敏感度列出的顶级数据存储库
 
 数据映射概览报告中的“按敏感度级别排列的顶级数据存储库”区域列出了包含最敏感项目的前四个数据存储库（系统和数据源）。每个系统的条形图分为：
@@ -146,6 +151,7 @@ image:screenshot-compliance-report-buttons.png["治理仪表板的屏幕截图�
 
 
 
+[[review-sensitive-data-and-wide-permissions]]
 === 审查敏感数据和广泛的权限
 
 治理仪表板的“敏感数据和广泛权限”区域显示包含敏感数据和具有广泛权限的文件的数量。该表显示以下类型的权限：
@@ -161,6 +167,7 @@ image:screenshot-compliance-report-buttons.png["治理仪表板的屏幕截图�
 
 
 
+[[review-data-listed-by-types-of-open-permissions]]
 === 查看按开放权限类型列出的数据
 
 数据映射概览报告的“打开权限”区域显示正在扫描的所有文件中每种权限的百分比。该图表显示以下类型的权限：
@@ -178,6 +185,7 @@ image:screenshot-compliance-report-buttons.png["治理仪表板的屏幕截图�
 
 
 
+[[review-the-age-and-size-of-data]]
 === 审查数据的年龄和大小
 
 您可以调查数据映射概览报告的“_Age_”和“_Size_”图表中的项目，看看是否有任何数据应该删除或分层到较便宜的对象存储。

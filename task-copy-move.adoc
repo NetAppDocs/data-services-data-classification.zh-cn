@@ -18,6 +18,7 @@ summary: 在调查仪表板中过滤数据后，您可以复制、移动和删�
 
 
 
+[[copy-files]]
 == 复制文件
 
 Data Classification 支持复制大小不超过 1 GB 的文件。您可以复制总共 1 TB 的数据或 500 万个文件，以先达到的限制为准。您可以将文件复制到 CIFS 共享或 NFS 目标。复制源文件时不会对源文件产生影响。
@@ -41,6 +42,7 @@ image:screenshot-copy-nfs.png["NFS 文件复制功能的屏幕截图"]
 
 
 
+[[move-files]]
 == 移动文件
 
 Data Classification 支持移动大小不超过 1 GB 的文件。您可以移动总共 1 TB 的数据或 500 万个文件，以先达到的限制为准。您可以将文件移动到 CIFS 或 NFS 目标。
@@ -69,6 +71,7 @@ image:screenshot-move-nfs.png["NFS 文件移动功能的屏幕截图"]
 
 
 
+[[delete-files]]
 == 删除文件
 
 在调查仪表板上筛选数据以发现节省空间和成本的机会时，您可以删除这些文件。仅非结构化文件支持删除文件。

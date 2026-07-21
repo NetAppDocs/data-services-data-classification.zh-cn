@@ -28,6 +28,7 @@ Swagger 文档中的 API 允许您搜索、聚合数据、跟踪扫描以及执�
 
 
 
+[[overview]]
 == 概述
 
 该 API 使您能够执行以下功能：
@@ -56,6 +57,7 @@ API 是安全的，它使用与 UI 相同的身份验证方法。您可以在lin
 
 
 
+[[accessing-the-swagger-api-reference]]
 == 访问 Swagger API 参考
 
 要进入 Swagger，您需要 Data Classification 实例的 IP 地址。对于云部署，您将使用公用 IP 地址。然后，您需要进入此端点：
@@ -64,6 +66,7 @@ API 是安全的，它使用与 UI 相同的身份验证方法。您可以在lin
 
 
 
+[[example-using-the-apis]]
 == 使用 API 的示例
 
 以下示例显示了复制文件的 API 调用。

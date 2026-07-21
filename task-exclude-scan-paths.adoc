@@ -21,6 +21,7 @@ NOTE: 默认情况下，数据分类扫描排除与卷中的源相同的卷快�
 
 
 
+[[supported-data-sources]]
 == 支持的数据源
 
 以下数据源中的 NFS 和 CIFS 共享支持从数据分类扫描中排除特定目录：
@@ -34,6 +35,7 @@ NOTE: 默认情况下，数据分类扫描排除与卷中的源相同的卷快�
 
 
 
+[[define-the-directories-to-exclude-from-scanning]]
 == 定义要排除在扫描之外的目录
 
 在将目录排除在分类扫描之外之前，您需要登录数据分类系统，以便可以编辑配置文件并运行脚本。了解如何link:reference-log-in-to-instance.html["登录数据分类系统"]取决于您是否在 Linux 机器上手动安装了该软件，或者是否在云中部署了该实例。
@@ -70,6 +72,7 @@ exclude:
 
 
 
+[[examples]]
 == 示例
 
 .配置1：
@@ -140,6 +143,7 @@ data_providers:
 
 
 
+[[escaping-special-characters-in-folder-names]]
 == 转义文件夹名称中的特殊字符
 
 如果您的文件夹名称包含以下特殊字符之一，并且您想要排除该文件夹中的数据进行扫描，则需要在文件夹名称前使用转义序列 \\。
@@ -153,6 +157,7 @@ data_providers:
 
 
 
+[[view-the-current-exclusion-list]]
 == 查看当前排除列表
 
 内容可能 `data_provider.yaml`配置文件与运行后实际提交的内容不同 `update_data_providers_from_config_file.sh`脚本。要查看已从数据分类扫描中排除的当前目录列表，请从“/opt/netapp/Datasense/tools/customer_configuration/data_providers”运行以下命令：

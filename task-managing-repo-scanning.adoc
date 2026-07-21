@@ -20,6 +20,7 @@ summary: 了解如何在NetApp Data Classification中修改系统的扫描设置
 
 
 
+[[view-the-scan-status-for-your-repositories]]
 == 查看存储库的扫描状态
 
 您可以查看NetApp Data Classification正在为每个系统和数据源扫描的各个存储库（卷、存储桶等）。您还可以看到有多少已被“映射”，有多少已被“分类”。分类需要更长的时间，因为所有数据都进行了完整的 AI 识别。
@@ -51,6 +52,7 @@ image:screenshot_compliance_repo_scan_settings.png["屏幕截图显示您的存�
 
 
 
+[[change-the-scan-type]]
 == 更改扫描类型
 
 您可以随时从配置页面开始或停止系统中的扫描。您还可以从仅映射扫描更改为完全扫描，反之亦然。
@@ -74,6 +76,7 @@ image:screenshot_compliance_config_button.png["显示如何选择系统配置按
 
 
 
+[[prioritize-scans]]
 == 优先扫描
 
 您可以优先处理最重要的仅映射扫描或完整扫描，以确保高优先级扫描首先完成。
@@ -90,6 +93,7 @@ image:screenshot_compliance_config_button.png["显示如何选择系统配置按
 
 
 
+[[stop-scanning-for-a-repository]]
 == 停止扫描存储库
 
 如果您不再需要监控存储库（例如卷）的合规性，则可以停止扫描它。您可以通过关闭扫描来实现此目的。当扫描关闭时，有关该卷的所有索引和信息都将从系统中删除，并且扫描数据的收费也将停止。
@@ -105,6 +109,7 @@ image:screenshot_compliance_config_button.png["显示如何选择系统配置按
 
 
 
+[[pause-and-resume-scanning-for-a-repository]]
 == 暂停并恢复存储库扫描
 
 您可以暂停扫描，以便 Data Classification 将来不会对存储库的更改或添加执行任何扫描。所有当前扫描结果仍可在 Data Classification 中访问。

@@ -21,6 +21,7 @@ NetApp Data Classification健康监视器仪表板提供实时监控和性能洞
 
 
 
+[[health-monitor-insights]]
 == 健康监测洞察
 
 健康监测仪表盘以四类信息呈现信息。
@@ -45,6 +46,7 @@ NetApp Data Classification健康监视器仪表板提供实时监控和性能洞
 
 
 
+[[access-the-health-monitor-dashboard]]
 == 访问健康监测仪表板
 
 . 在数据分类中，选择**配置**。

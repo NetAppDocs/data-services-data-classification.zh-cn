@@ -26,6 +26,7 @@ TIP: 对于本地 VMware vSphere 部署，Data Classification 支持简化的lin
 
 
 
+[[on-premises-installation-script]]
 == 本地安装脚本
 
 具有 Internet 访问权限的 Linux 主机上的安装和没有 Internet 访问权限的 Linux 主机上的本地安装都使用安装脚本。脚本首先检查系统和环境是否满足先决条件。如果满足先决条件，则开始安装。

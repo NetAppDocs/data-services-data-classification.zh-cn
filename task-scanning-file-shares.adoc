@@ -21,6 +21,7 @@ NOTE: 数据分类核心版本不支持扫描非NetApp文件共享的数据。
 
 
 
+[[prerequisites]]
 == 前提条件
 
 在启用数据分类之前，请查看以下先决条件，以确保您具有受支持的配置。
@@ -48,6 +49,7 @@ NOTE: 数据分类核心版本不支持扫描非NetApp文件共享的数据。
 
 
 
+[[create-a-file-shares-group]]
 == 创建文件共享组
 
 将文件共享添加到组时，必须使用格式 `<host_name>:/<share_path>`。
@@ -89,6 +91,7 @@ NOTE: 如果对于使用 Kerberos 身份验证的 CIFS 配置的扫描未成功�
 
 
 
+[[edit-a-file-shares-group]]
 == 编辑文件共享组
 
 创建文件共享组后，您可以编辑 CIFS 协议或添加和删除文件共享。
@@ -132,6 +135,7 @@ image:add-shares.png["添加共享模式的屏幕截图，显示了选择协议�
 
 
 
+[[track-the-scanning-progress]]
 == 跟踪扫描进度
 
 您可以跟踪初始扫描的进度。
@@ -143,6 +147,7 @@ image:add-shares.png["添加共享模式的屏幕截图，显示了选择协议�
 
 
 
+[[enable-and-disable-scans-on-volumes]]
 == 启用和禁用卷上的扫描
 
 您可以随时从配置页面开始或停止对任何系统的扫描。您还可以将扫描从仅映射扫描切换到映射和分类扫描，反之亦然。建议扫描系统中的所有卷。

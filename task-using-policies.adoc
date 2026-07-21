@@ -26,6 +26,7 @@ image:screenshot_compliance_highlights_tab.png["数据分类仪表板中“已�
 
 
 
+[[view-saved-queries-results-in-the-investigation-page]]
 == 在调查页面中查看已保存的查询结果
 
 要在调查页面中显示已保存查询的结果，请选择image:button-gallery-options.gif["更多按钮"]按钮进行特定搜索，然后选择*调查结果*。
@@ -34,6 +35,7 @@ image:screenshot_compliance_highlights_investigate.png["从“已保存的查询
 
 
 
+[[create-saved-queries-and-policies]]
 == 创建已保存的查询和策略
 
 您可以创建自己的自定义已保存查询，以提供特定于您组织的查询结果。返回符合搜索条件的所有文件和目录（共享和文件夹）的结果。
@@ -61,6 +63,7 @@ image:../media/screenshot_compliance_save_highlight2.png["显示如何配置已�
 
 
 
+[[edit-saved-queries-or-policies]]
 == 编辑已保存的查询或策略
 
 您可以修改已保存查询的名称和描述。您还可以将查询转换为策略，反之亦然。
@@ -81,6 +84,7 @@ image:screenshot-edit-search.png["显示编辑已保存查询的屏幕截图。"
 
 
 
+[[delete-saved-queries]]
 == 删除已保存的查询
 
 如果您不再需要任何自定义保存的查询或策略，可以将其删除。您不能删除默认保存的查询。
@@ -89,6 +93,7 @@ image:screenshot-edit-search.png["显示编辑已保存查询的屏幕截图。"
 
 
 
+[[default-queries]]
 == 默认查询
 
 数据分类提供以下系统定义的搜索查询：

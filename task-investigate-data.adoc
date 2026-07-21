@@ -21,6 +21,7 @@ NOTE: 要从调查页面获得见解，必须对数据源执行完整的分类�
 
 
 
+[[data-investigation-structure]]
 == 数据调查结构
 
 数据调查页面将数据分类到三个选项卡中：
@@ -32,6 +33,7 @@ NOTE: 要从调查页面获得见解，必须对数据源执行完整的分类�
 
 
 
+[[data-filters]]
 == 数据过滤器
 
 数据调查页面提供了许多过滤器来对您的数据进行分类，以便您可以找到所需的数据。您可以同时使用多个过滤器。
@@ -196,6 +198,7 @@ TIP: 过滤数据后，您可以link:task-copy-move.html["复制、移动和删�
 
 
 
+[[view-file-metadata]]
 == 查看文件元数据
 
 除了显示文件所在的系统和卷之外，元数据还显示更多信息，包括文件权限、文件所有者以及该文件是否有重复。如果您打算link:task-using-policies.html["创建已保存的查询"]因为您可以看到可用于过滤数据的所有信息。
@@ -213,6 +216,7 @@ image:screenshot_compliance_file_details.png["显示数据调查页面中文件�
 
 
 
+[[view-user-permissions-for-files-and-directories]]
 == 查看文件和目录的用户权限
 
 要查看有权访问文件或目录的所有用户或组的列表以及他们拥有的权限类型，请选择“查看所有权限”。此选项仅适用于 CIFS 共享中的数据。
@@ -237,6 +241,7 @@ TIP: 您可以展开该组的某个级别来查看属于该组的用户。
 
 
 
+[[check-for-duplicate-files-in-your-storage-systems]]
 == 检查存储系统中的重复文件
 
 您可以检查存储系统中是否存储了重复的文件。如果您想确定可以节省存储空间的区域，这将非常有用。确保具有特定权限或敏感信息的某些文件不会在存储系统中不必要地重复也是很好的。
@@ -276,6 +281,7 @@ TIP: 您可以使用此页面提供的“文件哈希”值并将其直接输入
 
 
 
+[[download-your-report]]
 == 下载您的报告
 
 您可以以 CSV 或 JSON 格式下载过滤结果。
@@ -293,6 +299,7 @@ NOTE: 您可以下载 CSV 文件的版本以在此浏览器中查看。此版本
 
 
 
+[[whats-included-in-the-downloadable-report]]
 === 可下载报告包含的内容
 
 *非结构化文件数据报告*包含有关您的文件的以下信息：
@@ -370,6 +377,7 @@ image:screenshot_compliance_investigation_report2.png["下载调查报告页面�
 
 
 
+[[create-a-saved-query-based-on-selected-filters]]
 == 根据选定的过滤器创建已保存的查询
 
 .步骤
@@ -398,6 +406,7 @@ TIP: 结果可能需要最多 15 分钟才会显示在“已保存的查询”�
 
 
 
+[[next-steps]]
 == 下一步
 
 * link:task-copy-move.html["从调查仪表板复制、移动和删除数据"]

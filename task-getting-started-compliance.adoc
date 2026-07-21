@@ -18,6 +18,7 @@ summary: 完成几个步骤即可开始使用NetApp Data Classification扫描您
 
 
 
+[[prerequisites]]
 == 前提条件
 
 在启用数据分类之前，请确保您具有受支持的配置。
@@ -28,6 +29,7 @@ summary: 完成几个步骤即可开始使用NetApp Data Classification扫描您
 
 
 
+[[verify-that-data-classification-has-access-to-volumes]]
 == 验证数据分类是否有权访问卷
 
 通过检查网络、安全组和导出策略，确保数据分类可以访问卷。您需要向数据分类提供 CIFS 凭据，以便它可以访问 CIFS 卷。
@@ -58,6 +60,7 @@ summary: 完成几个步骤即可开始使用NetApp Data Classification扫描您
 
 
 
+[[enable-or-disable-scans-on-volumes]]
 == 启用或禁用卷扫描
 
 您可以随时从配置页面开始或停止对任何系统的扫描。您还可以将扫描从仅映射扫描切换到映射和分类扫描，反之亦然。建议扫描系统中的所有卷。

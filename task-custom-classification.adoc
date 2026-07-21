@@ -21,6 +21,7 @@ NetApp Data Classification允许您创建自定义类别或个人标识符，以
 
 
 
+[[create-a-custom-personal-identifier]]
 == 创建自定义个人标识符
 
 数据分类功能允许您使用上下文关键字或正则表达式创建自定义个人标识符，以识别贵组织特有的数据。
@@ -63,6 +64,7 @@ image:screenshot-create-logic-regex.png["创建正则表达式对话框的屏幕
 
 
 
+[[create-a-custom-category]]
 == 创建自定义类别
 
 通过自定义类别，您可以对特定于您组织的数据进行分类。自定义类别是根据您上传的文本文件创建的，数据分类功能会根据这些文件创建一个人工智能模型，以识别其他文件中的类似信息。
@@ -99,6 +101,7 @@ Data Classification 显示数据训练的预计完成时间。..要更改文件�
 
 
 
+[[edit-a-custom-classifier]]
 == 编辑自定义分类器
 
 创建个人标识符后，您可以修改其逻辑。您无法更改个人标识符的类型或逻辑类型；例如，您无法将自定义类别更改为自定义个人标识符。您也不能将基于关键字的自定义标识符更改为基于正则表达式的自定义标识符。
@@ -113,6 +116,7 @@ Data Classification 显示数据训练的预计完成时间。..要更改文件�
 
 
 
+[[delete-a-custom-classifier]]
 == 删除自定义分类器
 
 . 在NetApp Data Classification中，选择“自定义分类”。
@@ -122,6 +126,7 @@ Data Classification 显示数据训练的预计完成时间。..要更改文件�
 
 
 
+[[next-steps]]
 == 下一步
 
 * xref:task-generating-compliance-reports.html[生成合规性报告]

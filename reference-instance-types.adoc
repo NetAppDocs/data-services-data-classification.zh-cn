@@ -20,6 +20,7 @@ NetApp Data Classification 软件必须在满足特定操作系统要求、RAM �
 
 
 
+[[aws-instance-types]]
 == AWS 实例类型
 
 [cols="20,30,25"]
@@ -34,6 +35,7 @@ NetApp Data Classification 软件必须在满足特定操作系统要求、RAM �
 |===
 
 
+[[azure-instance-types]]
 == Azure 实例类型
 
 [cols="20,30,25"]
@@ -48,6 +50,7 @@ NetApp Data Classification 软件必须在满足特定操作系统要求、RAM �
 |===
 
 
+[[gcp-instance-types]]
 == GCP 实例类型
 
 [cols="20,30,25"]

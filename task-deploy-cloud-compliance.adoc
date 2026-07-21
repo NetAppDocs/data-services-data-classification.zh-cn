@@ -20,6 +20,7 @@ summary: 完成几个步骤即可在云中部署NetApp Data Classification。  N
 
 
 
+[[quick-start]]
 == 快速启动
 
 按照以下步骤快速开始，或者向下滚动到其余部分以获取完整详细信息。
@@ -41,6 +42,7 @@ summary: 完成几个步骤即可在云中部署NetApp Data Classification。  N
 
 
 
+[[create-a-console-agent]]
 == 创建控制台代理
 
 如果您还没有 Console 代理，请在云提供商中创建 Console 代理。请参阅 https://docs.netapp.com/us-en/console-setup-admin/concept-install-options-aws.html["在 AWS 中创建控制台代理"^]或 https://docs.netapp.com/us-en/console-setup-admin/concept-install-options-azure.html["在 Azure 中创建控制台代理"^]，或 https://docs.netapp.com/us-en/console-setup-admin/concept-install-options-google.html["在 GCP 中创建控制台代理"^]。在大多数情况下，您可能在尝试激活 Data Classification 之前已经设置了 Console 代理，因为大多数 https://docs.netapp.com/us-en/console-setup-admin/task-install-connector-on-prem.html["控制台功能需要控制台代理"]，但在某些情况下您需要立即设置一个。
@@ -67,6 +69,7 @@ TIP: 数据分类不会对其可以扫描的数据量施加限制。每个控制
 
 
 
+[[government-region-support]]
 === 政府区域支持
 
 当控制台代理部署在政府区域（AWS GovCloud、Azure Gov 或 Azure DoD）时，支持数据分类。以这种方式部署时，数据分类具有以下限制：
@@ -75,6 +78,7 @@ link:https://docs.netapp.com/us-en/console-setup-admin/task-install-restricted-m
 
 
 
+[[prerequisites]]
 == 前提条件
 
 在云中部署数据分类之前，请查看以下先决条件，以确保您具有受支持的配置。当您在云中部署数据分类时，它与控制台代理位于同一子网中。
@@ -189,6 +193,7 @@ Azure 和 Azure 政府部署需要额外的入站和出站安全组规则。看 
 
 
 
+[[deploy-data-classification-in-the-cloud]]
 == 在云中部署数据分类
 
 按照以下步骤在云中部署数据分类实例。控制台代理将在云中部署实例，然后在该实例上安装数据分类软件。

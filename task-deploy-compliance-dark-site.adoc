@@ -25,6 +25,7 @@ TIP: 对于本地 VMware vSphere 部署，Data Classification 支持简化的lin
 
 
 
+[[supported-data-sources]]
 == 支持的数据源
 
 在安装专用模式（有时称为"离线"或"暗"站点）时，Data Classification 只能扫描来自本地站点的数据源的数据。此时，Data Classification 可以扫描以下*本地*数据源：
@@ -37,6 +38,7 @@ TIP: 对于本地 VMware vSphere 部署，Data Classification 支持简化的lin
 
 
 
+[[limitations]]
 == 限制
 
 大多数 Data Classification 功能在没有互联网访问权限的站点中部署时起作用。但是，某些需要访问互联网的功能不受支持，例如：
@@ -51,6 +53,7 @@ Console 代理和 Data Classification 都需要定期手动升级才能启用新
 
 
 
+[[quick-start]]
 == 快速启动
 
 按照以下步骤快速开始，或者向下滚动到其余部分以获取完整详细信息。
@@ -69,12 +72,14 @@ Console 代理和 Data Classification 都需要定期手动升级才能启用新
 
 
 
+[[install-the-console-agent]]
 == 安装 Console 代理
 
 如果您尚未在离线站点的 Linux 主机上以私有模式安装 Console 代理，请 https://docs.netapp.com/us-en/console-setup-admin/task-quick-start-private-mode.html["部署 Console 代理"^]。
 
 
 
+[[prepare-the-linux-host-system]]
 == 准备 Linux 主机系统
 
 Data Classification 软件必须在满足特定操作系统要求、RAM 要求、软件要求等的主机上运行。
@@ -185,7 +190,11 @@ firewall-cmd --reload
 TIP: 安装后，数据分类主机系统的 IP 地址无法更改。
 
 
+NOTE: Data Classification 安装程序保留 UID 4321 和 GID 4321。在开始安装之前，请确保主机上未使用 UID 4321 和 GID 4321。如果它们正在使用中，安装将失败，并显示"invalid user"错误消息。
 
+
+
+[[verify-console-and-data-classification-prerequisites]]
 == 验证 Console 和数据分类的先决条件
 
 在部署 Data Classification 之前，请查看以下先决条件，以确保您具有受支持的配置。
@@ -200,6 +209,7 @@ Data Classification 实例使用专用 IP 地址来确保其他人无法访问�
 
 
 
+[[verify-that-all-required-ports-are-enabled]]
 == 验证所有必需的端口均已启用
 
 您必须确保所有必需的端口都已打开，以便控制台代理、数据分类、Active Directory 和数据源之间进行通信。
@@ -263,6 +273,7 @@ NFS 卷导出策略必须允许从数据分类实例进行访问。
 |===
 
 
+[[install-data-classification-on-the-on-premises-linux-host]]
 == 在本地 Linux 主机上安装数据分类
 
 对于典型配置，您将在单个主机系统上安装该软件。
@@ -346,6 +357,7 @@ image:screenshot-deploy-classification.png["选择按钮以激活数据分类的
 
 
 
+[[upgrade-data-classification-software]]
 == 升级 Data Classification 软件
 
 由于 Data Classification 软件会定期更新新功能，因此您应该定期检查新版本，以确保您使用的是最新的软件和功能。您需要手动升级 Data Classification 软件，因为没有互联网连接以自动执行升级。
@@ -394,6 +406,7 @@ start_darksite_upgrade.sh
 
 
 
+[[next-steps]]
 == 下一步
 
 * link:task-scanning-overview.html["配置对数据源的扫描"]

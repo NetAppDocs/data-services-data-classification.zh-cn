@@ -20,6 +20,7 @@ NetApp Data Classification 支持使用 VMware Open Virtual Appliance (OVA) 进�
 
 
 
+[[prerequisites]]
 == 前提条件
 
 在使用 OVA 文件安装 NetApp Data Classification 之前，必须具有：
@@ -33,6 +34,7 @@ NetApp Data Classification 支持使用 VMware Open Virtual Appliance (OVA) 进�
 
 
 
+[[deploy-the-ova-in-vmware-vsphere]]
 == 在 VMware vSphere 中部署 OVA
 
 . 从 link:https://mysupport.netapp.com/site/products/all/details/cloud-data-sense/downloads-tab/["NetApp 支持站点"^] 下载 OVA 文件。选择适合您环境的 OVA 设备：
@@ -73,6 +75,7 @@ NOTE: 密码用于 root 访问、SSH 访问和系统管理。请安全存储密�
 
 
 
+[[install-data-classification]]
 == 安装 Data Classification
 
 . 从 link:https://mysupport.netapp.com/site/products/all/details/cloud-data-sense/downloads-tab/["NetApp 支持站点"^] 下载 Data Classification 软件。
@@ -92,6 +95,7 @@ image:screenshot-deploy-classification.png["选择按钮以激活数据分类的
 
 
 
+[[next-steps]]
 == 下一步
 
 * link:task-scanning-overview.html["配置对数据源的扫描"]

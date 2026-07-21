@@ -38,6 +38,7 @@ NetApp Data Classification提供报告，您可以使用这些报告更好地了
 
 
 
+[[select-the-systems-for-reports]]
 == 选择报告系统
 
 您可以过滤数据分类合规性仪表板的内容，以查看所有系统和数据库的合规性数据，或仅查看特定系统的合规性数据。
@@ -55,6 +56,7 @@ image:screenshot-report-filter.png["屏幕显示系统过滤。"]
 
 
 
+[[data-subject-access-request-report]]
 == 数据主体访问请求报告
 
 欧洲 GDPR 等隐私法规赋予数据主体（例如客户或员工）访问其个人数据的权利。当数据主体请求此信息时，这被称为 DSAR（数据主体访问请求）。各组织必须“毫不拖延”地回应这些请求，最迟不得超过收到请求后的一个月。
@@ -104,6 +106,7 @@ NOTE: 搜索数据主体的姓名时支持英语、德语、日语和西班牙�
 
 
 
+[[health-insurance-portability-and-accountability-act-hipaa-report]]
 == 健康保险流通与责任法案（HIPAA）报告
 
 健康保险流通与责任法案 (HIPAA) 报告可以帮助您识别包含健康信息的文件。它旨在帮助您的组织遵守 HIPAA 数据隐私法的要求。数据分类寻找的信息包括：
@@ -141,6 +144,7 @@ image:screenshot-report-options.png["合规性页面中的报告选项的屏幕�
 
 
 
+[[payment-card-industry-data-security-standard-pci-dss-report]]
 == 支付卡行业数据安全标准 (PCI DSS) 报告
 
 支付卡行业数据安全标准 (PCI DSS) 报告可以帮助您识别信用卡信息在文件中的分布。
@@ -171,6 +175,7 @@ image:screenshot-report-options.png["合规性页面中的报告选项的屏幕�
 
 
 
+[[privacy-risk-assessment-report]]
 == 隐私风险评估报告
 
 隐私风险评估报告概述了您组织的隐私风险状况，这是 GDPR 和 CCPA 等隐私法规所要求的。

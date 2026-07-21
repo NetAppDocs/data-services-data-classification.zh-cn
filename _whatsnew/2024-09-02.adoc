@@ -4,6 +4,7 @@
 
 
 
+[[scan-storagegrid-data]]
 === 扫描StorageGRID数据
 
 BlueXP classification支持扫描StorageGRID中的数据。

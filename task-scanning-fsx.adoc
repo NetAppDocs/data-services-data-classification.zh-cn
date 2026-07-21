@@ -18,6 +18,7 @@ summary: 完成几个步骤即可开始使用NetApp Data Classification扫描Ama
 
 
 
+[[before-you-begin]]
 == 开始之前
 
 * 您需要 AWS 中一个活动的控制台代理来部署和管理数据分类。
@@ -41,6 +42,7 @@ https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/using-eni.html["AWS 弹性�
 
 
 
+[[deploy-the-data-classification-instance]]
 == 部署数据分类实例
 
 link:task-deploy-cloud-compliance.html["部署数据分类"^]如果尚未部署实例。
@@ -53,6 +55,7 @@ link:task-deploy-cloud-compliance.html["部署数据分类"^]如果尚未部署�
 
 
 
+[[enable-data-classification-in-your-systems]]
 == 在您的系统中启用数据分类
 
 您可以为 FSx for ONTAP卷启用数据分类。
@@ -82,6 +85,7 @@ Data Classification 开始扫描您在系统中选择的卷。Data Classificatio
 ====
 
 
+[[verify-that-data-classification-has-access-to-volumes]]
 == 验证数据分类是否有权访问卷
 
 通过检查网络、安全组和导出策略，确保数据分类可以访问卷。
@@ -116,6 +120,7 @@ NOTE: 对于 FSx for ONTAP，数据分类只能扫描与控制台位于同一区
 
 
 
+[[enable-and-disable-scans-on-volumes]]
 == 启用和禁用卷上的扫描
 
 您可以随时从配置页面开始或停止对任何系统的扫描。您还可以将扫描从仅映射扫描切换到映射和分类扫描，反之亦然。建议扫描系统中的所有卷。
@@ -140,6 +145,7 @@ image:screenshot_volume_compliance_selection.png["配置页面的屏幕截图，
 
 
 
+[[scan-data-protection-volumes]]
 == 扫描数据保护卷
 
 默认情况下，不会扫描数据保护 (DP) 卷，因为它们未暴露在外部，并且数据分类无法访问它们。这些是来自 FSx for ONTAP文件系统的SnapMirror操作的目标卷。

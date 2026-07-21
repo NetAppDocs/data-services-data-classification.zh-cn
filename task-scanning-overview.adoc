@@ -22,6 +22,7 @@ NetApp Data Classification 会扫描您选择的存储库中的数据（卷、�
 
 
 
+[[understand-scan-types]]
 == 了解扫描类型
 
 您可以在数据分类中进行两种类型的扫描：

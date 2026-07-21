@@ -18,12 +18,14 @@ summary: 完成几个步骤即可开始使用NetApp Data Classification扫描数
 
 
 
+[[review-prerequisites]]
 == 审查先决条件
 
 在启用数据分类之前，请查看以下先决条件，以确保您具有受支持的配置。
 
 
 
+[[supported-databases]]
 === 支持的数据库
 
 数据分类可以扫描以下数据库中的模式：
@@ -42,6 +44,7 @@ CAUTION: 数据库中必须启用统计信息收集功能。
 
 
 
+[[database-requirements]]
 === 数据库要求
 
 任何与数据分类实例连接的数据库都可以被扫描，无论它托管在何处。您只需要以下信息即可连接到数据库：
@@ -60,6 +63,7 @@ NOTE: 对于 MongoDB，需要只读管理员角色。
 
 
 
+[[deploy-the-data-classification-instance]]
 == 部署数据分类实例
 
 如果尚未部署实例，则部署数据分类。
@@ -70,6 +74,7 @@ NOTE: 对于 MongoDB，需要只读管理员角色。
 
 
 
+[[add-the-database-server]]
 == 添加数据库服务器
 
 添加架构所在的数据库服务器。
@@ -94,6 +99,7 @@ image:screenshot_compliance_add_db_server_dialog.png["添加数据库服务器�
 
 
 
+[[enable-and-disable-scans-on-database-schemas]]
 == 启用和禁用数据库模式扫描
 
 您可以随时停止或开始对您的模式进行全面扫描。

@@ -20,6 +20,7 @@ summary: 您可以卸载数据分类软件来解决问题或从主机中永久�
 
 
 
+[[uninstall-data-classification-from-a-cloud-provider]]
 == 从云提供商处卸载数据分类
 
 . 从数据分类中，选择**配置**。
@@ -32,6 +33,7 @@ summary: 您可以卸载数据分类软件来解决问题或从主机中永久�
 
 
 
+[[uninstall-data-classification-from-an-on-premises-deployment]]
 == 从本地部署中卸载数据分类
 
 . 从数据分类中，选择**配置**。
