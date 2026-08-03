@@ -386,7 +386,6 @@
   <block id="7495d9f71402d3b1d20f08bd19ac6562" category="inline-link-macro">API 文档</block>
   <block id="c60d8912991913ddd6b9f743a592511c" category="paragraph">是的，数据分类有一个 REST API，用于支持控制台核心平台一部分的数据分类版本中的功能。看<block ref="66d6eeee3cdd1145e7194200ace05e36" category="inline-link-macro-rx"></block> 。</block>
   <block id="ca3545f9022d57ae33eb493cb41afd19" category="section-title">数据分类是否可以通过云市场获得？</block>
-  <block id="0692a00bf8c746154454f1ab43fbb4c8" category="paragraph">数据分类是NetApp Console核心功能的一部分，因此您不需要使用此服务的市场。</block>
   <block id="25534560556ecfce50508e26175329db" category="section-title">数据分类扫描和分析</block>
   <block id="24a4132768e6098eec85404390afef8c" category="paragraph">以下问题与数据分类扫描性能和分析有关。</block>
   <block id="5f92862e4bdeced1587c5a6862cbfac3" category="section-title">数据分类多久扫描一次我的数据？</block>
@@ -2858,4 +2857,7 @@
   <block id="48d7af530cc27d49af5ade8fe42c3203" category="list-text">Data Classification 无法从 7-Mode 系统中提取权限或"上次访问时间"。</block>
   <block id="d286f8a3091b047a9ce2123e0d54cc64" category="admonition">系统概述页面具有默认情况下禁用的 *Scan without write permissions* 选项。如果 Data Classification 没有相应的权限，它将不会扫描文件，因为 Data Classification 无法将"上次访问时间"还原为原始时间戳。+ 您可以使用 *Scan without write permissions* 选项覆盖此设置。要了解有关此选项的详细信息，请参阅 <block ref="475bb2fa4f19f7292416b967e8d92ecb" category="inline-link-macro-rx"></block>。</block>
   <block id="308857218552b597ea9cae644ef5a86a" category="admonition">Data Classification 安装程序保留 UID 4321 和 GID 4321。在开始安装之前，请确保主机上未使用 UID 4321 和 GID 4321。如果它们正在使用中，安装将失败，并显示"invalid user"错误消息。</block>
+  <block id="7a6e24dc300a73a85d44ed828d28c3db" category="paragraph">数据分类是 NetApp Console 核心功能的一部分。您无需从云市场部署数据分类。</block>
+  <block id="e99dacbe5fb8f13a88a038ccac0ae040" category="section-title">如果我在扫描期间重新启动虚拟机，会对扫描产生什么影响？</block>
+  <block id="c11dddbf642df4798f94fb3c97c30774" category="paragraph">扫描将持续进行。如果在扫描运行时重新启动 VM，则在 VM 成功重新启动后，扫描将从中断的位置恢复。</block>
 </blocks>
