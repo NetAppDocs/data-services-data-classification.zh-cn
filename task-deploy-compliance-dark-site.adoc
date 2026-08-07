@@ -276,7 +276,7 @@ NFS 卷导出策略必须允许从数据分类实例进行访问。
 [[install-data-classification-on-the-on-premises-linux-host]]
 == 在本地 Linux 主机上安装数据分类
 
-对于典型配置，您将在单个主机系统上安装该软件。
+在大多数情况下，您可以在单主机系统上安装数据分类。这不是与控制台代理相同的虚拟机主机。
 
 image:diagram_deploy_onprem_single_host_no_internet.png["显示在没有互联网访问的情况下使用本地部署的单个 Data Classification 实例时可以扫描的数据源的位置的图表。"]
 

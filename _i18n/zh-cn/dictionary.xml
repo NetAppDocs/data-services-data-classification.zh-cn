@@ -1160,7 +1160,6 @@
   <block id="196004c131c20b6770256be1148132f8" category="list-text">服务器的用户名和密码</block>
   <block id="c5a32a433a4a6a349b1c917b51959e47" category="section-title">在 Linux 主机上安装数据分类</block>
   <block id="92aadc02d249003db0a3c659eb74f06b" category="inline-xref">请参阅此处的步骤</block>
-  <block id="cdcaeff13fccb06b7b310f6f966ada4f" category="paragraph">对于典型配置，您将在单个主机系统上安装该软件。<block ref="b071f364f4daf7049825f5b1c726d17b" category="inline-xref-macro-rx"></block> 。</block>
   <block id="31e7f243ce8de6b2655624e7d7969f44" category="inline-image-macro">该图表显示了使用本地部署且可访问互联网的单个数据分类实例时可以扫描的数据源的位置。</block>
   <block id="ab0e7b32181d9f9a6ee2bf396f53d64b" category="paragraph"><block ref="ab0e7b32181d9f9a6ee2bf396f53d64b" category="inline-image-macro-rx" type="image"></block></block>
   <block id="ab6f827b404fc74a3d59a176e44dce54" category="inline-xref">准备 Linux 主机系统</block>
@@ -2494,7 +2493,6 @@
   <block id="d5ab8dc7ef67ca92e41d730982c5c602" category="cell">9000</block>
   <block id="2c68446a47623409683fed996b7df333" category="cell">Ubuntu 服务器内部流程所需。</block>
   <block id="ab911b02f3c83f7b8747e04d52424221" category="section-title">在本地 Linux 主机上安装数据分类</block>
-  <block id="ce9b3c0997395cdac24ac84544289f19" category="paragraph">对于典型配置，您将在单个主机系统上安装该软件。</block>
   <block id="946fda64b6781af330daa1fb854c8c52" category="paragraph">在脱机环境中的单个本地主机上安装 Data Classification 软件时，请执行以下步骤。</block>
   <block id="fc33df80766251e78dbe2beb48ec9528" category="list-text">请确认已安装两个必备软件包（Docker Engine 或 Podman 和 Python 3）。</block>
   <block id="0986e42aa866cf4296d7c23872a54555" category="list-text">确认您的离线环境符合要求的 <block ref="f3782c1c0d192695b13bd06d4ac05496" category="inline-xref-macro-rx"></block>。</block>
@@ -2862,4 +2860,6 @@
   <block id="4c9398ce1129f1601e4d55b176ae4cd8" category="inline-link-macro">手动为其排定优先级</block>
   <block id="b053d0df91aae10a4ef1dd644b52ec10" category="paragraph">初始扫描后，Data Classification 会以循环方式持续扫描您的数据，以检测增量更改。扫描每天自动进行。Data Classification 分六批进行扫描；您可以暂停扫描或<block ref="eb2a9ee088a42a6c145bd3fba80d3402" category="inline-link-macro-rx"></block>。</block>
   <block id="65f7cd44708007c7eaad8b5c146ed3dc" category="admonition">执行仅地图扫描有助于了解数据概况。通过此高级概览，您可以决定要对哪些数据源进行全面扫描。</block>
+  <block id="054d46968a7383743285f7a0e8b6508c" category="paragraph">在大多数情况下，您可以在单主机系统上安装数据分类。这不是与控制台代理相同的虚拟机主机。</block>
+  <block id="ad54f23b3db54b6c128eb84641ffe234" category="paragraph">在大多数情况下，您可以在单主机系统上安装数据分类。这不是与控制台代理相同的 VM 主机。<block ref="b071f364f4daf7049825f5b1c726d17b" category="inline-xref-macro-rx"></block>。</block>
 </blocks>
