@@ -2802,7 +2802,6 @@
   <block id="5b727e9ed04fc43b0f4e0f294915a248" category="section-title">了解扫描类型</block>
   <block id="486c832e76fd0638886898fc9c62ff69" category="list-text">**仅映射扫描**仅提供数据的高级概览，并在所选数据源上执行。仅映射扫描比完整扫描花费的时间更少，因为它们不访问文件以查看内部数据。</block>
   <block id="71ebf849818df3526b1f19c48d22ee23" category="list-text">**完整扫描**可对您的数据进行深度扫描。完整扫描包括映射扫描和文件内数据的分类。</block>
-  <block id="81f9f5fbbc14757a16be8eb963cfb5bb" category="admonition">执行仅映射扫描有助于获得数据概览并精确定位要执行完整扫描的特定区域。</block>
   <block id="8666915a830702ebb197dde305a34dc5" category="paragraph">查看表格，了解仅地图扫描和完整扫描中显示的信息。</block>
   <block id="4cc971a27d1b8959788abcd1eab8e72b" category="cell">完全扫描</block>
   <block id="7f138c4c12db7bfc5e7b57acbcffe2d2" category="cell">仅地图扫描</block>
@@ -2860,4 +2859,7 @@
   <block id="7a6e24dc300a73a85d44ed828d28c3db" category="paragraph">数据分类是 NetApp Console 核心功能的一部分。您无需从云市场部署数据分类。</block>
   <block id="e99dacbe5fb8f13a88a038ccac0ae040" category="section-title">如果我在扫描期间重新启动虚拟机，会对扫描产生什么影响？</block>
   <block id="c11dddbf642df4798f94fb3c97c30774" category="paragraph">扫描将持续进行。如果在扫描运行时重新启动 VM，则在 VM 成功重新启动后，扫描将从中断的位置恢复。</block>
+  <block id="4c9398ce1129f1601e4d55b176ae4cd8" category="inline-link-macro">手动为其排定优先级</block>
+  <block id="b053d0df91aae10a4ef1dd644b52ec10" category="paragraph">初始扫描后，Data Classification 会以循环方式持续扫描您的数据，以检测增量更改。扫描每天自动进行。Data Classification 分六批进行扫描；您可以暂停扫描或<block ref="eb2a9ee088a42a6c145bd3fba80d3402" category="inline-link-macro-rx"></block>。</block>
+  <block id="65f7cd44708007c7eaad8b5c146ed3dc" category="admonition">执行仅地图扫描有助于了解数据概况。通过此高级概览，您可以决定要对哪些数据源进行全面扫描。</block>
 </blocks>
