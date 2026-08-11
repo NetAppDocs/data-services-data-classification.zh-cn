@@ -82,6 +82,8 @@ NOTE: 密码用于 root 访问、SSH 访问和系统管理。请安全存储密�
 +
 选择名为 *DATASENSE-INSTALLER-<version>.tar.gz* 的文件。
 
+. 将安装程序文件复制到虚拟机主机： `tar -xzf DATASENSE-INSTALLER-<version>.tar.gz`。
+. 在主机上解压缩安装程序文件。
 . 在控制台中，选择*治理>分类*。
 . 选择 *Deploy Classification*。
 +

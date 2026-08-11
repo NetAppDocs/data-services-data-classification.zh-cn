@@ -2765,15 +2765,10 @@
   <block id="940bf53ea930a1f49efdf8612450ae71" category="paragraph">您可以随时从配置页面开始或停止系统中的扫描。您还可以从仅映射扫描更改为完全扫描，反之亦然。</block>
   <block id="5bc17c894fad3cdf1bb9e5fac8a05180" category="admonition">仅映射扫描不适用于数据库。启用数据库扫描时，该扫描必须是全扫描。</block>
   <block id="037776b181a112abfd49de7a866dc805" category="list-text">要更改系统中所有资产的扫描类型，请选择该系统的操作菜单，然后更改为所需的扫描类型。例如，要将文件共享组的扫描从仅映射更改为完整，请选择 *Scan all shares: full scan*。</block>
-  <block id="46064a9877da6bfa4380744d6db1acce" category="paragraph">要更改单个存储桶、共享或卷的扫描类型，请选择系统的 **管理** 按钮。</block>
-  <block id="dba31310f2f7258e817e0d9fd2e721b0" category="paragraph">在单个系统配置中，选择要修改的资源。选择 *Scan type*，然后更改为所需的扫描类型。</block>
   <block id="f02b5e4f3032639c619ae6781449a3a3" category="paragraph">您可以优先处理最重要的仅映射扫描或完整扫描，以确保高优先级扫描首先完成。</block>
-  <block id="c8c6bb7cba8332ae7fc5445397cef54e" category="list-text">找到要修改扫描的系统，然后选择 *管理*。</block>
-  <block id="7a6865f1d84cffa710d26db8ec40939a" category="list-text">查找要优先处理的资源。选择操作菜单 <block ref="2f43b42fd833d1e77420a8dae7419000" prefix=" " category="inline-code"></block> 选项，然后选择 *优先扫描*。</block>
   <block id="8af77770cd7de8b2ede4039a459ba79b" category="list-text">为系统选择 *管理* 按钮。</block>
   <block id="700c3fc14a06a93f4a0f4fd3e14e778c" category="list-text">在系统概述中，选择扫描类型列。将扫描类型设置为 *Off*。</block>
   <block id="5180d0324f8e278f28f5cb5f57d73022" category="paragraph">您可以暂停扫描，以便 Data Classification 将来不会对存储库的更改或添加执行任何扫描。所有当前扫描结果仍可在 Data Classification 中访问。</block>
-  <block id="1da19acf6a744b5b114c182f4f38a0fe" category="list-text">确定要暂停的资源。对于每个资源，请选择操作菜单 <block ref="2f43b42fd833d1e77420a8dae7419000" prefix=" " category="inline-code"></block> 选项，然后选择 *暂停扫描*。</block>
   <block id="4b3336b6ea1c6732cab4f187bbd9a727" category="paragraph">如果要恢复扫描，请重复该过程，然后选择 *Resume scan*。</block>
   <block id="e5cfb76a40ac59186a4df3570a25b9f9" category="list-text">在"配置"页面中找到 Google Cloud NetApp Volumes 系统。</block>
   <block id="334ddcf38a7f7b340edbbfc0330759a9" category="list-text">确定要如何扫描卷。<block ref="323939a2597e9b17834689d82c0946fb" category="inline-link-macro-rx"></block>。</block>
@@ -2862,4 +2857,17 @@
   <block id="65f7cd44708007c7eaad8b5c146ed3dc" category="admonition">执行仅地图扫描有助于了解数据概况。通过此高级概览，您可以决定要对哪些数据源进行全面扫描。</block>
   <block id="054d46968a7383743285f7a0e8b6508c" category="paragraph">在大多数情况下，您可以在单主机系统上安装数据分类。这不是与控制台代理相同的虚拟机主机。</block>
   <block id="ad54f23b3db54b6c128eb84641ffe234" category="paragraph">在大多数情况下，您可以在单主机系统上安装数据分类。这不是与控制台代理相同的 VM 主机。<block ref="b071f364f4daf7049825f5b1c726d17b" category="inline-xref-macro-rx"></block>。</block>
+  <block id="a03ddc03cf03c3c53151794c95579535" category="doc">活动扫描选项卡可增强扫描管理</block>
+  <block id="a0cea6bf19dc575d443135e2757e9433" category="paragraph">数据分类现在在配置菜单中提供了 *Active scans* 选项卡，为管理扫描提供了增强的体验。Active scans 选项卡提供了您已激活扫描的所有卷的概述，并提供熟悉的筛选器以对资源进行排序。该选项卡还提供了一个集中位置，用于确定扫描优先级、暂停扫描和查看错误。</block>
+  <block id="3a5a93243a84be3819139aaa12091950" category="inline-link-macro">管理扫描</block>
+  <block id="4654bf4010ded28801b1ead2622546bd" category="paragraph">有关详细信息，请参见 <block ref="baaf78fc7ed88d18ef7a900963d01435" category="inline-link-macro-rx"></block>。</block>
+  <block id="05db99f9bf3fa30a45391861bf68ea89" category="list-text">将安装程序文件复制到虚拟机主机：<block ref="074de13e1cbe978eb55769428ed6d266" prefix=" " category="inline-code"></block>。</block>
+  <block id="113d759ea479c7065aec91bafa8eea6a" category="list-text">在主机上解压缩安装程序文件。</block>
+  <block id="a7ddf9b71123a47ee9a5c6dbd14045c6" category="list-text">要更改单个存储桶、共享或卷的扫描类型，请选择 **Active scans** 选项卡。应用相应的筛选器以标识要修改的资源。</block>
+  <block id="32ac8127b347019da93e705c38cb8c41" category="paragraph">在扫描类型列中，选择指定资源并将其更改为**仅映射**或**完全扫描**。</block>
+  <block id="26a9735f63e866a3d0de3e4e266e7af8" category="list-text">选择**Active scans**选项卡。</block>
+  <block id="ac4eb5f5328036e2cd4e3dbfa971e175" category="list-text">（可选）应用适当的筛选器以标识要修改的资源。查找要优先处理的资源。选择操作菜单<block ref="2f43b42fd833d1e77420a8dae7419000" prefix=" " category="inline-code"></block>选项，然后选择*优先扫描*。</block>
+  <block id="687c102bfd5cd4e0df7368ee54670aa2" category="list-text">（可选）应用适当的筛选器以标识要修改的资源。确定要暂停的资源。对于每个资源，选择操作菜单<block ref="2f43b42fd833d1e77420a8dae7419000" prefix=" " category="inline-code"></block>选项，然后选择*暂停扫描*。</block>
+  <block id="6ffc226d668d783acc3c710ae22bd61d" category="section-title">2026年8月10日</block>
+  <block id="05ad566aec59d2434a4789dad053f408" category="paragraph">*版本 1.56*</block>
 </blocks>
