@@ -2432,7 +2432,6 @@
   <block id="a19fda4781709630dbfb543922e4d612" category="paragraph">过期数据可以根据其上次访问时间或上次修改时间来定义。时间段选择范围从 6 个月前到 10 年前。</block>
   <block id="24ece81002d5816b98626cc57ced872d" category="paragraph">默认情况下，如果数据上次修改时间距今已有三年，则该数据被视为过期数据。</block>
   <block id="c3d635823e7267511f7a0ba59b131053" category="list-title">定义过期数据</block>
-  <block id="41c8212e8259ff083fe9cdf357f8a4a6" category="list-text">在勒索软件恢复能力中，选择**配置**。</block>
   <block id="656961d589e5ba765f1a77e91cdda2d0" category="list-text">选择过期数据定义的时间段。</block>
   <block id="8d5311b8775f8a9ea8945d76095bb698" category="list-text">选择**保存**。</block>
   <block id="38fc1b337c0ea26463916fc2913205c1" category="paragraph"><block ref="38fc1b337c0ea26463916fc2913205c1" category="inline-image-macro-rx" type="image"></block></block>
@@ -2552,7 +2551,6 @@
   <block id="b231d70c2e9c026262bda45de2cf8e61" category="doc">登录到 NetApp Data Classification</block>
   <block id="f214292b356953b67175bbd37992066d" category="summary">在调查仪表板中过滤数据后，您可以复制、移动和删除非结构化数据。</block>
   <block id="645af234aa1818d98e8bb6c780fb0e42" category="doc">使用 NetApp Data Classification 复制、移动和删除文件</block>
-  <block id="4c6b11e5b29f298bdccac50248f21007" category="paragraph">除了提供有关治理和节省机会的见解外，NetApp Data Classification 还使您能够从其 Investigation 仪表板对文件执行操作。在 Investigation 仪表板中过滤数据后，您可以复制、移动和删除非结构化数据。执行这些操作可以提高合规性，例如，将文件移动到更安全的位置，或者通过删除旧文件或重复文件来节省成本。</block>
   <block id="558f28628ba8ab4cb8420949524832d3" category="section-title">复制文件</block>
   <block id="e54a222aee96b176f405c4031ff80909" category="paragraph">Data Classification 支持复制大小不超过 1 GB 的文件。您可以复制总共 1 TB 的数据或 500 万个文件，以先达到的限制为准。您可以将文件复制到 CIFS 共享或 NFS 目标。复制源文件时不会对源文件产生影响。</block>
   <block id="37214830ec688e601a722f40084e9795" category="list-text">在调查仪表板中，选择要复制的文件。</block>
@@ -2576,7 +2574,6 @@
   <block id="9b1a8f320a2c08a8370e356510090979" category="paragraph"><block ref="9b1a8f320a2c08a8370e356510090979" category="inline-image-macro-rx" type="image"></block></block>
   <block id="7afd3db29a42496704a6705958fec121" category="list-text">选择 **Move items**。</block>
   <block id="19e43848563797a6f937c7895b604754" category="section-title">删除文件</block>
-  <block id="bf7a8fa340e92f5931d748d2f4929afb" category="paragraph">在调查仪表板上筛选数据以发现节省空间和成本的机会时，您可以删除这些文件。仅非结构化文件支持删除文件。</block>
   <block id="fe3f40b2ceb6ec005d118e22ab125813" category="list-text">在 Investigation 仪表板中，选择要删除的文件。</block>
   <block id="9f9603fa59f6dd606ff86c8b621cae42" category="list-text">在确认对话框中，输入 "permanently delete"。</block>
   <block id="de44f74c0cf208f9b074a847f28871e1" category="list-text">选择 **Delete File** 以确认此操作。</block>
@@ -2870,4 +2867,6 @@
   <block id="687c102bfd5cd4e0df7368ee54670aa2" category="list-text">（可选）应用适当的筛选器以标识要修改的资源。确定要暂停的资源。对于每个资源，选择操作菜单<block ref="2f43b42fd833d1e77420a8dae7419000" prefix=" " category="inline-code"></block>选项，然后选择*暂停扫描*。</block>
   <block id="6ffc226d668d783acc3c710ae22bd61d" category="section-title">2026年8月10日</block>
   <block id="05ad566aec59d2434a4789dad053f408" category="paragraph">*版本 1.56*</block>
+  <block id="2a6207bf09c73302b5baadda003d21a2" category="paragraph">NetApp Data Classification 使您能够对在调查仪表板中发现的文件执行操作。筛选数据后，您可以复制、移动和删除非结构化数据以提高合规性，例如，通过将敏感文件移动到更安全的位置，或者通过删除旧文件或重复文件来节省成本。</block>
+  <block id="f011267af7448f5cee47e71e75b30301" category="paragraph">在调查仪表板上筛选数据以发现节省空间和成本的机会时，您可以删除这些文件。您只能删除非结构化文件。</block>
 </blocks>
