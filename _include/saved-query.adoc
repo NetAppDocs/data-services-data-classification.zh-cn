@@ -4,7 +4,7 @@
 
 .步骤
 . 在调查选项卡中，通过选择要使用的过滤器来定义搜索。看link:task-investigate-data.html["在调查页面中过滤数据"]了解详情。
-. 一旦您根据自己的喜好设置了所有过滤器特性，请选择*保存查询*。
+. 配置完所有过滤器特性后，选择*保存查询*。
 +
 image:../media/screenshot_compliance_save_as_highlight.png["屏幕截图显示了如何将过滤后的查询保存为已保存的查询。"]
 

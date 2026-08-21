@@ -14,7 +14,7 @@ summary: 通过 Web UI 提供的NetApp Data Classification功能也可通过 API
 
 
 [role="lead"]
-通过 Web UI 提供的NetApp Data Classification功能也可通过 REST API 提供。
+使用 NetApp Data Classification REST API 访问 Web UI 中可用的相同功能。
 
 数据分类中定义了四个类别，与 UI 中的选项卡相对应：
 
@@ -36,12 +36,12 @@ Swagger 文档中的 API 允许您搜索、聚合数据、跟踪扫描以及执�
 * 导出信息
 +
 ** UI 中可用的所有内容都可以通过 API 导出（报告除外）
-** 数据以 JSON 格式导出（易于解析并推送到第三方应用程序，如 Splunk）
+** 数据以 JSON 格式导出（易于解析并推送到第三方应用程序，例如 Splunk）
 
 
 * 使用“AND”和“OR”语句创建查询，包括和排除信息等等。
 +
-例如，您可以找到没有特定个人身份信息 (PII) 的文件（UI 中不可用的功能）。您还可以排除导出操作的特定字段。
+例如，您可以找到不含特定个人身份信息 (PII) 的文件（此功能在 UI 中不可用）。您还可以排除导出操作的特定字段。
 
 * 执行操作
 +
@@ -60,7 +60,7 @@ API 是安全的，它使用与 UI 相同的身份验证方法。您可以在lin
 [[accessing-the-swagger-api-reference]]
 == 访问 Swagger API 参考
 
-要进入 Swagger，您需要 Data Classification 实例的 IP 地址。对于云部署，您将使用公用 IP 地址。然后，您需要进入此端点：
+要访问 Swagger，需要 NetApp Data Classification 实例的 IP 地址。对于云部署，请使用公用 IP 地址。然后需要访问此端点：
 
 \https://<classification_ip>/documentation
 
@@ -72,7 +72,7 @@ API 是安全的，它使用与 UI 相同的身份验证方法。您可以在lin
 以下示例显示了复制文件的 API 调用。
 
 .API 请求
-您最初需要获取系统的所有相关字段和选项，以查看调查选项卡中的所有过滤器。
+您需要获取系统的所有相关字段和选项，才能在"调查"选项卡中查看所有筛选器。
 
 [source, http]
 ----
@@ -434,14 +434,14 @@ curl -X GET "http://{classification_ip}/api/{classification_version} /search/opt
   ]
 }
 ----
-我们将在请求参数中使用该响应来过滤我们想要复制的文件。
+使用请求参数中的响应筛选要复制的文件。
 
 您可以对多个项目应用一个操作。支持的操作类型包括：移动、删除和复制。
 
-我们将创建复制动作：
+创建复制操作：
 
 .API 请求
-下一个 API 是操作 API，它允许您创建多个操作。
+此 API 允许您创建多个操作。
 
 [source, http]
 ----

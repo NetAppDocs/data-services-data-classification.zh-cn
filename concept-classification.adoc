@@ -14,10 +14,10 @@ summary: 数据分类是NetApp Console的一项数据治理服务，它可以扫
 
 
 [role="lead"]
-NetApp Data Classification是NetApp Console的一项数据治理服务，它可以扫描您的企业内部和云数据源以映射和分类数据并识别私人信息。这可以帮助降低您的安全和合规风险，降低存储成本，并协助您的数据迁移项目。
+NetApp Data Classification 是 NetApp Console 中的数据治理服务，可扫描您的本地和云数据源，以映射和分类数据并识别私人信息。它可以帮助您降低安全性和合规性风险，降低存储成本，并支持数据迁移项目。
 
 
-IMPORTANT: 从 1.31 版开始，数据分类作为NetApp Console中的一项核心功能提供。无需额外付费。无需分类许可或订阅。  + 如果您一直在使用旧版本 1.30 或更早版本，则该版本在您的订阅到期之前可用。
+IMPORTANT: 从版本 1.31 开始，数据分类可作为 NetApp Console 的核心功能。无需支付额外费用。无需数据分类许可证或订阅。+ 如果您一直在使用旧版 1.30 或更早版本，则该版本在您的订阅到期之前可用。
 
 
 
@@ -26,7 +26,7 @@ IMPORTANT: 从 1.31 版开始，数据分类作为NetApp Console中的一项核�
 
 可以通过NetApp Console访问数据分类。
 
-NetApp Console提供企业级跨本地和云环境的NetApp存储和数据服务的集中管理。需要控制台才能访问和使用NetApp数据服务。作为管理界面，它使您能够从一个界面管理许多存储资源。控制台管理员可以控制企业内所有系统的存储和服务的访问。
+NetApp Console 提供跨本地和云环境的 NetApp 存储和数据服务的企业级集中管理。访问和使用 NetApp 数据服务需要使用 Console。作为管理界面，它使您能够从一个界面管理多个存储资源。Console 管理员可以控制企业内所有系统对存储和服务的访问。
 
 您不需要许可证或订阅即可开始使用NetApp Console，并且只有当您需要在云中部署控制台代理以确保与存储系统或NetApp数据服务的连接时才需要付费。但是，一些可从控制台访问的NetApp数据服务是需要许可或基于订阅的。
 
@@ -44,7 +44,7 @@ link:https://www.netapp.com/data-services/classification/["了解数据分类的
 .保持合规
 数据分类提供了多种工具，可以帮助您实现合规性。您可以使用数据分类来：
 
-* 识别个人身份信息 (PII)。
+* 识别个人身份信息(PII)。
 * 根据 GDPR、CCPA、PCI 和 HIPAA 隐私法规的要求识别广泛的敏感个人信息。
 * 根据姓名或电子邮件地址响应数据主体访问请求 (DSAR)。
 
@@ -59,7 +59,7 @@ link:https://www.netapp.com/data-services/classification/["了解数据分类的
 
 
 .优化存储使用情况
-数据分类提供可帮助您降低存储总拥有成本 (TCO) 的工具。您可以使用数据分类来：
+数据分类提供了有助于降低存储总拥有成本 (TCO) 的工具。您可以使用数据分类来：
 
 * 通过识别重复或与业务无关的数据来提高存储效率。
 * 通过识别可以分层到较便宜的对象存储的非活动数据来节省存储成本。 https://docs.netapp.com/us-en/bluexp-cloud-volumes-ontap/concept-data-tiering.html["了解有关Cloud Volumes ONTAP系统分层的更多信息"^] 。 https://docs.netapp.com/us-en/data-services-cloud-tiering/concept-cloud-tiering.html["了解有关本地ONTAP系统分层的更多信息"^] 。
@@ -121,7 +121,7 @@ link:https://www.netapp.com/data-services/classification/["了解数据分类的
 [[data-transfer-costs]]
 === 数据传输成本
 
-数据传输成本取决于您的设置。如果数据分类实例和数据源位于同一可用区和区域，则没有数据传输成本。但是，如果数据源（例如Cloud Volumes ONTAP系统）位于不同的可用区或区域，那么您的云提供商将向您收取数据传输费用。请参阅以下链接以了解更多详细信息：
+数据传输成本取决于您的设置。如果 NetApp Data Classification 实例和数据源位于相同的可用区域和区域，则没有数据传输成本。但是，如果数据源（如 Cloud Volumes ONTAP 系统）位于_不同_的可用区域或区域，则云提供商将向您收取数据传输费用。有关更多详细信息，请参阅以下链接：
 
 * https://aws.amazon.com/ec2/pricing/on-demand/["AWS：Amazon Elastic Compute Cloud (Amazon EC2) 定价"^]
 * https://azure.microsoft.com/en-us/pricing/details/bandwidth/["Microsoft Azure：带宽定价详情"^]
@@ -200,7 +200,7 @@ NOTE: 数据分类不会对其可以扫描的数据量施加限制。每个控�
 您可以在数据分类中进行两种类型的扫描：
 
 * **仅映射扫描**仅提供数据的高级概览，并在选定的数据源上执行。仅映射扫描比完整扫描花费的时间更少，因为它们不访问文件以查看内部数据。您可能希望首先执行此操作以确定研究区域，然后对这些区域执行完整扫描。
-* **完整扫描**可对您的数据进行深度扫描。完整扫描包括仅映射扫描和文件内的数据分类。
+* **完整扫描**可对您的数据进行深度扫描。完整扫描包括仅地图扫描和文件内数据的分类。
 
 
 有关仅映射扫描和完整扫描之间差异的详细信息，请参见 link:task-scanning-overview.html["映射和分类扫描之间有什么区别？"]。

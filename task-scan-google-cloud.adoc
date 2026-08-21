@@ -89,7 +89,7 @@ NOTE: 对于Google Cloud NetApp Volumes，数据分类只能扫描与控制台�
 凭据可以是只读的，但提供管理员凭据可确保数据分类可以读取任何需要提升权限的数据。凭证存储在数据分类实例上。
 
 +
-如果您想确保文件的“上次访问时间”不会因数据分类扫描而改变，建议用户在 CIFS 中具有写入属性权限或在 NFS 中具有写入权限。如果可能，请将 Active Directory 用户配置为组织中具有所有文件权限的父组的一部分。
+若要确保数据分类扫描不会更改文件的"上次访问时间"，请在 CIFS 中为 Active Directory 用户配置写入属性权限或在 NFS 中配置写入权限。如果可能，请将 Active Directory 用户配置为组织中对所有文件具有权限的父组的一部分。
 
 +
 输入凭据后，您应该会看到一条消息，表明所有 CIFS 卷均已成功验证。
@@ -104,12 +104,12 @@ NOTE: 对于Google Cloud NetApp Volumes，数据分类只能扫描与控制台�
 [[enable-and-disable-scans-on-volumes]]
 == 启用和禁用卷上的扫描
 
-您可以随时从配置页面开始或停止对任何系统的扫描。您还可以将扫描从仅映射扫描切换到映射和分类扫描，反之亦然。建议扫描系统中的所有卷。
+您可以随时从配置菜单开始或停止对任何系统的扫描。您还可以将扫描从仅映射扫描切换为完全扫描，反之亦然。
 
-默认情况下，*无写入权限扫描*选项处于禁用状态。这意味着，如果 NetApp Data Classification 没有适当的写入权限，系统将不会扫描文件，因为 NetApp Data Classification 无法将"上次访问时间"还原为原始时间戳。如果您的系统可以容忍上次访问时间被修改，请选择此选项。link:reference-collected-metadata.html#last-accessed-time-timestamp["了解更多"^]。
+默认情况下，*无写入权限扫描*选项处于禁用状态。这意味着，如果 Data Classification 没有适当的写入权限，系统将不会扫描文件，因为 Data Classification 无法将"上次访问时间"还原为原始时间戳。如果您的系统可以容忍上次访问时间被修改，请选择此选项。link:reference-collected-metadata.html#last-accessed-time-timestamp["了解更多"^]。
 
 
-NOTE: 仅当您启用了对所有卷的扫描时，才会自动扫描添加到系统中的新卷。如果您仅在特定卷上启用了扫描，则必须在新添加的卷上手动启用扫描。
+NOTE: 仅当您为所有卷启用了扫描时，添加到系统中的新卷才会自动被扫描。如果您仅在某些卷上启用了扫描，则必须在新添加的卷上手动启用扫描。
 
 image:screenshot_volume_compliance_selection.png["配置页面的屏幕截图，您可以在其中启用或禁用对单个卷的扫描。"]
 

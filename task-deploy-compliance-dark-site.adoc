@@ -4,7 +4,7 @@ permalink: task-deploy-compliance-dark-site.html
 keywords: cloud compliance, data sense, get started, web browser connectivity, cloud compliance access, privacy, linux, ubuntu, compliance, on-premises, dark site, upgrade, private mode, docker, podman, rhel, bluexp classification, classification, install, cloud data sense, linux host 
 summary: 完成几个步骤即可在没有互联网访问的本地站点的 Linux 主机上安装NetApp Data Classification- 也称为“私有模式”。这种类型的安装非常适合您的安全站点。 
 ---
-= 在没有互联网访问的 Linux 主机上安装NetApp Data Classification
+= 在专用模式下在 Linux 主机上安装 NetApp Data Classification
 :hardbreaks:
 :allow-uri-read: 
 :nofooter: 
@@ -14,14 +14,14 @@ summary: 完成几个步骤即可在没有互联网访问的本地站点的 Linu
 
 
 [role="lead"]
-在没有互联网访问权限的本地站点的 Linux 主机上安装NetApp Data Classification称为_私有模式_。这种安装类型使用安装脚本，与NetApp Console SaaS 层没有连接。
+使用“私有模式”在无互联网访问的本地站点中的 Linux 主机上安装 NetApp Data Classification。此部署使用安装脚本，并使 Data Classification 实例与 NetApp Console SaaS 层保持断开连接，从而允许您在隔离的环境中扫描本地数据源。
 
 link:https://docs.netapp.com/us-en/console-setup-admin/concept-modes.html["了解 Console 代理和 Data Classification 的不同部署模式"^]。
 
 
 TIP: 对于本地 VMware vSphere 部署，Data Classification 支持简化的link:task-deploy-ova.html["使用 OVA 部署"]。
 
-数据分类安装脚本首先检查系统和环境是否满足所需的先决条件。如果所有先决条件都满足，则安装开始。如果您想独立于运行数据分类安装来验证先决条件，您可以下载一个单独的软件包，该软件包仅测试先决条件。link:task-test-linux-system.html["了解如何检查您的 Linux 主机是否已准备好安装数据分类"] 。
+数据分类安装脚本检查系统和环境是否满足所需的先决条件。如果是，则开始安装。如果您想独立于运行数据分类安装来验证先决条件，则可以下载一个单独的软件包，该软件包仅测试先决条件。link:task-test-linux-system.html["了解如何检查您的 Linux 主机是否已准备好安装数据分类"]。
 
 
 
@@ -84,7 +84,7 @@ Console 代理和 Data Classification 都需要定期手动升级才能启用新
 
 Data Classification 软件必须在满足特定操作系统要求、RAM 要求、软件要求等的主机上运行。
 
-* 数据分类必须运行在专用主机上。主机不能与其他应用程序或第三方软件（例如防病毒软件）共享。
+* Data Classification 必须在专用主机上。该主机不能与其他应用程序或第三方软件（如防病毒软件）共享。
 * 选择与您计划使用数据分类扫描的数据集相符的大小。
 +
 [cols="17,17,27,31"]
@@ -151,7 +151,7 @@ Data Classification 软件必须在满足特定操作系统要求、RAM 要求�
 ** 必须在主机系统上启用高级矢量扩展 (AVX2)。
 
 
-* *Red Hat 订阅管理*：主机必须在 Red Hat 订阅管理中注册。如果未注册，系统将无法访问存储库来在安装期间更新所需的第三方软件。
+* *Red Hat Subscription Management*：主机必须在 Red Hat Subscription Management 中注册。如果未注册，则系统无法在安装过程中访问存储库以更新所需的第三方软件。
 * *附加软件*：安装数据分类之前，必须在主机上安装以下软件：
 +
 ** 根据您使用的操作系统，您需要安装其中一个容器引擎：

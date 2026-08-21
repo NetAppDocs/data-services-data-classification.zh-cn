@@ -14,7 +14,7 @@ summary: 数据分类在对来自数据源和系统的数据执行分类扫描�
 
 
 [role="lead"]
-NetApp Data Classification 在扫描数据源和系统时收集元数据。大多数元数据可用，但某些属性并非适用于所有协议。
+NetApp Data Classification 在扫描数据源和系统时收集元数据。某些元数据属性并非适用于所有协议。
 
 [cols="15,25,25,25"]
 |===
@@ -47,9 +47,9 @@ NetApp Data Classification 在扫描数据源和系统时收集元数据。大�
 [[last-accessed-time]]
 == 上次访问时间
 
-当 Data Classification 从文件共享中提取数据时，操作系统将其视为访问事件，并相应地更新"上次访问时间"。扫描后，Data Classification 会尝试将上次访问时间还原为原始时间戳。如果 Data Classification 在 CIFS 中没有写属性权限，或者在 NFS 中没有写权限，则系统无法将上次访问时间还原为原始时间戳。
+当 NetApp Data Classification 从文件共享中提取数据时，操作系统将其视为访问事件，并相应地更新"上次访问时间"。扫描后，NetApp Data Classification 会尝试将上次访问时间还原为原始时间戳。如果 NetApp Data Classification 在 CIFS 中没有写入属性权限，或者在 NFS 中没有写入权限，则系统无法将上次访问时间还原为原始时间戳。
 
-默认情况下，Data Classification 在没有还原原始时间戳的写入权限时不会扫描文件。如果您的数据可以容忍上次访问时间未重置为原始时间戳，请在系统配置页面中启用 *Scan without write permissions*。
+默认情况下，Data Classification 在没有还原原始时间戳的写入权限时不扫描文件。如果您的数据可以容忍上次访问时间未重置为原始时间戳，请在系统配置页面上启用 *Scan without write permissions*。
 
 image:screenshot_scan_missing_permissions.png["显示开关的屏幕截图，即使 Data Classification 没有正确的权限将上次访问时间恢复为原始时间戳，也可使用该开关让 Data Classification 扫描您的文件。"]
 

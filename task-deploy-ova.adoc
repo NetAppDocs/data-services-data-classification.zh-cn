@@ -14,7 +14,7 @@ summary: 'NetApp Data Classification 支持使用 Open Virtual Appliance (OVA) �
 
 
 [role="lead"]
-NetApp Data Classification 支持使用 VMware Open Virtual Appliance (OVA) 进行部署，提供托管包以在本地 VMware vSphere 环境中安装和运行 Data Classification。OVA 部署方法提供了一个预先验证的 NetApp 托管环境，以简化部署。
+使用预先验证的 Open Virtual Appliance (OVA) （一种可简化安装和操作的托管包）在本地 VMware vSphere 环境中部署 NetApp Data Classification。
 
 对于新的基于 VMware 的部署，建议使用此方法。
 
@@ -48,7 +48,7 @@ NetApp Data Classification 支持使用 VMware Open Virtual Appliance (OVA) 进�
 
 | `DataClassification-<version>-XL.ova` | 大型生产工作负载：32 个 CPU、128 GB RAM、1 TB 磁盘 | 5 亿个文件 
 |===
-. 输入 vSphere 客户端。右键单击目标集群或主机，然后选择 *Deploy OVF Template* > *Create VM from OVA*。
+. 打开 vSphere 客户端。右键单击目标集群或主机，然后选择 *Deploy OVF Template* > *Create VM from OVA*。
 . 上传您在第一步中下载的 OVA 文件。
 . 指定 *VM 名称* 和目标数据中心、主机或集群和数据存储库。
 . 接受 NetApp 最终用户许可协议。
@@ -82,16 +82,16 @@ NOTE: 密码用于 root 访问、SSH 访问和系统管理。请安全存储密�
 +
 选择名为 *DATASENSE-INSTALLER-<version>.tar.gz* 的文件。
 
-. 将安装程序文件复制到虚拟机主机： `tar -xzf DATASENSE-INSTALLER-<version>.tar.gz`。
-. 在主机上解压缩安装程序文件。
+. 通过运行  `tar -xzf DATASENSE-INSTALLER-<version>.tar.gz` 在 VM 主机上提取安装程序存档。
+. 在主机上提取安装程序存档。
 . 在控制台中，选择*治理>分类*。
 . 选择 *Deploy Classification*。
 +
 image:screenshot-deploy-classification.png["选择按钮以激活数据分类的屏幕截图。"]
 
-. 根据您是在云中准备的实例上还是在本地准备的实例上安装数据分类，选择适当的*部署*选项来启动数据分类安装。
-. 将显示“在本地部署数据分类”对话框。复制提供的命令（例如： `sudo ./install.sh -a 12345 -c 27AG75 -t 2198qq` ) 并将其粘贴到文本文件中，以便稍后使用。然后选择*关闭*以关闭对话框。
-. 使用管理员用户通过 SSH 连接到 OVA 设备。
+. 为实例类型选择适当的*部署*选项：云或本地。
+. 出现 _Deploy Data Classification On Premises_ 对话框。将提供的命令（例如 `sudo ./install.sh -a 12345 -c 27AG75 -t 2198qq`）复制到文本文件以供日后使用。选择 *Close* 以关闭对话框。
+. 使用 SSH 以管理员用户身份连接到 OVA 设备。
 . 运行生成的安装命令以完成安装并向组织注册系统。
 
 

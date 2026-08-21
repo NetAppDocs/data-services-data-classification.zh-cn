@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <blocks>
   <block id="d41d8cd98f00b204e9800998ecf8427e" category="doc"></block>
-  <block id="c808b9abfcd411d8df508cf84c03df5b" category="paragraph">+ 如果您想确保文件的“上次访问时间”不会因数据分类扫描而改变，建议用户在 CIFS 中具有写入属性权限或在 NFS 中具有写入权限。如果可能，请将 Active Directory 用户配置为组织中具有所有文件权限的父组的一部分。</block>
   <block id="610f7d5f79f384f359db6b6e03367472" category="inline-link-macro">安装另一个控制台代理</block>
   <block id="9c2e66c7cc7479b8b57b9b1aa0225853" category="inline-link-macro">部署另一个数据分类实例</block>
   <block id="322805244d3cfbc06b20be41ebf54d36" category="inline-link-macro">使用多个控制台代理</block>
@@ -44,7 +43,6 @@
   <block id="462a3ff626aa57006db763d5cc9f2a9b" category="list-text">Ubuntu 24.04（需要数据分类版本 1.23 或更高版本）</block>
   <block id="8118250de488638095b55cd46b5772ef" category="list-text">以下操作系统需要使用 Podman 容器引擎，并且需要数据分类版本 1.30 或更高版本：</block>
   <block id="d4113e36e86a18cdd4a4813e9e66b30e" category="list-text">必须在主机系统上启用高级矢量扩展 (AVX2)。</block>
-  <block id="f2183b09e54e4aa491c008ea8ca08bbc" category="list-text">*Red Hat 订阅管理*：主机必须在 Red Hat 订阅管理中注册。如果未注册，系统将无法访问存储库来在安装期间更新所需的第三方软件。</block>
   <block id="c925667b183375955ce7e62c22a4acdf" category="list-text">*附加软件*：安装数据分类之前，必须在主机上安装以下软件：</block>
   <block id="117c0c98e2a5cb3503de68c655378d13" category="inline-link">查看安装说明</block>
   <block id="42b04f3730744d602d0c4b812384dce9" category="list-text">Docker Engine 版本 19.3.1 或更高版本。<block ref="bbcf0e5e8b0c8687d84c2c22a5ad2ecf" category="inline-link-rx"></block> 。</block>
@@ -55,7 +53,6 @@
   <block id="f3a29486bed19a90f2da6d007818b427" category="list-title">步骤</block>
   <block id="9501674588409f4d41d4dd0d16106531" category="inline-link-macro">在调查页面中过滤数据</block>
   <block id="5905cce43eb3cf5df34ad20687132905" category="list-text">在调查选项卡中，通过选择要使用的过滤器来定义搜索。看<block ref="fc016879136ae59a01dc15bd1e0ae029" category="inline-link-macro-rx"></block>了解详情。</block>
-  <block id="e90978cdcc2cff568cf451945bcc0a04" category="list-text">一旦您根据自己的喜好设置了所有过滤器特性，请选择*保存查询*。</block>
   <block id="9f8e2d7fe62472b4be2487ce12321ad1" category="inline-image-macro">屏幕截图显示了如何将过滤后的查询保存为已保存的查询。</block>
   <block id="8779001fb20068ec9239274c0aa1de8c" category="paragraph"><block ref="8779001fb20068ec9239274c0aa1de8c" category="inline-image-macro-rx" type="image"></block></block>
   <block id="b2fd0c3456cecfc91c83d3bcbdcfde88" category="list-text">为保存的查询命名并添加描述。该名称必须是唯一的。</block>
@@ -65,7 +62,6 @@
   <block id="10492389e94efdebbb66f7b0cd8a1324" category="list-text">选择*保存*。</block>
   <block id="672224b23e2b17f35b0d4bf8aa4f1c43" category="inline-image-macro">显示如何配置已保存的查询并保存它的屏幕截图。</block>
   <block id="47a922638f32c230008676e9ffb143c9" category="paragraph"><block ref="47a922638f32c230008676e9ffb143c9" category="inline-image-macro-rx" type="image"></block></block>
-  <block id="02d6fe4579b4d035f1741bff636a2bf4" category="paragraph">创建搜索或策略后，您可以在**已保存的查询**选项卡中查看它。</block>
   <block id="4f13d17cc7a60ec8546d7892c87e3acf" category="paragraph-title">扫描StorageGRID数据</block>
   <block id="3c857514c210414567713ffec9077aff" category="paragraph">BlueXP classification支持扫描StorageGRID中的数据。</block>
   <block id="60c09f1a3afdb367fc787929a52bce2c" category="paragraph">有关详细信息，请参阅<block ref="01dac562b0502c43b97eebbd4bf4b35d" category="inline-link-macro-rx"></block>。</block>
@@ -220,7 +216,6 @@
   <block id="89d69ff3dca93dc4c1c160728186e722" category="paragraph-title">支持Google Cloud NetApp Volumes</block>
   <block id="5eb2a16d2fa5bf1cf608a92f8904a2ae" category="summary">通过 Web UI 提供的NetApp Data Classification功能也可通过 API 提供。</block>
   <block id="e5ae04a842e199bfb2c83e0176275a5e" category="doc">NetApp Data ClassificationAPI</block>
-  <block id="8d1948df96be05c01e7136dc702e5932" category="paragraph">通过 Web UI 提供的NetApp Data Classification功能也可通过 REST API 提供。</block>
   <block id="3b84053c0a70504d371f27a17a18d249" category="paragraph">数据分类中定义了四个类别，与 UI 中的选项卡相对应：</block>
   <block id="5cbac16d406ddfc92080f39efa7437d8" category="list-text">调查</block>
   <block id="9c0408c775a2b61052a2e700a89f396f" category="list-text">Compliance</block>
@@ -231,9 +226,7 @@
   <block id="0834282da4451153933b764b7c467961" category="paragraph">该 API 使您能够执行以下功能：</block>
   <block id="e9877434dd91b8be501cfda768f3d62d" category="list-text">导出信息</block>
   <block id="9a69ba3b52dc90f668cf2dab5adcc31b" category="list-text">UI 中可用的所有内容都可以通过 API 导出（报告除外）</block>
-  <block id="0604d5a0ddef533e3d68308ba271ce3c" category="list-text">数据以 JSON 格式导出（易于解析并推送到第三方应用程序，如 Splunk）</block>
   <block id="78d5f8e107a8cbb07d42f849c3a75df8" category="list-text">使用“AND”和“OR”语句创建查询，包括和排除信息等等。</block>
-  <block id="108bb92a1232380b4fb0f0145732e3d0" category="paragraph">例如，您可以找到没有特定个人身份信息 (PII) 的文件（UI 中不可用的功能）。您还可以排除导出操作的特定字段。</block>
   <block id="cff5f769d885300f77250bd96cd0eba3" category="list-text">执行操作</block>
   <block id="7e5773dd5089c77c99fd8d8158864437" category="list-text">更新 CIFS 凭证</block>
   <block id="8d4462bd75d514bcb1e0545bfb9272d9" category="list-text">查看和取消操作</block>
@@ -246,20 +239,13 @@
   <block id="b62dbbecd6533f9627427d34160e7d75" category="section-title">使用 API 的示例</block>
   <block id="b7fd2e4068e2c6cc68317c7892c5290c" category="paragraph">以下示例显示了复制文件的 API 调用。</block>
   <block id="7d9faab09c1d85e60360dfca30ab77cc" category="paragraph-title">API 请求</block>
-  <block id="55563c183b715e7036f5748d32a87d86" category="paragraph">您最初需要获取系统的所有相关字段和选项，以查看调查选项卡中的所有过滤器。</block>
   <block id="d64ed3e9c10229648e069f56e32f4c8e" category="listing-title">响应</block>
-  <block id="de47d5ffc03a894916b0d9b2eab236ab" category="paragraph">我们将在请求参数中使用该响应来过滤我们想要复制的文件。</block>
   <block id="79182acec3ee2a0e035fadc56831073b" category="paragraph">您可以对多个项目应用一个操作。支持的操作类型包括：移动、删除和复制。</block>
-  <block id="0ac331cece7c559ed07957dfa637e510" category="paragraph">我们将创建复制动作：</block>
-  <block id="8ad0c8a225121bfff89f847893f0d610" category="paragraph">下一个 API 是操作 API，它允许您创建多个操作。</block>
   <block id="87d1cd52d2ec66c4978b4d90f9069a04" category="paragraph">响应将返回操作对象，因此您可以使用获取和删除 API 来获取有关操作的状态，或取消它。</block>
   <block id="80e0816a480abfbbb6f50d0c8a877b3f" category="summary">数据分类是NetApp Console的一项数据治理服务，它可以扫描您的企业内部和云数据源以映射和分类数据并识别私人信息。这可以帮助降低您的安全和合规风险，降低存储成本，并协助您的数据迁移项目。</block>
   <block id="4964a8f5f86e15358c2fc765883fe9b2" category="doc">了解NetApp Data Classification</block>
-  <block id="e209066c1623e4fbc1d1f5b2b437b0d8" category="paragraph">NetApp Data Classification是NetApp Console的一项数据治理服务，它可以扫描您的企业内部和云数据源以映射和分类数据并识别私人信息。这可以帮助降低您的安全和合规风险，降低存储成本，并协助您的数据迁移项目。</block>
-  <block id="d02fa6635925593eea32516c1ea6b958" category="admonition">从 1.31 版开始，数据分类作为NetApp Console中的一项核心功能提供。无需额外付费。无需分类许可或订阅。  + 如果您一直在使用旧版本 1.30 或更早版本，则该版本在您的订阅到期之前可用。</block>
   <block id="3c031b939f6ec312ee601d021e7a6644" category="section-title">NetApp Console</block>
   <block id="6e333b6c93480f6d32d540f9875aaf58" category="paragraph">可以通过NetApp Console访问数据分类。</block>
-  <block id="0a0979a6d279475a420ea5c279943daa" category="paragraph">NetApp Console提供企业级跨本地和云环境的NetApp存储和数据服务的集中管理。需要控制台才能访问和使用NetApp数据服务。作为管理界面，它使您能够从一个界面管理许多存储资源。控制台管理员可以控制企业内所有系统的存储和服务的访问。</block>
   <block id="874065797510ef71853078d085cab4b0" category="paragraph">您不需要许可证或订阅即可开始使用NetApp Console，并且只有当您需要在云中部署控制台代理以确保与存储系统或NetApp数据服务的连接时才需要付费。但是，一些可从控制台访问的NetApp数据服务是需要许可或基于订阅的。</block>
   <block id="a139b69cf2c6a37377eea224685da3f6" category="paragraph">详细了解<block ref="6d844886de4fe963e1e4b97f495f829d" category="inline-link-macro-rx"></block>。</block>
   <block id="98f770b0af18ca763421bac22b4b6805" category="section-title">功能</block>
@@ -268,7 +254,6 @@
   <block id="89073ebfdec87f01ba2de97bf2838871" category="paragraph"><block ref="f4803e06203a33d5098bb13a3ce23454" category="inline-link-macro-rx"></block> 。</block>
   <block id="5e27c5cc9f66f543d963585b42d1709d" category="paragraph-title">保持合规</block>
   <block id="eefee6760c920e2f37921a16b9f4ddc6" category="paragraph">数据分类提供了多种工具，可以帮助您实现合规性。您可以使用数据分类来：</block>
-  <block id="6858b5f69ec006bf6e2de7960deffea9" category="list-text">识别个人身份信息 (PII)。</block>
   <block id="3a1ce1b3df0ddd54818235c5f83820d9" category="list-text">根据 GDPR、CCPA、PCI 和 HIPAA 隐私法规的要求识别广泛的敏感个人信息。</block>
   <block id="aa1b21b925a987e64de4f7ff816313c0" category="list-text">根据姓名或电子邮件地址响应数据主体访问请求 (DSAR)。</block>
   <block id="947194b810ea64bcea87e2425aed8a89" category="paragraph-title">加强安全</block>
@@ -278,7 +263,6 @@
   <block id="29c9ae62d38a9d393cc687207b213fa5" category="list-text">遵守数据保留政策。</block>
   <block id="ca5877ce323984fac661618517ce77b9" category="list-text">使用__Policies__自动检测新的安全问题，以便安全人员可以立即采取行动。</block>
   <block id="c5f92f73b9ea92063c2fc24f82a835d2" category="paragraph-title">优化存储使用情况</block>
-  <block id="bdfebfb74740453cfffe123c1ef0b934" category="paragraph">数据分类提供可帮助您降低存储总拥有成本 (TCO) 的工具。您可以使用数据分类来：</block>
   <block id="12745f1753f4a2151c5bd9d0d7cadbd9" category="list-text">通过识别重复或与业务无关的数据来提高存储效率。</block>
   <block id="d54227dbf49473f423d5988bdb7771ff" category="inline-link">了解有关Cloud Volumes ONTAP系统分层的更多信息</block>
   <block id="aeaf9676bf6ac22ff407af9053be1238" category="inline-link">了解有关本地ONTAP系统分层的更多信息</block>
@@ -310,7 +294,6 @@
   <block id="e1229dd3741de325a7a26a00931944cd" category="inline-link">为每个云提供商部署的实例类型</block>
   <block id="1f3c3a2b9e4ca2f543ead53a3346f67f" category="list-text">数据分类要求您部署控制台代理。在许多情况下，由于您在控制台中使用其他存储和服务，因此您已经拥有控制台代理。控制台代理实例会导致其部署所在的云提供商收取费用。查看<block ref="3226d03483e6ef310354bdd4ac85d9e3" category="inline-link-rx"></block>。如果您在本地系统上安装控制台代理，则无需付费。</block>
   <block id="17dc12e433367516ebb888f04d0428a7" category="section-title">数据传输成本</block>
-  <block id="20a016b26127d34612cd81d9ef817efe" category="paragraph">数据传输成本取决于您的设置。如果数据分类实例和数据源位于同一可用区和区域，则没有数据传输成本。但是，如果数据源（例如Cloud Volumes ONTAP系统）位于不同的可用区或区域，那么您的云提供商将向您收取数据传输费用。请参阅以下链接以了解更多详细信息：</block>
   <block id="f3d1244221881043e7d38d834935042d" category="inline-link">AWS：Amazon Elastic Compute Cloud (Amazon EC2) 定价</block>
   <block id="8de1990a68818d4a3c6e1ae7c064bcf9" category="list-text"><block ref="8de1990a68818d4a3c6e1ae7c064bcf9" category="inline-link-rx"></block></block>
   <block id="ec41ccef0058f3bdb78fe38313b87456" category="inline-link">Microsoft Azure：带宽定价详情</block>
@@ -378,8 +361,6 @@
   <block id="91d5470ff0de1d64ddb0c8c3bef0b246" category="section-title">NetApp Data Classification</block>
   <block id="46e8d23cf6731fff45d8d2f8b0904245" category="paragraph">以下问题提供了对数据分类的一般了解。</block>
   <block id="5c96bb1e94b5c40e2b4c67e86da9035b" category="section-title">数据分类如何工作？</block>
-  <block id="1c3dae615edaced827205b274d60a30f" category="paragraph">数据分类在NetApp Console系统和存储系统旁边部署了另一层 AI。然后，它会扫描卷、存储桶、数据库和其他存储帐户上的数据，并对找到的数据洞察进行索引。数据分类利用人工智能和自然语言处理，而不是通常围绕正则表达式和模式匹配构建的替代解决方案。</block>
-  <block id="28ae03af38397e53979f167e22dde3ec" category="paragraph">数据分类使用人工智能来提供数据的上下文理解，以便进行准确的检测和分类。它由人工智能驱动，因为它是针对现代数据类型和规模而设计的。它还了解数据背景，以便提供强大、准确的发现和分类。</block>
   <block id="69f53784345b32a25fe734a19ae13310" category="inline-link-macro">详细了解数据分类的工作原理</block>
   <block id="2d1e0aad948d43deac89a802d5bce8f4" category="paragraph"><block ref="1bb3f55ec91d163a1822a0087bd5a3d8" category="inline-link-macro-rx"></block> 。</block>
   <block id="459799378d6e17ed64a54b616182ff05" category="section-title">数据分类是否有 REST API，它是否可以与第三方工具一起使用？</block>
@@ -396,7 +377,6 @@
   <block id="47cbe0a62499f701bd878444c5a9f55c" category="paragraph">数据扫描对您的存储系统和数据的影响可以忽略不计。</block>
   <block id="c50a6cbc569afa1deaa247aaeb038787" category="section-title">扫描性能是否有所不同？</block>
   <block id="eb34870265447c9a7faedb940ce37cd2" category="inline-link-macro">部署数据分类</block>
-  <block id="33d2b9101587e34a9147f4e52e4cb396" category="paragraph">扫描性能可能因网络带宽和环境中的平均文件大小而异。它还取决于主机系统（在云端或本地）的大小特征。请参阅<block ref="a3df54ddf9d7afe458352d9d936eb35c" category="inline-link-macro-rx"></block>和<block ref="a5b872c942a928a25b61050c0d988d76" category="inline-link-macro-rx"></block>了解更多信息。</block>
   <block id="c72ddbd3da276cbf637af7b47f849896" category="section-title">我可以使用数据分类搜索我的数据吗？</block>
   <block id="9be1f335c2ef769a400d78ab0a800b8e" category="paragraph">数据分类提供了广泛的搜索功能，可以轻松地在所有连接的源中搜索特定文件或数据。数据分类使用户能够进行比元数据所反映的更深入的搜索。它是一种与语言无关的服务，还可以读取文件并分析多种敏感数据类型，例如名称和 ID。例如，用户可以在结构化和非结构化数据存储中进行搜索，以查找可能从数据库泄露到用户文件的数据，从而违反公司政策。可以保存搜索结果以供日后使用，并且可以创建策略以设定的频率搜索并对结果采取行动。</block>
   <block id="2d31401a32265d70cbeabb4ea0f7860c" category="paragraph">一旦找到感兴趣的文件，就可以列出其特征，包括标签、系统帐户、存储桶、文件路径、类别（来自分类）、文件大小、上次修改、权限状态、重复、敏感度级别、个人数据、文件内的敏感数据类型、所有者、文件类型、文件大小、创建时间、文件哈希、数据是否分配给寻求其关注的人等等。可以使用过滤器来筛选出不相关的特征。</block>
@@ -409,7 +389,6 @@
   <block id="e5ee2d62309d708ddc57b020b6f59148" category="admonition">在数据源上激活数据分类将立即导致初始扫描。扫描结果很快就会显示。</block>
   <block id="1f331ac479f3d43568c69da751fb1d65" category="inline-link-macro">从数据分类中删除数据源</block>
   <block id="6fe2dbadc149d02bd55d58fc1816135f" category="paragraph">您可以从数据分类配置页面禁用数据分类扫描单个系统、数据库或文件共享组。看<block ref="5b3ccef88b6a660263ccff7921c70581" category="inline-link-macro-rx"></block> 。</block>
-  <block id="c8458d5edabb5453017e8f3e5f3c27e7" category="paragraph">要完全删除数据分类实例，请从云提供商的门户或本地位置手动删除数据分类实例。</block>
   <block id="8545554878488aa590058ac6eff05a2a" category="section-title">该服务可以排除某些目录中的扫描数据吗？</block>
   <block id="d59048f21fd887ad520398ce677be586" category="inline-link-macro">了解更多</block>
   <block id="39c9bbd3c8891c8c9670863dd31bb54c" category="paragraph">是如果您希望数据分类排除驻留在特定数据源目录中的扫描数据，则可以将该列表提供给分类引擎。应用该更改后，数据分类将排除指定目录中的扫描数据。<block ref="9eb9374bdadf51dbee6c9b223e02f7ca" category="inline-link-macro-rx"></block> 。</block>
@@ -427,10 +406,8 @@
   <block id="c6b920b524033c55e0dbc0115eae5c7e" category="list-text">使用简单存储服务（S3）协议的对象存储</block>
   <block id="5f4ceba489dc56da6edff02213d6e21c" category="section-title">支持哪些文件类型？</block>
   <block id="6585b5cb472c233a6aef35c2c6fa7acc" category="paragraph">数据分类扫描所有文件的类别和元数据洞察，并在仪表板的文件类型部分显示所有文件类型。</block>
-  <block id="faeba49f15158f3798c8ea4b18af2291" category="paragraph">当数据分类检测到个人身份信息 (PII) 或执行 DSAR 搜索时，仅支持以下文件格式：</block>
   <block id="993d0cb387fd8414eea2cd1b17bc3b81" category="paragraph"><block ref="52b8cfc50608d81c1431f72921eeb174" prefix="" category="inline-code"></block></block>
   <block id="435a79cd362c0dbb62bbe01a17b51bb0" category="section-title">数据分类捕获哪些类型的数据和元数据？</block>
-  <block id="d5b42b420bbf9cde73e6b4a866e40b84" category="paragraph">数据分类使您能够对数据源运行常规“映射”扫描或完整“分类”扫描。映射仅提供数据的高级概述，而分类提供数据的深层扫描。由于它不需要访问文件来查看其中的数据，因此可以非常快速地在数据源上完成映射。</block>
   <block id="7a86e1b46f8a8bc6d38b11447af57092" category="list-text">*数据映射扫描（仅映射扫描）*：数据分类仅扫描元数据。这对于整体数据管理和治理、快速项目范围界定、大型地产和优先级排序很有用。数据映射基于元数据，被认为是一种*快速*扫描。</block>
   <block id="00fb8639b6c2826bd3fceaa0d36399d8" category="paragraph">快速扫描后，您可以生成数据映射报告。此报告概述了您公司数据源中存储的数据，以帮助您做出有关资源利用率、迁移、备份、安全性和合规性流程的决策。</block>
   <block id="59918b13530817c9008f5a24533dcfbc" category="paragraph">完整扫描后，您可以将许多附加数据分类功能应用于数据，例如在数据调查页面中查看和优化数据、在文件中搜索名称、复制、移动和删除源文件等。</block>
@@ -440,7 +417,6 @@
   <block id="6a1848c615c0a6fa2147d1c6a685db83" category="paragraph">是的，数据分类与NetApp Console完全集成。  NetApp Console用户只能查看根据其权限有资格查看的系统的信息。</block>
   <block id="bd09e325dd3fadca882741496ea0db32" category="paragraph">此外，如果您希望允许某些用户仅查看数据分类扫描结果而无权管理数据分类设置，则可以为这些用户分配*分类查看器*角色（在标准模式下使用NetApp Console时）或*合规性查看器*角色（在受限模式下使用NetApp Console时）。<block ref="d17fd0889fdecbf44291c8706a754975" category="inline-link-macro-rx"></block> 。</block>
   <block id="258dd16f25d1e7c62b8709aae19d0a6d" category="section-title">任何人都可以访问我的浏览器和数据分类之间发送的私人数据吗？</block>
-  <block id="0b78e60b4d8a0bae10e97bdf631170b2" category="paragraph">不可以。您的浏览器和数据分类实例之间发送的私人数据使用 TLS 1.2 进行端到端加密保护，这意味着NetApp和非NetApp方都无法读取它。除非您请求并批准访问，否则数据分类不会与NetApp共享任何数据或结果。</block>
   <block id="74d4d96e624f192d4ebed96b99d9cedd" category="paragraph">扫描的数据保留在您的环境中。</block>
   <block id="b39079257432aa2e0ea1ac3e4e36cdf8" category="section-title">敏感数据如何处理？</block>
   <block id="35a8814c3eaa26f66ca3a0eea1193f70" category="paragraph">NetApp无法访问敏感数据，也不会在 UI 中显示它。敏感数据被屏蔽，例如，显示信用卡信息的最后四位数字。</block>
@@ -471,7 +447,6 @@
   <block id="329c759a1ec5ced846e0c58abfae36d2" category="section-title">数据分类部署</block>
   <block id="692790f3033121c9490e8a4977983d87" category="paragraph">以下问题与单独的数据分类实例有关。</block>
   <block id="6114d1126a463011c217791fd91ae200" category="section-title">数据分类支持哪些部署模型？</block>
-  <block id="b125d1e0ae4b8f91dfe67594d9a3d4c1" category="paragraph">NetApp Console允许用户在几乎任何地方扫描和报告系统，包括本地、云和混合环境。数据分类通常使用 SaaS 模型部署，其中服务通过控制台界面启用，不需要安装硬件或软件。即使在这种点击即运行的部署模式下，无论数据存储是在本地还是在公共云中，都可以进行数据管理。</block>
   <block id="dde19a0f40a28ec93e840744c9acff6b" category="section-title">数据分类需要什么类型的实例或虚拟机？</block>
   <block id="21470a3e6a3feaf105174d0e14c5f537" category="inline-link-macro">部署在云端</block>
   <block id="3cf31c18e1b66993cf63511a5ea327f3" category="paragraph">什么时候<block ref="63b25124667f9a48140e6efc7dc1fd70" category="inline-link-macro-rx"></block>：</block>
@@ -513,7 +488,6 @@
   <block id="a045f318999c936720f61814bf4d2c2e" category="cell">*时间戳*</block>
   <block id="7e06380ecab9614af588d8a05ba6d6b0" category="cell">_创建时间_</block>
   <block id="78945de8de090e90045d299651a68a9b" category="cell">可用</block>
-  <block id="f9b9ab70f8d1cbd522aba5cea3dbb026" category="cell">不可用（Linux 不支持）</block>
   <block id="06d8b12cf1272ab914790a8734a08c8e" category="cell">*权限*</block>
   <block id="e9349d6c7fc3f860e75fd091e850b861" category="cell">_开放权限_</block>
   <block id="fbd9c4028bea4c13eb992144e5923bc4" category="cell">如果“EVERYONE”组有权访问该文件，则视为“对组织开放”</block>
@@ -565,7 +539,6 @@
   <block id="f51b3d7bd6e956de0335612c9b14e8cb" category="section-title">NetApp Data Classification禁用选项</block>
   <block id="01bd3cbe95ecfc71aaa7abc34ae52e07" category="paragraph">2023 年 12 月（版本 1.26.6）版本删除了以下选项：</block>
   <block id="bd387dbe20d15a2a0ff5e7602549388e" category="list-text">激活审计日志收集的选项已被禁用。</block>
-  <block id="26bd123fab8351108bdebb31f296711d" category="list-text">在目录调查期间，无法使用目录计算个人身份信息 (PII) 数据数量的选项。</block>
   <block id="6b1b1c56d9e50ead02cb1c15240f6672" category="list-text">使用 Azure 信息保护 (AIP) 标签集成数据的选项已被禁用。</block>
   <block id="6ab120d20829955f80b50c20609655c9" category="section-title">数据分类扫描</block>
   <block id="6cde9ac59f6d751761a9df6f32d8179c" category="paragraph">数据分类扫描存在以下限制。</block>
@@ -1003,7 +976,6 @@
   <block id="e7d1c98dba976d189ba1f2507302b650" category="doc">使用NetApp Console在云中部署NetApp Data Classification</block>
   <block id="6ce84a46ad99469863f22b588d00cd1b" category="paragraph">您可以使用NetApp Console在云中部署NetApp Data Classification。控制台将数据分类实例部署在与控制台代理相同的云提供商网络中。</block>
   <block id="e1d68ffc673d6a1e71e75d1b732a7d25" category="inline-link-macro">在可以访问互联网的 Linux 主机上安装数据分类</block>
-  <block id="e72a08e02cbb4ea35529b55329c987dd" category="paragraph">请注意，您还可以<block ref="5be30f09756f4a63d11643ef4bf59d3f" category="inline-link-macro-rx"></block>。如果您希望使用同样位于本地的数据分类实例来扫描本地ONTAP系统，则这种类型的安装可能是一个不错的选择 - 但这不是必需的。无论您选择哪种安装方法，软件的功能都完全相同。</block>
   <block id="06ad314b340900d226b1196e1fe289e9" category="section-title">快速启动</block>
   <block id="91e06e9a9ef97681b798e2e5e007ba97" category="paragraph">按照以下步骤快速开始，或者向下滚动到其余部分以获取完整详细信息。</block>
   <block id="06c2cea18679d64399783748fa367bdd" category="inline-image-macro">一个</block>
@@ -1096,7 +1068,6 @@
   <block id="9b305ee4bd352f956f4cb24478769e42" category="paragraph">您可以从配置页面选择要扫描的数据源。</block>
   <block id="0af1d9f272de63befefd69f441dc7fab" category="summary">完成几个步骤即可在没有互联网访问的本地站点的 Linux 主机上安装NetApp Data Classification- 也称为“私有模式”。这种类型的安装非常适合您的安全站点。</block>
   <block id="365a447377f6e5c0e423f1aee2b9e99f" category="doc">在没有互联网访问的 Linux 主机上安装NetApp Data Classification</block>
-  <block id="f02ba335dcb9bba391d04f5b63ec3ba5" category="paragraph">在没有互联网访问权限的本地站点的 Linux 主机上安装NetApp Data Classification称为_私有模式_。这种安装类型使用安装脚本，与NetApp Console SaaS 层没有连接。</block>
   <block id="04c9a5a89561cb946041a3696037c669" category="paragraph">如果您希望使用同样位于本地的数据分类实例来扫描本地ONTAP系统，则本地安装是一个不错的选择。这不是必需的。无论选择哪种安装方法，软件的功能都是相同的。</block>
   <block id="e8562561fd690a579bf484d92c56900a" category="inline-link-macro">了解如何检查您的 Linux 主机是否已准备好安装数据分类</block>
   <block id="d80ccf73602d462b3c75179b8666d350" category="paragraph">数据分类安装脚本首先检查系统和环境是否满足所需的先决条件。如果所有先决条件都满足，则安装开始。如果您想独立于运行数据分类安装来验证先决条件，您可以下载一个单独的软件包，该软件包仅测试先决条件。<block ref="73a6280d3a4870acf61b76881089c551" category="inline-link-macro-rx"></block> 。</block>
@@ -1218,9 +1189,7 @@
   <block id="a7955816207c66ef93518de3b208c0d2" category="inline-link-macro">使用控制台在云中部署</block>
   <block id="61e7b2134b2bd5446d16fd5d98582544" category="list-text"><block ref="718e5bf832b7dc2d474175d5c8eba439" category="inline-link-macro-rx"></block> 。控制台将数据分类实例部署在与控制台代理相同的云提供商网络中。</block>
   <block id="7c454725651fa93e75c3603da01e3ae2" category="inline-link-macro">在可以访问互联网的 Linux 主机上安装</block>
-  <block id="08858c16551aba16c4305089845b505e" category="list-text"><block ref="953e3010369667b8110edc0847a61543" category="inline-link-macro-rx"></block> 。在您的网络中的 Linux 主机上或云中的 Linux 主机上安装数据分类，前提是该主机可以访问互联网。如果您希望使用同样位于本地的数据分类实例来扫描本地ONTAP系统，则这种类型的安装可能是一个不错的选择，尽管这不是必需的。</block>
   <block id="5be81ee840734d5fff39d8fb451e87de" category="inline-link-macro">在没有互联网访问的本地站点的 Linux 主机上安装</block>
-  <block id="53732c49c909038650b435483c435d88" category="list-text"><block ref="7ec82fd84f3aea81a9c6badedcfda318" category="inline-link-macro-rx"></block>，也称为_私人模式_。这种安装类型使用安装脚本，与控制台 SaaS 层没有连接。</block>
   <block id="e1e216bf40960616935ca16f6eb23050" category="summary">如果您希望NetApp Data Classification排除驻留在特定数据源目录中的扫描数据，则可以将这些目录名称添加到配置文件中。应用此更改后，数据分类引擎将排除这些目录中的扫描数据。</block>
   <block id="24559753da5c8b45ef15b1ad5d8f01de" category="doc">从NetApp Data Classification扫描中排除特定目录</block>
   <block id="7d9aed9048d0f40617358d6c89d937c2" category="paragraph">如果您希望NetApp Data Classification从扫描中排除特定目录，则可以将这些目录名称添加到配置文件中。应用此更改后，数据分类引擎将从扫描中排除这些目录。</block>
@@ -1445,9 +1414,7 @@
   <block id="a2bbcc880bc925fcb9628a10c1e7b25d" category="inline-link-macro">查看有关此数据分类限制的更多详细信息</block>
   <block id="a8daee0219cefa4a18a4479f1e1157b4" category="admonition">数据分类仅扫描卷下的一个文件共享。如果您的卷中有多个共享，则需要将这些其他共享作为共享组单独扫描。<block ref="6dfc18994c4552d1f1c67fa40d6a2418" category="inline-link-macro-rx"></block> 。</block>
   <block id="4ebb6b3e78fe363abc8cca5976bcf110" category="section-title">验证数据分类是否有权访问卷</block>
-  <block id="344f5ea90a7553ee999fa46e4769b1b6" category="paragraph">通过检查网络、安全组和导出策略，确保数据分类可以访问卷。您需要向数据分类提供 CIFS 凭据，以便它可以访问 CIFS 卷。</block>
   <block id="a5d727df2ce2d168bae39c78df4b9054" category="list-title">清单</block>
-  <block id="d0a78972e571309109a272ea782a3a1b" category="list-text">确保数据分类实例与包含Cloud Volumes ONTAP或本地ONTAP集群的卷的每个网络之间存在网络连接。</block>
   <block id="1da60e205d29e073bd7fd30e4a0fdc96" category="list-text">确保Cloud Volumes ONTAP的安全组允许来自数据分类实例的入站流量。</block>
   <block id="b70afa530c4cdfc09ac2c1e2f5493937" category="paragraph">您可以为来自数据分类实例的 IP 地址的流量打开安全组，也可以为来自虚拟网络内部的所有流量打开安全组。</block>
   <block id="cb95847988547647f53dba4f37025693" category="list-text">确保 NFS 卷导出策略包含数据分类实例的 IP 地址，以便它可以访问每个卷上的数据。</block>
@@ -1470,7 +1437,6 @@
   <block id="33399d32771439fb4356bebcb3641046" category="cell">选择<block ref="cbf64d77e33a53f16ad429da7b163a2e" category="inline-link-macro-rx"></block>。</block>
   <block id="86171ac828a961155f1ccf4dfa1eb93f" category="cell">敏感度等级</block>
   <block id="cc8f113115a15a733dabb8452c0006ca" category="cell">选择敏感度级别：个人、敏感个人或非敏感。</block>
-  <block id="f44ce8133d49b6c98a33b959c0b56e86" category="cell">选择每个文件检测到的敏感标识符的范围。包括个人数据和敏感个人数据。在目录中过滤时，数据分类会将每个文件夹（和子文件夹）中所有文件的匹配结果汇总。注意：2023 年 12 月（版本 1.26.6）版本删除了按目录计算个人身份信息 (PII) 数据数量的选项。</block>
   <block id="d0902d27bce16ddeb2cb9c788db8ddcd" category="cell">个人资料</block>
   <block id="7a3dcbf3ed229470d34578d4f4f6fc43" category="inline-link-macro">个人数据的类型</block>
   <block id="65b6b7baa7e4d65af02da4a28d7e4bab" category="cell">选择<block ref="d6673982dd91cd362c9b6d1d0d52a74d" category="inline-link-macro-rx"></block>。</block>
@@ -1665,7 +1631,6 @@
   <block id="ee082fc5e705eb74a1257da353642e29" category="list-text">确保 NFS 卷导出策略包含数据分类实例的 IP 地址，以便它可以访问每个卷上的数据。</block>
   <block id="c6d18e8dc3105cdc3c04a6ff979086ce" category="list-text">如果您使用 CIFS（SMB），请确保 Active Directory 凭据正确。对于每个系统，选择*编辑 CIFS 凭据*，然后输入数据分类访问系统上的 CIFS 卷所需的用户名和密码。</block>
   <block id="eae0b230e8b04a25db4f549a4075116d" category="paragraph">凭据可以是只读的，但提供管理员凭据可确保数据分类可以读取任何需要提升权限的数据。凭证存储在数据分类实例上。</block>
-  <block id="843d8d723fb1f3cdc277bbb7e7cc145f" category="paragraph">如果您想确保文件的“上次访问时间”不会因数据分类扫描而改变，建议用户在 CIFS 中具有写入属性权限或在 NFS 中具有写入权限。如果可能，请将 Active Directory 用户配置为组织中具有所有文件权限的父组的一部分。</block>
   <block id="b401c479fc7a1b8aa216a7173ee8782f" category="paragraph">输入凭据后，您应该会看到一条消息，表明所有 CIFS 卷均已成功验证。</block>
   <block id="61777805153edfb68af7738669a8fa28" category="list-text">在配置页面上，选择*查看详细信息*以查看每个 CIFS 和 NFS 卷的状态并纠正任何错误。</block>
   <block id="7cac696e69d17c5d85711c514e2a9a5a" category="inline-image-macro">配置页面的屏幕截图，您可以在其中启用或禁用对单个卷的扫描。</block>
@@ -1971,26 +1936,19 @@
   <block id="5329573dbeef0c22dd209dcf5e0f96da" category="paragraph">该脚本位于<block ref="ef7bc183495180bf03292b7d03184b05" prefix=" " category="inline-code"></block>目录。了解如何<block ref="557ce6d03d4f2417a4f10931c3feef84" category="inline-link-macro-rx"></block>。</block>
   <block id="6e85f0f42746489d232cb424f56682fd" category="summary">已保存的查询是自定义过滤器，可在调查页面中提供常见合规性查询的搜索结果。数据分类根据常见请求提供了一组默认保存的查询，或者您可以创建自己的查询。</block>
   <block id="5456fffd07ecd131cf8f255e4fd5b425" category="doc">使用NetApp Data Classification管理已保存的查询</block>
-  <block id="de706e3335fdf0fff48988fb042c655d" category="paragraph">NetaApp 数据分类支持保存您的搜索查询。使用已保存的查询，您可以创建自定义过滤器来对数据调查页面的常见查询进行排序。数据分类还包括基于常见请求的预定义保存的查询。</block>
   <block id="ffa87fca622076bb37f7692ca4ca2cfe" category="paragraph">合规性仪表板中的“已保存的查询”选项卡列出了此数据分类实例上可用的所有预定义和自定义已保存查询。</block>
-  <block id="5424d7a46f39a223815bc44afb5cb47a" category="paragraph">已保存的查询也可以保存为**策略**。查询过滤数据，而策略允许您对数据采取行动。通过策略：您可以删除发现的数据或发送有关发现的数据的电子邮件更新。</block>
   <block id="b2b8ad7bb551fae41d48f61f57e277bc" category="paragraph">已保存的查询也会出现在调查页面的过滤器列表中。</block>
   <block id="3f3f5f34af97f64840ccbf80d1e5d501" category="inline-image-macro">数据分类仪表板中“已保存的查询”选项卡的屏幕截图。</block>
   <block id="0ea29be2684781882458fae5cdcd9df1" category="paragraph"><block ref="0ea29be2684781882458fae5cdcd9df1" category="inline-image-macro-rx" type="image"></block></block>
   <block id="477afdaca267ba76617dac71eab98efd" category="section-title">在调查页面中查看已保存的查询结果</block>
-  <block id="3e8afae6cfff58ff1128b3d5bacd2a3e" category="paragraph">要在调查页面中显示已保存查询的结果，请选择<block ref="aa89719a78a5f0c3ea3c4b3d03b565b2" category="inline-image-macro-rx" type="image"></block>按钮进行特定搜索，然后选择*调查结果*。</block>
   <block id="98779ae64c16b24d55b8022555fed338" category="inline-image-macro">从“已保存的查询”选项卡中选择“调查特定搜索的结果”的屏幕截图。</block>
   <block id="a05850479ce9652b11b099d3381eccf9" category="paragraph"><block ref="a05850479ce9652b11b099d3381eccf9" category="inline-image-macro-rx" type="image"></block></block>
   <block id="e71b1c71ee2b0ae559296e82d0d66f0c" category="section-title">创建已保存的查询和策略</block>
-  <block id="334109e123bf96ec591c0e937760f5f9" category="paragraph">您可以创建自己的自定义已保存查询，以提供特定于您组织的查询结果。返回符合搜索条件的所有文件和目录（共享和文件夹）的结果。</block>
   <block id="af5cac86c93cafe88408d0d886003310" category="section-title">编辑已保存的查询或策略</block>
   <block id="61bb12c700a3013ab7d845a67807bf00" category="paragraph">您可以修改已保存查询的名称和描述。您还可以将查询转换为策略，反之亦然。</block>
-  <block id="8c2d6d00ba1397d433adab24e24a49a1" category="paragraph">您不能修改默认保存的查询。您不能修改已保存查询的过滤器。您可以交替查看已保存查询的调查结果，更改或修改过滤器，然后将其保存为新查询或策略。</block>
   <block id="cd6bbc18b4f554b3b39fb9f2377a83ed" category="list-text">在“已保存的查询”页面中，选择要更改的搜索的“*编辑搜索*”。</block>
   <block id="7579e7a131f79f9ec890953a30a59470" category="inline-image-macro">显示编辑已保存查询的屏幕截图。</block>
   <block id="bebb6139a8b90d3b4e1fc6f349fcde6a" category="paragraph"><block ref="bebb6139a8b90d3b4e1fc6f349fcde6a" category="inline-image-macro-rx" type="image"></block></block>
-  <block id="69af940045298c888b69d5b805e01674" category="list-text">对名称和描述字段进行更改。仅更改名称和描述字段。</block>
-  <block id="26119e8c8b231f546a9a41a3d9d3dc86" category="paragraph">您可以选择将查询转换为策略，或将策略转换为已保存的查询。根据需要切换*作为策略运行*开关。..如果您要将查询转换为策略，请选择*永久删除*或*发送电子邮件更新*。如果您选择电子邮件更新，您可以每天、每周或每月通过电子邮件将查询结果发送给所有控制台用户。或者，您可以以相同的频率将通知发送到特定的电子邮件地址。</block>
   <block id="1db66b04a947f37f0aead18e462a355d" category="list-text">选择“*保存*”以完成更改。</block>
   <block id="d494763bcfe6eef2986d4a10d6484866" category="section-title">删除已保存的查询</block>
   <block id="23b31d3b6c40462aeb2655b909be754b" category="paragraph">如果您不再需要任何自定义保存的查询或策略，可以将其删除。您不能删除默认保存的查询。</block>
@@ -2004,13 +1962,10 @@
   <block id="0e7fbf33b52073f6bc8f18d55796a211" category="list-text">**个人数据 - 高风险**</block>
   <block id="5197b44c8d7d1e69dc7e95558ebe5b62" category="paragraph">包含超过 20 个个人数据标识符的文件或数据库列中超过 50% 的行包含个人数据标识符</block>
   <block id="a89e4564535d2510e52bd6e6d1c99ac0" category="list-text">**私人数据 - 已过期 7 年以上**</block>
-  <block id="f7eca6ddef457d0fdf1335d5c4ada293" category="paragraph">包含个人或敏感个人信息的文件，上次修改时间超过 7 年</block>
   <block id="967750771e3d93ad96804feaaa489729" category="list-text">**保护 - 高**</block>
   <block id="53532655a36720e6e89d0ee34a4b6bb5" category="paragraph">包含密码、信用卡信息、IBAN 号码或社会安全号码的文件或数据库列</block>
   <block id="c5bcbe698a08e29f3a73f73b33178fe7" category="list-text">**保护 - 低**</block>
-  <block id="8942b8664e055291e5e39d816e5d46e7" category="paragraph">超过 3 年未访问的文件</block>
   <block id="7b67d7b1e7fb500aff7c6f34e99b281b" category="list-text">**保护 - 中等**</block>
-  <block id="6c15cae74da0ae1c51b06ea41b437e7d" category="paragraph">包含具有个人数据标识符（包括身份证号码、税务识别号、驾驶执照号码、药品 ID 或护照号码）的文件或数据库列的文件</block>
   <block id="67b38a87fd423cd16109e7aa22a63937" category="list-text">**敏感个人数据 - 高风险**</block>
   <block id="375ac9949171e44e5a3bcb3367e9d309" category="paragraph">包含超过 20 个敏感个人数据标识符的文件或数据库列中超过 50% 的行包含敏感个人数据</block>
   <block id="d0e6c573ecf8ac47b2b78a9239242114" category="doc">NetApp Data Classification的新功能</block>
@@ -2347,7 +2302,6 @@
   <block id="6ece59dbc8c65f220411ec2ce290cfd6" category="paragraph"><block ref="6ece59dbc8c65f220411ec2ce290cfd6" category="inline-image-macro-rx" type="image"></block></block>
   <block id="2727f68982ff25e8b3c57e026120561d" category="section-title">2025年12月8日</block>
   <block id="3b02682cee7334412169a53934571445" category="sidebar">监控系统健康状况</block>
-  <block id="199728aa05786f9f41b3140d025353e2" category="list-text">数据分类必须运行在专用主机上。主机不能与其他应用程序或第三方软件（例如防病毒软件）共享。</block>
   <block id="ac5df91391e146d13ac61a909161e5e5" category="paragraph">你可以 <block ref="b05bc1a82ba8aa93695b18917e23ffd8" category="inline-link-macro-rx"></block> 在您网络中的 Linux 主机上，或者在云端的 Linux 主机上。如果控制台代理安装在本地，您也可以在本地安装数据分类。</block>
   <block id="6d69772abdf589ea602f8071cbf783ed" category="paragraph">要在您的云提供商环境中创建控制台代理，请参阅：</block>
   <block id="57d97cf09f86f81d75b459840c0ba8eb" category="list-text"><block ref="57d97cf09f86f81d75b459840c0ba8eb" category="inline-link-rx"></block></block>
@@ -2428,8 +2382,6 @@
   <block id="9d0d45f702bd2dff4853a9920dd0f534" category="list-text"><block ref="9d0d45f702bd2dff4853a9920dd0f534" category="inline-xref-macro-rx"></block></block>
   <block id="14e54339fc3ec740d220afd6b1ee35ed" category="summary">自定义NetApp Data Classification中过期数据的定义，使报告符合您的组织需求。</block>
   <block id="b5a4424f99a791a0f222cc5ae7923d73" category="doc">在NetApp Data Classification中自定义过期数据定义</block>
-  <block id="9c7dd10cb5831cf239a4bc5dedbb332b" category="paragraph">NetApp Data Classification可识别过时数据，帮助您发现节省成本的机会和治理风险。由于不同组织环境中对过时数据的定义可能有所不同，因此您可以自定义数据分类如何定义过时数据。</block>
-  <block id="a19fda4781709630dbfb543922e4d612" category="paragraph">过期数据可以根据其上次访问时间或上次修改时间来定义。时间段选择范围从 6 个月前到 10 年前。</block>
   <block id="24ece81002d5816b98626cc57ced872d" category="paragraph">默认情况下，如果数据上次修改时间距今已有三年，则该数据被视为过期数据。</block>
   <block id="c3d635823e7267511f7a0ba59b131053" category="list-title">定义过期数据</block>
   <block id="656961d589e5ba765f1a77e91cdda2d0" category="list-text">选择过期数据定义的时间段。</block>
@@ -2525,7 +2477,6 @@
   <block id="fe3ff1241868ed00f70bff14bc52b03f" category="paragraph">主机上的 Data Classification 软件已升级。更新可能需要 5 至 10 分钟。</block>
   <block id="49b552306f6783aaacb171a8b657cff7" category="paragraph">您可以通过检查 Data Classification UI 页面底部的版本来验证软件是否已更新。</block>
   <block id="cba92860b6fdcba3c2c5e8085cf4c2b9" category="paragraph">BlueXP classification 支持工作环境的批量操作。您可以选择启用映射扫描、启用映射和分类扫描、禁用扫描或在工作环境中跨卷创建自定义配置。如果您为单个卷进行选择，它将覆盖批量选择。要执行批量操作，请导航到**配置**页面并进行选择。</block>
-  <block id="c360e0cba3ce8612a20efd7da0fa5d7a" category="paragraph">要进入 Swagger，您需要 Data Classification 实例的 IP 地址。对于云部署，您将使用公用 IP 地址。然后，您需要进入此端点：</block>
   <block id="421d31e2b03d6dcfd776134e6cc90fb8" category="list-text">在治理仪表板的每个节省机会图块中，选择 *优化存储* 以在调查页面中查看筛选结果。要发现您应该删除或分层到更便宜存储的任何数据，请调查 _节省机会_。</block>
   <block id="18b124736f5cbc7b1873c54b1dac2d6f" category="paragraph">NetApp Data Classification 会扫描您选择的存储库中的数据（卷、数据库架构或其他用户数据），以识别个人数据和敏感数据。Data Classification 然后会映射您的组织数据，对每个文件进行分类，并识别数据中的预定义模式。扫描结果是个人信息、敏感个人信息、数据类别和文件类型的索引。</block>
   <block id="115a395f1bda3cdb62e75cfe1529d431" category="paragraph">有关详细信息，请参见 <block ref="a35c82bf99053365807ff01dc40bc5d1" category="inline-link-macro-rx"></block>。</block>
@@ -2601,7 +2552,6 @@
   <block id="2bd444b4fd657b2b6e6cad3cc0ac0a80" category="doc">在具有互联网访问权限的主机上安装 NetApp Data Classification</block>
   <block id="68e669f4da53f4693708a3699bcf0534" category="paragraph">要在网络中的 Linux 主机或具有互联网访问权限的云中的 Linux 主机上部署 NetApp Data Classification，需要在网络或云中手动部署 Linux 主机。</block>
   <block id="9436d99a3557748cc8540f514bc0f9ff" category="paragraph">在安装和使用 Data Classification 之前，需要 Console 代理。在大多数情况下，在尝试激活 Data Classification 之前，您可能已经设置了 Console 代理。</block>
-  <block id="27e351ceaea88bb8b92ed4c0302d28fd" category="doc">选择您的 NetApp Data Classification 部署方法</block>
   <block id="f15acb0d4fe22bbfd7a457efbbb0c466" category="doc">在 NetApp Data Classification 中查看合规性报告</block>
   <block id="d8a9eef33f1bf33c7498d8f206f3d120" category="doc">使用 NetApp Data Classification 调查组织中的数据</block>
   <block id="12c9b2fe1ef95f2e5943fca98c33135f" category="doc">在 NetApp Data Classification 中更改扫描设置</block>
@@ -2617,14 +2567,12 @@
   <block id="d939a4c3efbccb14bb6a8b8ec450f62d" category="doc">使用 OVA 部署 Data Classification</block>
   <block id="c58a3e421744f0b78f692f20d074d1f6" category="paragraph">NetApp Data Classification 现在支持使用 VMware Open Virtual Appliance (OVA) 进行部署，为本地 VMware vSphere 环境提供了简化的部署策略。</block>
   <block id="1a4ea23de9d17b2e28a82a012795f402" category="paragraph">有关详细信息，请参见 <block ref="671ddfd34f6defdc139134bff6f63dc9" category="inline-link-macro-rx"></block>。</block>
-  <block id="8744e3889336c440e17e4a85c0573d80" category="paragraph">NetApp Data Classification 软件必须在满足特定操作系统要求、RAM 要求和软件要求的主机上运行。在云中部署 Data Classification 时，我们建议您使用具有"大"特征的系统来实现全部功能。</block>
   <block id="da49eae2f2697eebbdfcb923e399ee06" category="paragraph">在下表中，如果标记为"默认"的系统在安装 Data Classification 的区域中不可用，则将部署表中列出的下一个实例类型。</block>
   <block id="6b9707300ae2253b20a1508cdef29b86" category="inline-link-macro">配置对数据源的扫描</block>
   <block id="32c268474be77292e0a04f91871ff5ae" category="list-text"><block ref="32c268474be77292e0a04f91871ff5ae" category="inline-link-macro-rx"></block></block>
   <block id="37bdabd730f5e2aa9c95ca046c4a528d" category="list-text">从<block ref="0a75c5e2697813218978a09f1ac8297e" category="inline-link-rx"></block>下载 Data Classification 软件。选择名为 *DATASENSE-INSTALLER-&lt;version&gt;.tar.gz* 的文件。</block>
   <block id="3990c3483164e3d71f7feb035dcc5d2e" category="summary">NetApp Data Classification 支持使用 Open Virtual Appliance (OVA) 为本地 vSphere 环境进行部署。OVA 部署方法提供了一个预先验证的 NetApp 托管环境，以简化部署。</block>
   <block id="d9a33ab3030c9b5fd7a102e28aba7be3" category="doc">使用 VMware Open Virtual Appliance 部署 NetApp Data Classification</block>
-  <block id="a130e61bd4b704e7fe34c433d0d11621" category="paragraph">NetApp Data Classification 支持使用 VMware Open Virtual Appliance (OVA) 进行部署，提供托管包以在本地 VMware vSphere 环境中安装和运行 Data Classification。OVA 部署方法提供了一个预先验证的 NetApp 托管环境，以简化部署。</block>
   <block id="3aa8474d5b875cbd9fa36a9b295450c1" category="paragraph">对于新的基于 VMware 的部署，建议使用此方法。</block>
   <block id="86b7d468352815e2bd2fcebcf1707ed0" category="paragraph">在使用 OVA 文件安装 NetApp Data Classification 之前，必须具有：</block>
   <block id="e6c02e5ccba91b0f8a2da6080936e5f5" category="list-text">VMware vSphere 环境</block>
@@ -2644,7 +2592,6 @@
   <block id="8958a7a71bfe0f4a5a40d760f7e3c2f6" category="cell"><block ref="8cd39dc4f7544e158d7ef1dfbc5c4070" prefix="" category="inline-code"></block></block>
   <block id="c758b0781d6f7df6c0ae256696eddbf2" category="cell">大型生产工作负载：32 个 CPU、128 GB RAM、1 TB 磁盘</block>
   <block id="d5f0912c122421def604836efc37e147" category="cell">5 亿个文件</block>
-  <block id="39da8715f80fcb97588e0413c8d421b1" category="list-text">输入 vSphere 客户端。右键单击目标集群或主机，然后选择 *Deploy OVF Template* &gt; *Create VM from OVA*。</block>
   <block id="a86160c84f70e41fb0b3c1ec91660a92" category="list-text">上传您在第一步中下载的 OVA 文件。</block>
   <block id="ea42daee36ca14f2930377ea9c60593a" category="list-text">指定 *VM 名称* 和目标数据中心、主机或集群和数据存储库。</block>
   <block id="0a9aa37d2e353e096772c5f826a07f7f" category="list-text">接受 NetApp 最终用户许可协议。</block>
@@ -2663,13 +2610,9 @@
   <block id="f1cbf08f5744cd499f0689de8053c832" category="list-text">从 <block ref="1853466d175c8da4cfe77a84a98fc767" category="inline-link-macro-rx"></block> 下载 Data Classification 软件。</block>
   <block id="6cac65ee9c5b85cb06427233e5bdb208" category="paragraph">选择名为 *DATASENSE-INSTALLER-&lt;version&gt;.tar.gz* 的文件。</block>
   <block id="4d4bda9c294a00ba7df9db822f19e797" category="list-text">选择 *Deploy Classification*。</block>
-  <block id="d9f71f47f93d634da4ff095ee023a20e" category="list-text">使用管理员用户通过 SSH 连接到 OVA 设备。</block>
   <block id="b49d72dce505eca7dd3d8a331d97211c" category="list-text">运行生成的安装命令以完成安装并向组织注册系统。</block>
-  <block id="2e64cc6066537ce6e812349f63c7e206" category="paragraph">您可以通过不同的方式部署 NetApp Data Classification。查看可用的方法，选择最适合您需求的方法。</block>
   <block id="30dabb33051152f55606045c5b5163f8" category="section-title">本地安装脚本</block>
-  <block id="c0dd91183d065fa262aad92cd66f17bf" category="paragraph">具有 Internet 访问权限的 Linux 主机上的安装和没有 Internet 访问权限的 Linux 主机上的本地安装都使用安装脚本。脚本首先检查系统和环境是否满足先决条件。如果满足先决条件，则开始安装。</block>
   <block id="4fabfbf691d67364aed0fc8d0476cd38" category="inline-link-macro">验证您的 Linux 主机是否已准备好安装 Data Classification</block>
-  <block id="4ad6bc72849add23a7cdca295638a87d" category="paragraph">有一个单独的软件包可用于验证您的 Linux 的准备情况。要运行验证包，请参见<block ref="a3ff8db6958b78e3d36fc9bc3fcfe254" category="inline-link-macro-rx"></block>。</block>
   <block id="c4bc4e2f20f342faa62434be75cb6ee5" category="paragraph">*版本 1.53*</block>
   <block id="8411d6925cd29126d060394c08a4b4ca" category="paragraph">*版本 1.52*</block>
   <block id="65a0258fc15834bf0f84ceaa52ada501" category="paragraph">*版本 1.51*</block>
@@ -2716,7 +2659,6 @@
   <block id="ef6714f5aeceef76c2ac34e1adaeefa3" category="paragraph">对于 CIFS 卷/文件共享，如果要确保您的文件"上次访问时间"未被 Data Classification 扫描更改，则用户应具有写入属性权限。如果可能，我们建议将 Active Directory 配置的用户设置为组织中具有所有文件权限的父组的一部分。</block>
   <block id="e4f6181944f0dc7535179eb25f2c38b5" category="paragraph">Data Classification 安装脚本包含一个测试脚本，以确保您的环境满足要求。您可以单独运行此脚本，以在运行安装脚本之前验证 Linux 主机的就绪性。</block>
   <block id="a10f0eec47f9088e070063edbfdc4194" category="sidebar">NetApp Data Classification 使您能够在组织的混合多云中扫描和分类数据。Data Classification 利用人工智能驱动的自然语言处理 (NLP) 进行上下文数据分析和分类，为您提供对数据的可操作见解，以解决合规性要求、检测安全漏洞、优化成本和加速迁移。</block>
-  <block id="0997d7248674796f4e9772751d9f8905" category="paragraph">您可以随时从配置页面开始或停止对任何系统的扫描。您还可以将扫描从仅映射扫描切换到映射和分类扫描，反之亦然。建议扫描系统中的所有卷。</block>
   <block id="42ce018d4794bc10a2de7729c1be000e" category="list-text">*仅映射扫描*仅提供您的数据的高级概览。映射可以非常快速地在数据源上完成，因为它不会访问文件以查看其中的数据。</block>
   <block id="cdd10c18a4e0061a31cb6aef6cce9d9b" category="paragraph">您可能会受益于使用仅映射扫描快速扫描数据以识别需要更多研究的数据源，然后仅在需要的数据源或卷上启用映射和分类扫描。</block>
   <block id="d3f4fe41f6b9f72067ddd679470cf2f2" category="paragraph">优先级仅分配给仅 Map 扫描，而不分配给 Map 和 classify 扫描。</block>
@@ -2733,12 +2675,10 @@
   <block id="965d40b67934a8f4646edf9fa0e700cc" category="list-text">您可以对一个或多个数据源启用扫描。</block>
   <block id="041395d90e0ff197d7658ae6f6563b58" category="section-title">映射和完整扫描</block>
   <block id="22c39fbe76aa470b7877ac4b8c269e52" category="list-text">**仅映射扫描**仅提供数据的高级概览，并在选定的数据源上执行。仅映射扫描比完整扫描花费的时间更少，因为它们不访问文件以查看内部数据。您可能希望首先执行此操作以确定研究区域，然后对这些区域执行完整扫描。</block>
-  <block id="216abd2c1f6ae4c20ff4033a97619b05" category="list-text">**完整扫描**可对您的数据进行深度扫描。完整扫描包括仅映射扫描和文件内的数据分类。</block>
   <block id="a0c0b27235986ec7aa7ae7bb9a9c668e" category="paragraph">有关仅映射扫描和完整扫描之间差异的详细信息，请参见 <block ref="323939a2597e9b17834689d82c0946fb" category="inline-link-macro-rx"></block>。</block>
   <block id="5ab7b3af0a0e193e3b83ae51e966dbce" category="inline-link-macro">了解映射和分类扫描之间的区别</block>
   <block id="02614bcf82c61a4fbe02e60329718d62" category="paragraph">在最初添加新的数据源时，您还可以选择仅执行映射扫描或完全扫描。映射可以非常快速地在您的数据源上完成，因为它不会访问文件内部的数据。<block ref="3ab547d3f21adb58594a31c5258e2654" category="inline-link-macro-rx"></block>.</block>
   <block id="0d3599d119195f22defab144ac7686d8" category="paragraph">当 Data Classification 使用仅映射扫描扫描将冷数据分层到对象存储的卷时，它会扫描所有数据--本地磁盘上的数据和分层到对象存储的冷数据。对于实施分层的非 NetApp 产品也是如此。</block>
-  <block id="2da1890c189ef0fa38d3d53cc9cf8ee8" category="paragraph">仅映射扫描不会加热冷数据：它保持冷态并保留在对象存储中。另一方面，如果执行完整扫描，某些配置可能会加热冷数据。</block>
   <block id="9a359b7272907e979fce955c43bd3550" category="list-text">*数据分类深度扫描（全扫描）*：Data Classification 在整个环境中使用标准协议和只读权限扫描数据。选定文件会被打开并扫描，以查找与业务相关的敏感数据、私人信息和与勒索软件相关的问题。</block>
   <block id="4029bdbd0165ca9b5362505519c89547" category="list-text">选择"查看所有权限"按钮时，您可以看到每个文件和目录的 <block ref="3e9bb1533fcbed587af1c2c23ff12e21" category="inline-link-macro-rx"></block>。</block>
   <block id="574b787aab93bac5079f73578cff6c98" category="list-text">切换到 **Settings** 选项卡。</block>
@@ -2805,7 +2745,6 @@
   <block id="c5efbb0c5c86f10e09723fd321118168" category="list-text">在对话框中，输入 "uninstall" 以继续断开 Data Classification 实例与 Console 代理的连接。选择 **Uninstall** 进行确认。</block>
   <block id="9b70df306d1f1719fd9d70e02911394c" category="section-title">2026 年 5 月 11 日</block>
   <block id="bbb6c300cb8841042895c9d8861857a2" category="paragraph">*版本 1.54*</block>
-  <block id="4c6fc95f3cbd5ec1525e1e6fc454b0a0" category="admonition">仅当您启用了对所有卷的扫描时，才会自动扫描添加到系统中的新卷。如果您仅在特定卷上启用了扫描，则必须在新添加的卷上手动启用扫描。</block>
   <block id="d8ec5f9e43a5c50ccad1744ea2a31c6e" category="list-text">识别要扫描的系统。选择 **激活扫描**。在下拉列表中，选择 **扫描所有卷：完全扫描**、**扫描所有卷：仅映射** 或 **管理扫描** 以打开系统菜单并在特定卷上配置扫描。</block>
   <block id="a8349eec03103165ecc719d7e32b3318" category="paragraph">要启用或禁用单个卷的扫描，请在列表中查找卷。在扫描类型列中，选择 **仅映射** 或 **完全扫描**。</block>
   <block id="cf975b28ba57e8d6ba85ec36d74a06c3" category="section-title">合规管理员 IAM 角色</block>
@@ -2816,7 +2755,6 @@
   <block id="c105c16486992d9ad71af50fd3100019" category="paragraph">有关详细信息，请参见 <block ref="96736731356e89817dd51fb3ef396df7" category="inline-link-macro-rx"></block>。</block>
   <block id="3b25e99cf35d3d075098a86e0854063e" category="paragraph">Data Classification 捕获元数据，例如：文件名、权限、创建时间、上次访问和上次修改。这包括 Data Investigation Details 页面和 Data Investigation Reports 中显示的所有元数据。</block>
   <block id="9dda8f9b32e4530c6a33ed3ca126bddd" category="list-text">在报告图块中，在完整数据映射概览报告标题中选择 **下载** 按钮。</block>
-  <block id="e963c800edae5dd04e2ad17bb722cbf6" category="paragraph">如果您还没有 Console 代理，请在云提供商中创建 Console 代理。请参阅<block ref="b2c450c7df7c979218a1429cc503ab8d" category="inline-link-rx"></block>或<block ref="7691630da4595c7d76220391074f5afa" category="inline-link-rx"></block>，或<block ref="8606c10a78408f0e631fb74a4fa73403" category="inline-link-rx"></block>。在大多数情况下，您可能在尝试激活 Data Classification 之前已经设置了 Console 代理，因为大多数<block ref="5a10f16ec2dbaf433a4be955405143be" category="inline-link-rx"></block>，但在某些情况下您需要立即设置一个。</block>
   <block id="e4ba5595b199379fdf62976ff9dafe7a" category="list-text">*错误*（红点）：扫描无法完成，因为它遇到了问题。如果需要完成操作，错误将显示在"Required action"列下的工具提示中。否则，系统将显示"错误"状态并尝试恢复。完成后，状态发生变化。</block>
   <block id="b9ea20ef9eb4c32abc0e2419fb5f8e92" category="paragraph">有关详细信息，请参阅 <block ref="5a1aa5110d4426eba46219fc7de6d695" category="inline-xref-macro-rx"></block>。</block>
   <block id="2b038039f3ef8f9ce689f8c48df69b42" category="list-text">在 **文件属性** 下拉菜单中，选择是否要根据 *上次访问* 或 *上次修改* 的时间定义过时数据。</block>
@@ -2831,17 +2769,12 @@
   <block id="2c230f06afd3e4f3ed09632a70041ab6" category="paragraph">此版本的 Data Classification 包括安全性改进和性能增强。</block>
   <block id="3e323562bd488e4cbd90a025b9424181" category="section-title">2026 年 6 月 08 日</block>
   <block id="1dc91751896208f145bedd2bec6c3c49" category="paragraph">*版本 1.55*</block>
-  <block id="400d643b71c3364f054f36d1a364b010" category="paragraph">默认情况下，*无写入权限扫描*选项处于禁用状态。这意味着，如果 NetApp Data Classification 没有适当的写入权限，系统将不会扫描文件，因为 NetApp Data Classification 无法将"上次访问时间"还原为原始时间戳。如果您的系统可以容忍上次访问时间被修改，请选择此选项。<block ref="916573eea998ab8bbc3e4ef591a53b7d" category="inline-link-macro-rx"></block>。</block>
-  <block id="08d690ae4b804cef391f5252bd5c8790" category="paragraph">NetApp Data Classification 在扫描数据源和系统时收集元数据。大多数元数据可用，但某些属性并非适用于所有协议。</block>
   <block id="248175bb24e6c3f827fdcf2829459c43" category="cell">_上次访问时间_</block>
   <block id="8bf7825b2500bcd9e4136974d34b441d" category="cell">_上次修改时间_</block>
   <block id="f0561a3763aafb48cd008a051f3c7fc9" category="list-text">较早版本的 Windows 操作系统（例如，Windows 7 和 Windows 8）默认情况下禁用"上次访问时间"属性的收集，因为它可能会影响系统性能。如果未收集此属性，基于"上次访问时间"的 Data Classification 分析将受到影响。如果需要，您可以在这些较旧的 Windows 系统上启用上次访问时间的收集。</block>
   <block id="85d5603a6e68c4c44680e10abf168fa3" category="section-title">上次访问时间</block>
-  <block id="6d08aea005b1d5d4f7acfd946936e69f" category="paragraph">当 Data Classification 从文件共享中提取数据时，操作系统将其视为访问事件，并相应地更新"上次访问时间"。扫描后，Data Classification 会尝试将上次访问时间还原为原始时间戳。如果 Data Classification 在 CIFS 中没有写属性权限，或者在 NFS 中没有写权限，则系统无法将上次访问时间还原为原始时间戳。</block>
-  <block id="fc6dae26cc8f14598d77a643ee9241e1" category="paragraph">默认情况下，Data Classification 在没有还原原始时间戳的写入权限时不会扫描文件。如果您的数据可以容忍上次访问时间未重置为原始时间戳，请在系统配置页面中启用 *Scan without write permissions*。</block>
   <block id="735015b572b2dc81aeebb2df9ee39c93" category="inline-image-macro">显示开关的屏幕截图，即使 Data Classification 没有正确的权限将上次访问时间恢复为原始时间戳，也可使用该开关让 Data Classification 扫描您的文件。</block>
   <block id="7bcb97cafb36c44f084efcbc1c5be830" category="paragraph"><block ref="7bcb97cafb36c44f084efcbc1c5be830" category="inline-image-macro-rx" type="image"></block></block>
-  <block id="a7ad8a73e69c5d5f2aa0b3925d314af6" category="admonition">配置了 SnapLock 的 ONTAP 卷具有只读权限，并且无法将上次访问时间还原为原始时间戳。</block>
   <block id="8cdefa787a746da6737b670208407756" category="list-text">默认情况下，如果 Data Classification 在 CIFS 中没有写属性权限，或者在 NFS 中没有写权限，系统将不会扫描卷中的文件，因为 Data Classification 无法将"上次访问时间"还原为原始时间戳。如果您不在乎上次访问时间是否重置，请选择 *Or select scanning type for each volume*。生成的页面有一个您可以启用的设置，以便 Data Classification 将扫描卷，而不管其权限如何。</block>
   <block id="48d7af530cc27d49af5ade8fe42c3203" category="list-text">Data Classification 无法从 7-Mode 系统中提取权限或"上次访问时间"。</block>
   <block id="d286f8a3091b047a9ce2123e0d54cc64" category="admonition">系统概述页面具有默认情况下禁用的 *Scan without write permissions* 选项。如果 Data Classification 没有相应的权限，它将不会扫描文件，因为 Data Classification 无法将"上次访问时间"还原为原始时间戳。+ 您可以使用 *Scan without write permissions* 选项覆盖此设置。要了解有关此选项的详细信息，请参阅 <block ref="475bb2fa4f19f7292416b967e8d92ecb" category="inline-link-macro-rx"></block>。</block>
@@ -2858,8 +2791,6 @@
   <block id="a0cea6bf19dc575d443135e2757e9433" category="paragraph">数据分类现在在配置菜单中提供了 *Active scans* 选项卡，为管理扫描提供了增强的体验。Active scans 选项卡提供了您已激活扫描的所有卷的概述，并提供熟悉的筛选器以对资源进行排序。该选项卡还提供了一个集中位置，用于确定扫描优先级、暂停扫描和查看错误。</block>
   <block id="3a5a93243a84be3819139aaa12091950" category="inline-link-macro">管理扫描</block>
   <block id="4654bf4010ded28801b1ead2622546bd" category="paragraph">有关详细信息，请参见 <block ref="baaf78fc7ed88d18ef7a900963d01435" category="inline-link-macro-rx"></block>。</block>
-  <block id="05db99f9bf3fa30a45391861bf68ea89" category="list-text">将安装程序文件复制到虚拟机主机：<block ref="074de13e1cbe978eb55769428ed6d266" prefix=" " category="inline-code"></block>。</block>
-  <block id="113d759ea479c7065aec91bafa8eea6a" category="list-text">在主机上解压缩安装程序文件。</block>
   <block id="a7ddf9b71123a47ee9a5c6dbd14045c6" category="list-text">要更改单个存储桶、共享或卷的扫描类型，请选择 **Active scans** 选项卡。应用相应的筛选器以标识要修改的资源。</block>
   <block id="32ac8127b347019da93e705c38cb8c41" category="paragraph">在扫描类型列中，选择指定资源并将其更改为**仅映射**或**完全扫描**。</block>
   <block id="26a9735f63e866a3d0de3e4e266e7af8" category="list-text">选择**Active scans**选项卡。</block>
@@ -2869,4 +2800,79 @@
   <block id="05ad566aec59d2434a4789dad053f408" category="paragraph">*版本 1.56*</block>
   <block id="2a6207bf09c73302b5baadda003d21a2" category="paragraph">NetApp Data Classification 使您能够对在调查仪表板中发现的文件执行操作。筛选数据后，您可以复制、移动和删除非结构化数据以提高合规性，例如，通过将敏感文件移动到更安全的位置，或者通过删除旧文件或重复文件来节省成本。</block>
   <block id="f011267af7448f5cee47e71e75b30301" category="paragraph">在调查仪表板上筛选数据以发现节省空间和成本的机会时，您可以删除这些文件。您只能删除非结构化文件。</block>
+  <block id="83acebb976e3ef6ea0b5028ba9f6ec61" category="paragraph">+ 若要确保数据分类扫描不会更改文件的"上次访问时间"，请在 CIFS 中为 Active Directory 用户配置写入属性权限，或在 NFS 中配置写入权限。如果可能，请将 Active Directory 用户配置为组织中对所有文件具有权限的父组的一部分。</block>
+  <block id="820ccacca4d9b319f70ac3b2d6a554d0" category="paragraph">您可以随时从配置菜单开始或停止对任何系统的扫描。您还可以将扫描从仅映射扫描切换为完全扫描，反之亦然。</block>
+  <block id="d924df34155c96f7b69a4670206f2357" category="paragraph">默认情况下，*无写入权限扫描*选项处于禁用状态。这意味着，如果 Data Classification 没有适当的写入权限，系统将不会扫描文件，因为 Data Classification 无法将"上次访问时间"还原为原始时间戳。如果您的系统可以容忍上次访问时间被修改，请选择此选项。<block ref="916573eea998ab8bbc3e4ef591a53b7d" category="inline-link-macro-rx"></block>。</block>
+  <block id="c95d86ab5258661f46b408abab24b335" category="admonition">仅当您为所有卷启用了扫描时，添加到系统中的新卷才会自动被扫描。如果您仅在某些卷上启用了扫描，则必须在新添加的卷上手动启用扫描。</block>
+  <block id="533019dd2d13b284e4074d5fc5486981" category="list-text">Data Classification 必须在专用主机上。该主机不能与其他应用程序或第三方软件（如防病毒软件）共享。</block>
+  <block id="6f8540c98f414e05fe3d89ecd544ad3c" category="list-text">*Red Hat Subscription Management*：主机必须在 Red Hat Subscription Management 中注册。如果未注册，则系统无法在安装过程中访问存储库以更新所需的第三方软件。</block>
+  <block id="8d08fccda0893d8d40e2c5d869a5a753" category="list-text">配置完所有过滤器特性后，选择*保存查询*。</block>
+  <block id="e222598bc566cac0f43ace03c8e6f293" category="paragraph">创建搜索或策略后，您可以在**已保存的查询**选项卡中查看它。</block>
+  <block id="dacf5aea7e7319324c9628d70a61bee9" category="paragraph">使用 NetApp Data Classification REST API 访问 Web UI 中可用的相同功能。</block>
+  <block id="2785718a055ce3eb6cb5ed15935f7914" category="list-text">数据以 JSON 格式导出（易于解析并推送到第三方应用程序，例如 Splunk）</block>
+  <block id="5654ffd000b9fbe18c30b01a639117e0" category="paragraph">例如，您可以找到不含特定个人身份信息 (PII) 的文件（此功能在 UI 中不可用）。您还可以排除导出操作的特定字段。</block>
+  <block id="9fc8ab2cce2e84a70b93bbab4bd2e736" category="paragraph">要访问 Swagger，需要 NetApp Data Classification 实例的 IP 地址。对于云部署，请使用公用 IP 地址。然后需要访问此端点：</block>
+  <block id="a7af04a4f6baaf0f19d1c0df5a362c7f" category="paragraph">您需要获取系统的所有相关字段和选项，才能在"调查"选项卡中查看所有筛选器。</block>
+  <block id="ff54c307542c9abb29acf27c12ae98b6" category="paragraph">使用请求参数中的响应筛选要复制的文件。</block>
+  <block id="7365fe263e123fa4b8618090c10eaad8" category="paragraph">创建复制操作：</block>
+  <block id="33fc5c0160f0350d4934cdd9f713f8ac" category="paragraph">此 API 允许您创建多个操作。</block>
+  <block id="1a33b468af6ff748a98764d1235e6249" category="paragraph">NetApp Data Classification 是 NetApp Console 中的数据治理服务，可扫描您的本地和云数据源，以映射和分类数据并识别私人信息。它可以帮助您降低安全性和合规性风险，降低存储成本，并支持数据迁移项目。</block>
+  <block id="81bee52bd79fbafb6488e16f85f33023" category="admonition">从版本 1.31 开始，数据分类可作为 NetApp Console 的核心功能。无需支付额外费用。无需数据分类许可证或订阅。+ 如果您一直在使用旧版 1.30 或更早版本，则该版本在您的订阅到期之前可用。</block>
+  <block id="d07b485359c52169277c3ff7aaed95d4" category="paragraph">NetApp Console 提供跨本地和云环境的 NetApp 存储和数据服务的企业级集中管理。访问和使用 NetApp 数据服务需要使用 Console。作为管理界面，它使您能够从一个界面管理多个存储资源。Console 管理员可以控制企业内所有系统对存储和服务的访问。</block>
+  <block id="9e7e966e8dd8a4b11f1fc4cc3a27b1f3" category="list-text">识别个人身份信息(PII)。</block>
+  <block id="be79c6f9ac15f1838890e37d04c74a9a" category="paragraph">数据分类提供了有助于降低存储总拥有成本 (TCO) 的工具。您可以使用数据分类来：</block>
+  <block id="361ec1b9b487842d75e66fa45e2f85c2" category="paragraph">数据传输成本取决于您的设置。如果 NetApp Data Classification 实例和数据源位于相同的可用区域和区域，则没有数据传输成本。但是，如果数据源（如 Cloud Volumes ONTAP 系统）位于_不同_的可用区域或区域，则云提供商将向您收取数据传输费用。有关更多详细信息，请参阅以下链接：</block>
+  <block id="eb2b1d84772eaf7263ffe839f723f811" category="list-text">**完整扫描**可对您的数据进行深度扫描。完整扫描包括仅地图扫描和文件内数据的分类。</block>
+  <block id="1e7afecd12f3ad2f3b36c9bc5c65b8a3" category="paragraph">使用此常见问题解答查找有关 NetApp Data Classification 的常见问题的快速答案。</block>
+  <block id="c7a0b68ab5e1b9989e75208e4b60c482" category="paragraph">数据分类会在 NetApp Console 系统和存储系统旁边部署另一层 AI。然后，它会扫描卷、存储桶、数据库和其他存储帐户上的数据，并对其找到的数据见解编制索引。数据分类利用人工智能和自然语言处理，而不是通常围绕正则表达式和模式匹配构建的替代解决方案。</block>
+  <block id="792306851cb54cc02061a869562290a4" category="paragraph">Data Classification 使用人工智能来提供对数据的上下文理解，以实现准确的检测和分类。它由人工智能驱动，因为它是为现代数据类型和规模而设计的。它还了解数据上下文，以提供强大、准确的发现和分类。</block>
+  <block id="8808538d9e96ef9be943cb00144b2422" category="paragraph">扫描性能可能因网络带宽和您环境中的平均文件大小而异。它还可能取决于主机系统的大小和位置（即是否在云中或本地）。有关详细信息，请参见 <block ref="a3df54ddf9d7afe458352d9d936eb35c" category="inline-link-macro-rx"></block> 和 <block ref="a5b872c942a928a25b61050c0d988d76" category="inline-link-macro-rx"></block>。</block>
+  <block id="e4f4d44ffb582b26687ab77d79db13bf" category="paragraph">要完全删除 Data Classification 实例，请从云提供商的门户或本地位置手动删除 Data Classification 实例。</block>
+  <block id="58bd3dbeeaebd8bd98c21361d17c5e4e" category="paragraph">仅映射扫描不会加热冷数据：它会保持冷态并保留在对象存储中。另一方面，如果执行完整扫描，某些配置可能会加热冷数据。</block>
+  <block id="594b91969de4b3e8751ae6329ba37816" category="paragraph">当 NetApp Data Classification 检测到个人身份信息 (PII) 或执行 DSAR 搜索时，仅支持以下文件格式：</block>
+  <block id="81ff94e423f4efc455b51a1185448a7f" category="paragraph">NetApp Data Classification 使您可以对数据源运行仅映射扫描或完全扫描。仅映射扫描仅提供数据的高级概览，而完全扫描则提供数据的深度扫描。仅映射扫描可以非常快速地对数据源执行，因为它们无需访问文件即可查看其中的数据。</block>
+  <block id="c2fcc0103968e36bbcfb33c6e05a6c11" category="paragraph">不可以。在您的浏览器和数据分类实例之间发送的私人数据使用 TLS 1.2 进行端到端加密，这意味着 NetApp 和第三方无法读取它。除非您请求并批准访问，否则数据分类不会与 NetApp 共享任何数据或结果。</block>
+  <block id="d33287bf12c56cd5e0ae7edf2fe62750" category="paragraph">NetApp Console 让您几乎可以在任何地方扫描和报告系统，包括本地、云和混合环境。Data Classification 通常使用 SaaS 模型进行部署，其中服务通过 Console 界面启用，无需安装硬件或软件。即使在这种点击运行部署模式下，无论数据存储是在本地还是在公共云中，都可以进行数据管理。</block>
+  <block id="c2b6da2d4c3663504314e2d7248d0d46" category="paragraph">NetApp Data Classification 在扫描数据源和系统时收集元数据。某些元数据属性并非适用于所有协议。</block>
+  <block id="debf3e6e945e7fbdb447ffb61f557199" category="cell">不可用（Linux 不支持）</block>
+  <block id="f873725d05f920f88082d8cf5804fd53" category="paragraph">当 NetApp Data Classification 从文件共享中提取数据时，操作系统将其视为访问事件，并相应地更新"上次访问时间"。扫描后，NetApp Data Classification 会尝试将上次访问时间还原为原始时间戳。如果 NetApp Data Classification 在 CIFS 中没有写入属性权限，或者在 NFS 中没有写入权限，则系统无法将上次访问时间还原为原始时间戳。</block>
+  <block id="4a4f7d7dd8f83b6912dca766836e2e46" category="paragraph">默认情况下，Data Classification 在没有还原原始时间戳的写入权限时不扫描文件。如果您的数据可以容忍上次访问时间未重置为原始时间戳，请在系统配置页面上启用 *Scan without write permissions*。</block>
+  <block id="2a0f73140238b60fd86ff11bd66184b0" category="admonition">配置了 SnapLock 的 ONTAP 卷具有只读权限，并且无法将上次访问时间还原为原始时间戳。</block>
+  <block id="17ceedeea11758f3c5c60288d5b8cf7e" category="paragraph">NetApp 数据分类软件必须在满足特定操作系统要求、RAM 要求和软件要求的主机上运行。在云中部署数据分类时，请使用具有"大"特征的系统以实现完整功能。</block>
+  <block id="fd1f124f20efe05160a442217b5561d7" category="list-text">在目录调查期间，不提供按目录计算个人身份信息 (PII) 数据数量的选项。</block>
+  <block id="9e236df86e964bef7fcc51a227a55889" category="paragraph">请注意，您也可以<block ref="5be30f09756f4a63d11643ef4bf59d3f" category="inline-link-macro-rx"></block>。如果您希望使用也位于本地的 NetApp Data Classification 实例扫描本地 ONTAP 系统，这种类型的安装可能是一个不错的选择——但这不是必需的。无论您选择哪种安装方法，软件的功能都完全相同。</block>
+  <block id="e7403f206495eaa7a8b4ad8b82d44847" category="paragraph">如果您还没有 Console 代理，请在云提供商中创建 Console 代理。请参阅<block ref="b2c450c7df7c979218a1429cc503ab8d" category="inline-link-rx"></block>或<block ref="7691630da4595c7d76220391074f5afa" category="inline-link-rx"></block>，或<block ref="8606c10a78408f0e631fb74a4fa73403" category="inline-link-rx"></block>。在大多数情况下，您可能在尝试激活 Data Classification 之前已经设置了 Console 代理，因为大多数<block ref="5a10f16ec2dbaf433a4be955405143be" category="inline-link-rx"></block>，但在某些情况下，您需要立即进行设置。</block>
+  <block id="2024235cc750e8a78398d856645b6221" category="paragraph">在某些情况下，必须使用部署在特定云提供商中的控制台代理：</block>
+  <block id="8be6fc274612dd95c5c61096d76101f7" category="doc">在专用模式下在 Linux 主机上安装 NetApp Data Classification</block>
+  <block id="f986d80be616be392eef42e61eaa03f3" category="paragraph">使用“私有模式”在无互联网访问的本地站点中的 Linux 主机上安装 NetApp Data Classification。此部署使用安装脚本，并使 Data Classification 实例与 NetApp Console SaaS 层保持断开连接，从而允许您在隔离的环境中扫描本地数据源。</block>
+  <block id="52cc6c5c5119ce23df5222266c788298" category="paragraph">数据分类安装脚本检查系统和环境是否满足所需的先决条件。如果是，则开始安装。如果您想独立于运行数据分类安装来验证先决条件，则可以下载一个单独的软件包，该软件包仅测试先决条件。<block ref="73a6280d3a4870acf61b76881089c551" category="inline-link-macro-rx"></block>。</block>
+  <block id="65f8261465925974e48975862e4b3526" category="paragraph">使用预先验证的 Open Virtual Appliance (OVA) （一种可简化安装和操作的托管包）在本地 VMware vSphere 环境中部署 NetApp Data Classification。</block>
+  <block id="408d01175a02c0b79ef407289a1d2244" category="list-text">打开 vSphere 客户端。右键单击目标集群或主机，然后选择 *Deploy OVF Template* &gt; *Create VM from OVA*。</block>
+  <block id="f4bc6166e7df940fd2d75df3d3224895" category="list-text">通过运行 <block ref="074de13e1cbe978eb55769428ed6d266" prefix=" " category="inline-code"></block> 在 VM 主机上提取安装程序存档。</block>
+  <block id="40bd417b10a370fe4b3217e008ed97af" category="list-text">在主机上提取安装程序存档。</block>
+  <block id="56d16acd0e3bc0d5c59016cbba576fbd" category="list-text">为实例类型选择适当的*部署*选项：云或本地。</block>
+  <block id="51b7b19fce3b6bb7307e430297627254" category="list-text">出现 _Deploy Data Classification On Premises_ 对话框。将提供的命令（例如<block ref="a402a6c8a10b4c24d7596599c6dfb7db" prefix=" " category="inline-code"></block>）复制到文本文件以供日后使用。选择 *Close* 以关闭对话框。</block>
+  <block id="44ff83113f1a40ebb141ea0894346f8e" category="list-text">使用 SSH 以管理员用户身份连接到 OVA 设备。</block>
+  <block id="ce53e9a3542d9025f5fdd4f9c75fa0c0" category="doc">NetApp Data Classification 部署方法</block>
+  <block id="60da4469359085c4d992dfaf384b3652" category="paragraph">NetApp 数据分类支持针对不同网络和连接要求的几种部署方法。查看可用的方法，以选择最适合您环境的选项。</block>
+  <block id="53d94298cbe1640a4ac6a9e01e20592b" category="list-text"><block ref="953e3010369667b8110edc0847a61543" category="inline-link-macro-rx"></block>。在网络或云中的 Linux 主机上安装 Data Classification。如果您希望从位于本地的 Data Classification 实例扫描本地 ONTAP 系统，此选项可能非常有用，但并不要求将实例置于本地。</block>
+  <block id="a0ba5130f442948da538b01739337b44" category="list-text"><block ref="7ec82fd84f3aea81a9c6badedcfda318" category="inline-link-macro-rx"></block>，称为_private mode._这种类型的安装使用安装脚本，无法连接到 Console SaaS 层。</block>
+  <block id="106ac53ed99f5c31a172e50c96478261" category="paragraph">两种安装方法都使用安装脚本。该脚本检查系统和环境是否满足先决条件。如果满足，则开始安装。</block>
+  <block id="58e3f7e73b147c29d9dd8edaf5af4786" category="paragraph">有一个单独的软件包可用于验证您的 Linux 主机是否已准备就绪。要运行验证包，请参见 <block ref="a3ff8db6958b78e3d36fc9bc3fcfe254" category="inline-link-macro-rx"></block>。</block>
+  <block id="e5e50f15e110fb381ca8296c8ffdc046" category="list-text">确保 NetApp Data Classification 实例与包含 Cloud Volumes ONTAP 或本地 ONTAP 集群卷的每个网络之间存在网络连接。</block>
+  <block id="a82663d9c7605ad24dc4cbdd0e4e6983" category="paragraph">若要确保数据分类扫描不会更改文件的"上次访问时间"，请在 CIFS 中为 Active Directory 用户配置写入属性权限或在 NFS 中配置写入权限。如果可能，请将 Active Directory 用户配置为组织中对所有文件具有权限的父组的一部分。</block>
+  <block id="b413257632307fcb882ba8e50f680c0e" category="admonition">Data Classification 仅扫描卷下的一个文件共享。如果您的卷中有多个共享，则需要作为共享组单独扫描这些其他共享。<block ref="6dfc18994c4552d1f1c67fa40d6a2418" category="inline-link-macro-rx"></block>。</block>
+  <block id="a854f1390cc6770e5c3ac54f23286041" category="cell">选择每个文件检测到的敏感标识符范围。包括个人数据和敏感个人数据。在目录中进行筛选时，Data Classification 会汇总每个文件夹（和子文件夹）中所有文件的匹配项。注意：2023 年 12 月（版本 1.26.6）版本删除了按目录计算个人身份信息 (PII) 数据数量的选项。</block>
+  <block id="3210b2d3712304d5d94daabc2b9ca55d" category="paragraph">NetApp Data Classification 可识别过期数据，帮助您发现节省成本的机会并应对治理风险。自定义陈旧数据定义以满足组织的需求，并根据上次访问或上次修改的时间来识别陈旧数据。</block>
+  <block id="3ee48686bfb5ef35c021c8c597b867ba" category="paragraph">过期数据可以根据_上次访问_或_上次修改_的时间来定义。您可以选择六个月至十年的期限。</block>
+  <block id="86379cb5a875fa77c1367c58d8fb41b6" category="paragraph">NetApp Data Classification 允许您保存搜索查询并创建自定义筛选器，以便在"调查"页面中查找数据。您可以使用预定义的查询，或创建已保存的查询和策略来处理匹配数据。</block>
+  <block id="08466ab9483610bf11ec4c8d97b7de69" category="paragraph">您可以将保存的查询转换为**策略**。查询用于过滤数据，而策略允许您对数据采取行动。使用策略，您可以删除发现的数据或通过电子邮件发送相关更新。</block>
+  <block id="396db08211eecd6a0bdfd77bb1c14d74" category="paragraph">要在调查页面中显示已保存的查询结果，请选择搜索的 <block ref="aa89719a78a5f0c3ea3c4b3d03b565b2" category="inline-image-macro-rx" type="image"></block> 按钮，然后选择*调查结果*。</block>
+  <block id="6f5ceb3ee7914dcd6ecc211eaa743409" category="paragraph">您可以创建自定义保存的查询，以返回特定于贵组织的结果。返回与搜索条件匹配的所有文件和目录（共享和文件夹）的结果。</block>
+  <block id="f73a79c8c377158b52358889b7d9e09e" category="paragraph">您无法修改默认保存的查询或现有保存查询的筛选器。请查看已保存查询的调查结果，更改筛选器，然后将结果另存为新查询或策略。</block>
+  <block id="b1501778914a2b9cb038b7acb0d4c812" category="list-text">对名称和描述字段进行更改。</block>
+  <block id="994d4f6fffb91fd569c780ee4ab86568" category="paragraph">您可以选择将查询转换为策略或将策略转换为保存的查询。根据需要切换*作为策略运行*切换开关。..如果要将查询转换为策略，请选择*永久删除*或*发送电子邮件更新*。如果您选择电子邮件更新，则可以每天、每周或每月将查询结果通过电子邮件发送给_所有_ Console 用户。或者，您可以以相同的频率将通知发送到特定的电子邮件地址。</block>
+  <block id="a482ccaec906fdea018c252d7b469289" category="paragraph">包含个人或敏感个人信息的文件，最近一次修改时间超过七年</block>
+  <block id="750f1f9e452fdbe4031761e5c11be5fd" category="paragraph">超过三年未被访问的文件</block>
+  <block id="97717d7dfa17c00b3d260b7c4e76dca4" category="paragraph">包含个人数据标识符的文件或数据库列，包括身份证件号码、税号、驾驶执照号码、医疗 ID 或护照号码</block>
 </blocks>

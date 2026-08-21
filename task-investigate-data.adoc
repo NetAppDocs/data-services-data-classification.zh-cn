@@ -57,7 +57,7 @@ image:screenshot_compliance_investigation_filtered.png["在调查页面中优化
 | 敏感度等级 | 选择敏感度级别：个人、敏感个人或非敏感。 
 
 
-| 标识符数量 | 选择每个文件检测到的敏感标识符的范围。包括个人数据和敏感个人数据。在目录中过滤时，数据分类会将每个文件夹（和子文件夹）中所有文件的匹配结果汇总。注意：2023 年 12 月（版本 1.26.6）版本删除了按目录计算个人身份信息 (PII) 数据数量的选项。 
+| 标识符数量 | 选择每个文件检测到的敏感标识符范围。包括个人数据和敏感个人数据。在目录中进行筛选时，Data Classification 会汇总每个文件夹（和子文件夹）中所有文件的匹配项。注意：2023 年 12 月（版本 1.26.6）版本删除了按目录计算个人身份信息 (PII) 数据数量的选项。 
 
 
 | 个人资料 | 选择link:reference-private-data-categories.html["个人数据的类型"]。 
@@ -382,7 +382,7 @@ image:screenshot_compliance_investigation_report2.png["下载调查报告页面�
 
 .步骤
 . 在调查选项卡中，通过选择要使用的过滤器来定义搜索。看link:task-investigate-data.html["在调查页面中过滤数据"]了解详情。
-. 一旦您根据自己的喜好设置了所有过滤器特性，请选择*保存查询*。
+. 配置完所有过滤器特性后，选择*保存查询*。
 +
 image:../media/screenshot_compliance_save_as_highlight.png["屏幕截图显示了如何将过滤后的查询保存为已保存的查询。"]
 
