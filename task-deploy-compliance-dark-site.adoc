@@ -14,7 +14,7 @@ summary: 完成几个步骤即可在没有互联网访问的本地站点的 Linu
 
 
 [role="lead"]
-使用“私有模式”在无互联网访问的本地站点中的 Linux 主机上安装 NetApp Data Classification。此部署使用安装脚本，并使 Data Classification 实例与 NetApp Console SaaS 层保持断开连接，从而允许您在隔离的环境中扫描本地数据源。
+使用_私有模式_在没有互联网访问权限的本地站点（也称为离线安装或暗站点）的 Linux 主机上安装 NetApp Data Classification。此部署使用安装脚本，并保持 Data Classification 实例与 NetApp Console SaaS 层断开连接，允许您在隔离环境中扫描本地数据源。
 
 link:https://docs.netapp.com/us-en/console-setup-admin/concept-modes.html["了解 Console 代理和 Data Classification 的不同部署模式"^]。
 
@@ -28,7 +28,7 @@ TIP: 对于本地 VMware vSphere 部署，Data Classification 支持简化的lin
 [[supported-data-sources]]
 == 支持的数据源
 
-在安装专用模式（有时称为"离线"或"暗"站点）时，Data Classification 只能扫描来自本地站点的数据源的数据。此时，Data Classification 可以扫描以下*本地*数据源：
+在私有模式下安装时，NetApp Data Classification 只能扫描来自同样位于本地站点的数据源的数据。目前，NetApp Data Classification 可以扫描以下*本地*数据源：
 
 * 本地ONTAP系统
 * 数据库模式
@@ -40,6 +40,8 @@ TIP: 对于本地 VMware vSphere 部署，Data Classification 支持简化的lin
 
 [[limitations]]
 == 限制
+
+在 Console 代理上部署 Data Classification 时，不支持将 Console 代理迁移到其他主机。如果需要在暗站点中的其他 Console 代理上使用 Classification，请在新主机上部署新的 Console 代理和 Data Classification 实例。
 
 大多数 Data Classification 功能在没有互联网访问权限的站点中部署时起作用。但是，某些需要访问互联网的功能不受支持，例如：
 

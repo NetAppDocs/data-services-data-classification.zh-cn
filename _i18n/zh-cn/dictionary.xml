@@ -358,8 +358,6 @@
   <block id="3d2322c36c5c8998bf0183ca389aa7b6" category="inline-link-macro">了解数据分类联系的端点</block>
   <block id="a889fab695578c45f1fd5da621fa33f8" category="paragraph">如果您有严格的网络要求，<block ref="a9a9ec7bd20cc97c95a6363402756430" category="inline-link-macro-rx"></block> 。</block>
   <block id="b1151aae9531d2f5e85d085e8878cea6" category="summary">如果您只是想快速找到问题的答案，此常见问题解答可以为您提供帮助。</block>
-  <block id="91d5470ff0de1d64ddb0c8c3bef0b246" category="section-title">NetApp Data Classification</block>
-  <block id="46e8d23cf6731fff45d8d2f8b0904245" category="paragraph">以下问题提供了对数据分类的一般了解。</block>
   <block id="5c96bb1e94b5c40e2b4c67e86da9035b" category="section-title">数据分类如何工作？</block>
   <block id="69f53784345b32a25fe734a19ae13310" category="inline-link-macro">详细了解数据分类的工作原理</block>
   <block id="2d1e0aad948d43deac89a802d5bce8f4" category="paragraph"><block ref="1bb3f55ec91d163a1822a0087bd5a3d8" category="inline-link-macro-rx"></block> 。</block>
@@ -381,8 +379,6 @@
   <block id="9be1f335c2ef769a400d78ab0a800b8e" category="paragraph">数据分类提供了广泛的搜索功能，可以轻松地在所有连接的源中搜索特定文件或数据。数据分类使用户能够进行比元数据所反映的更深入的搜索。它是一种与语言无关的服务，还可以读取文件并分析多种敏感数据类型，例如名称和 ID。例如，用户可以在结构化和非结构化数据存储中进行搜索，以查找可能从数据库泄露到用户文件的数据，从而违反公司政策。可以保存搜索结果以供日后使用，并且可以创建策略以设定的频率搜索并对结果采取行动。</block>
   <block id="2d31401a32265d70cbeabb4ea0f7860c" category="paragraph">一旦找到感兴趣的文件，就可以列出其特征，包括标签、系统帐户、存储桶、文件路径、类别（来自分类）、文件大小、上次修改、权限状态、重复、敏感度级别、个人数据、文件内的敏感数据类型、所有者、文件类型、文件大小、创建时间、文件哈希、数据是否分配给寻求其关注的人等等。可以使用过滤器来筛选出不相关的特征。</block>
   <block id="68faa01ab5309239b343d2b3e54dc3a4" category="paragraph">如果存在正确的权限，数据分类还具有基于角色的访问控制（RBAC），允许移动或删除文件。如果没有正确的权限，则可以将任务分配给组织中具有正确权限的人员。</block>
-  <block id="4a7a7a232bedccb0f30f31bc638aaa42" category="section-title">数据分类管理和隐私</block>
-  <block id="73fdef145c3e10f36c70c633eb4606e1" category="paragraph">以下问题提供了有关如何管理数据分类和隐私设置的信息。</block>
   <block id="f9aa497a2851d74385f2e2dda0f1ddcb" category="section-title">如何启用或禁用数据分类？</block>
   <block id="7d782479a41a3941b57cc7c2b60d318a" category="inline-link-macro">了解如何开始</block>
   <block id="3d3be971915024b4ad0e60e058739a86" category="paragraph">首先，您需要在控制台或本地系统中部署数据分类实例。实例运行后，您可以从“配置”选项卡或通过选择特定系统在现有系统、数据库和其他数据源上启用该服务。<block ref="4451df3e03c0287dcccf33a4f12d2a7c" category="inline-link-macro-rx"></block> 。</block>
@@ -395,7 +391,6 @@
   <block id="7d3c06dd12cabb9dbaf2d41b93d148c7" category="section-title">是否扫描了位于ONTAP卷上的快照？</block>
   <block id="8e7389a535a5e35114bc4c7ec1932b25" category="paragraph">否。数据分类不会扫描快照，因为其内容与卷中的内容相同。</block>
   <block id="ae64bece015f15eb39e95575c833f8d3" category="section-title">如果在ONTAP卷上启用了数据分层，会发生什么情况？</block>
-  <block id="1e99ed6a00e6ef3956359cd96c54b66c" category="section-title">源系统和数据类型的类型</block>
   <block id="9648ab08d5b3fccc9c9ca3160e445cda" category="paragraph">以下问题涉及可以扫描的存储类型以及扫描的数据类型。</block>
   <block id="d022b1f14ebf8b0b397ff02f8b6bfe78" category="section-title">在政府区域部署时有什么限制吗？</block>
   <block id="4d3be8fd66b76aeec012fb0eaaa79fb9" category="paragraph">当控制台代理部署在政府区域（AWS GovCloud、Azure Gov 或 Azure DoD）时，支持数据分类 - 也称为“受限模式”。</block>
@@ -408,7 +403,6 @@
   <block id="6585b5cb472c233a6aef35c2c6fa7acc" category="paragraph">数据分类扫描所有文件的类别和元数据洞察，并在仪表板的文件类型部分显示所有文件类型。</block>
   <block id="993d0cb387fd8414eea2cd1b17bc3b81" category="paragraph"><block ref="52b8cfc50608d81c1431f72921eeb174" prefix="" category="inline-code"></block></block>
   <block id="435a79cd362c0dbb62bbe01a17b51bb0" category="section-title">数据分类捕获哪些类型的数据和元数据？</block>
-  <block id="7a86e1b46f8a8bc6d38b11447af57092" category="list-text">*数据映射扫描（仅映射扫描）*：数据分类仅扫描元数据。这对于整体数据管理和治理、快速项目范围界定、大型地产和优先级排序很有用。数据映射基于元数据，被认为是一种*快速*扫描。</block>
   <block id="00fb8639b6c2826bd3fceaa0d36399d8" category="paragraph">快速扫描后，您可以生成数据映射报告。此报告概述了您公司数据源中存储的数据，以帮助您做出有关资源利用率、迁移、备份、安全性和合规性流程的决策。</block>
   <block id="59918b13530817c9008f5a24533dcfbc" category="paragraph">完整扫描后，您可以将许多附加数据分类功能应用于数据，例如在数据调查页面中查看和优化数据、在文件中搜索名称、复制、移动和删除源文件等。</block>
   <block id="b8ede2d0f0baf0dbbcd6b1caa3c24a82" category="inline-xref-macro">数据分类扫描的私人数据类别</block>
@@ -424,8 +418,6 @@
   <block id="b25aecb692661c1c8060adf882ed4516" category="paragraph">扫描结果存储在数据分类实例内的 Elasticsearch 中。</block>
   <block id="dbe9d1b278184da6355700a9d5f9c0e6" category="section-title">如何访问数据？</block>
   <block id="de491652d87ff33197b778d41661662b" category="paragraph">数据分类通过 API 调用访问存储在 Elasticsearch 中的数据，这些调用需要身份验证并使用 AES-128 加密。直接访问 Elasticsearch 需要 root 访问权限。</block>
-  <block id="1a068d00fba0764fe495dfcb9428ba33" category="section-title">许可证和费用</block>
-  <block id="932951e9e5366873284cc30eb367859d" category="paragraph">以下问题涉及使用数据分类的许可和成本。</block>
   <block id="28c3608afa2b72aee07c780935140c02" category="section-title">数据分类的费用是多少？</block>
   <block id="4072c646e5f8c87741c4ad81ebb2b7fd" category="paragraph">数据分类是NetApp Console的核心功能。沒有充電。</block>
   <block id="ca49763913aa3fd847f79592e037b62c" category="section-title">控制台代理部署</block>
@@ -434,7 +426,6 @@
   <block id="cec155912a2ab722f7c2cf854b71ac8c" category="paragraph">控制台代理是在您的云帐户或本地的计算实例上运行的软件，它使NetApp Console能够安全地管理云资源。您必须部署控制台代理才能使用数据分类。</block>
   <block id="315a4734119ef2ab25e03ee01718971d" category="section-title">控制台代理需要安装在哪里？</block>
   <block id="07bffd39dd72da3f20260b9a6907adc1" category="list-text">对于 AWS 中的Cloud Volumes ONTAP或Amazon FSx for ONTAP：控制台代理位于 AWS 中。</block>
-  <block id="288ed4c5031b1ff115f43b30ece3261f" category="list-text">对于 Azure 或Azure NetApp Files中的Cloud Volumes ONTAP ：控制台代理位于 Azure 中。</block>
   <block id="bcdb2f393c3c29bc329a8b2e81ff4d7b" category="list-text">对于 GCP 中的Cloud Volumes ONTAP ：控制台代理位于 GCP 中。</block>
   <block id="5b048c185021991afc29c7cbfc99edd1" category="list-text">对于本地ONTAP系统：控制台代理位于本地。</block>
   <block id="4499f4b8ecc24cd40dec3cac40d24ffb" category="inline-link">多个控制台代理</block>
@@ -1772,7 +1763,6 @@
   <block id="10fd66f5b4802aee3a88de2a537a57b4" category="list-text">已用容量</block>
   <block id="18de356008c3efffac62590fd7849509" category="list-text">文件数</block>
   <block id="50ec28434e3dc1b37a0577b6d3f9bfe6" category="list-text">文件创建</block>
-  <block id="cc7296b3deecc7ff6216732368393311" category="list-text">文件上次访问</block>
   <block id="a1870449a3811abcc8d02d43cec49cf2" category="list-text">文件上次修改时间</block>
   <block id="5752d1aca2fb066ca51eb98052561289" category="list-text">文件发现时间</block>
   <block id="d9dc47834e451d5a23b2dd5638b1310b" category="list-text">权限提取</block>
@@ -2407,7 +2397,6 @@
   <block id="c9d872b23d54864ab58551a55106a3db" category="section-title">2026 年 2 月 09 日</block>
   <block id="58c2f245ba9fee2040b80ea19d9ccd7c" category="inline-link-macro">了解 Console 代理和 Data Classification 的不同部署模式</block>
   <block id="9da1ffd588a2b7dde94c64757653a38a" category="paragraph"><block ref="cb90c21a9c44c9ac5d86b04e8dfb0fb3" category="inline-link-macro-rx"></block>。</block>
-  <block id="eb7c0a54a684e3bfabc7abd5ff6851ad" category="paragraph">在安装专用模式（有时称为"离线"或"暗"站点）时，Data Classification 只能扫描来自本地站点的数据源的数据。此时，Data Classification 可以扫描以下*本地*数据源：</block>
   <block id="318a375199576f5d44d9caad0d810341" category="paragraph">在私有模式下部署数据分类时，当前不支持扫描 Cloud Volumes ONTAP、Azure NetApp Files 或 FSx for ONTAP 账户。</block>
   <block id="15626ba7e1a3568f27f269f3c7356d0d" category="paragraph">大多数 Data Classification 功能在没有互联网访问权限的站点中部署时起作用。但是，某些需要访问互联网的功能不受支持，例如：</block>
   <block id="0a960471aa53e0935822c357979bce1b" category="list-text">为不同用户设置控制台角色（例如，Account Admin 或 Compliance Viewer）</block>
@@ -2417,13 +2406,11 @@
   <block id="1a243a611907b55cac593a5bf6f0a9ec" category="inline-link">升级 Console Agent</block>
   <block id="fdb6099e006d1e34e0980a93da741897" category="inline-xref">升级您的 Data Classification 软件</block>
   <block id="3e4fd25a05e07b0252f31d30edcacd17" category="paragraph">Console 代理和 Data Classification 都需要定期手动升级才能启用新功能。您可以在 Data Classification UI 页面底部看到 Data Classification 版本。检查<block ref="579336e4b6257d4241fed022ac54ce8d" category="inline-link-macro-rx"></block>以查看每个版本中的新功能以及是否需要这些功能。然后，您可以按照步骤<block ref="e2b645201e21346aaf6e5246ac969b73" category="inline-link-rx"></block>和<block ref="c988b03c9911268b8d73909a35d7a951" category="inline-xref-macro-rx"></block>。</block>
-  <block id="1650bbddb7d8507c1c48c3366a8f1877" category="paragraph-title"><block ref="58f667aaf05f87159670e12bd9bc076b" category="inline-image-macro-rx" type="image"></block> 安装 Console 代理</block>
   <block id="391fba57e5d1e9f418e7be128128ea0a" category="inline-link">部署 Console 代理</block>
   <block id="0a096664cfec97158e212b2370589415" category="paragraph">如果尚未在私有模式下安装 Console 代理，请立即<block ref="df3c65bd07ffd8c7904c50b763efcb23" category="inline-link-rx"></block>在 Linux 主机上安装。</block>
   <block id="d865ed11a69cb30e8cfd495464fbf2af" category="paragraph-title"><block ref="54f425ce8d89f4ed6b8a546561af5d60" category="inline-image-macro-rx" type="image"></block> 审阅数据分类先决条件</block>
   <block id="c809d3c5d7781a451f25cc2cfea66167" category="paragraph">请确保您的 Linux 系统符合<block ref="2d54aecca24274aa47c2fb620cd7d497" category="inline-xref-macro-rx"></block>，已安装所有必需的软件，并且您的脱机环境符合要求的<block ref="f3782c1c0d192695b13bd06d4ac05496" category="inline-xref-macro-rx"></block>。</block>
   <block id="a036c0c3c25c9be40fc8f6846935a644" category="paragraph">从 NetApp Support Site 下载数据分类软件，并将安装程序文件复制到您计划使用的 Linux 主机。然后启动安装向导，并按照提示部署数据分类实例。</block>
-  <block id="0306d61e47aa894322ab0c0132696cc8" category="section-title">安装 Console 代理</block>
   <block id="3a55e7058305278fe68706cba0a3bcf2" category="paragraph">如果您尚未在离线站点的 Linux 主机上以私有模式安装 Console 代理，请<block ref="df3c65bd07ffd8c7904c50b763efcb23" category="inline-link-rx"></block>。</block>
   <block id="5a35c7694b8f3829307dcde4ac0f06a9" category="paragraph">Data Classification 软件必须在满足特定操作系统要求、RAM 要求、软件要求等的主机上运行。</block>
   <block id="277cf494e8db0b6717cad837b1ae46e3" category="section-title">验证 Console 和数据分类的先决条件</block>
@@ -2679,7 +2666,6 @@
   <block id="5ab7b3af0a0e193e3b83ae51e966dbce" category="inline-link-macro">了解映射和分类扫描之间的区别</block>
   <block id="02614bcf82c61a4fbe02e60329718d62" category="paragraph">在最初添加新的数据源时，您还可以选择仅执行映射扫描或完全扫描。映射可以非常快速地在您的数据源上完成，因为它不会访问文件内部的数据。<block ref="3ab547d3f21adb58594a31c5258e2654" category="inline-link-macro-rx"></block>.</block>
   <block id="0d3599d119195f22defab144ac7686d8" category="paragraph">当 Data Classification 使用仅映射扫描扫描将冷数据分层到对象存储的卷时，它会扫描所有数据--本地磁盘上的数据和分层到对象存储的冷数据。对于实施分层的非 NetApp 产品也是如此。</block>
-  <block id="9a359b7272907e979fce955c43bd3550" category="list-text">*数据分类深度扫描（全扫描）*：Data Classification 在整个环境中使用标准协议和只读权限扫描数据。选定文件会被打开并扫描，以查找与业务相关的敏感数据、私人信息和与勒索软件相关的问题。</block>
   <block id="4029bdbd0165ca9b5362505519c89547" category="list-text">选择"查看所有权限"按钮时，您可以看到每个文件和目录的 <block ref="3e9bb1533fcbed587af1c2c23ff12e21" category="inline-link-macro-rx"></block>。</block>
   <block id="574b787aab93bac5079f73578cff6c98" category="list-text">切换到 **Settings** 选项卡。</block>
   <block id="b4352027819780d4fc48b27e58c89b72" category="list-text">在 Active Directory 标题中，选择**添加**。</block>
@@ -2844,7 +2830,6 @@
   <block id="e7403f206495eaa7a8b4ad8b82d44847" category="paragraph">如果您还没有 Console 代理，请在云提供商中创建 Console 代理。请参阅<block ref="b2c450c7df7c979218a1429cc503ab8d" category="inline-link-rx"></block>或<block ref="7691630da4595c7d76220391074f5afa" category="inline-link-rx"></block>，或<block ref="8606c10a78408f0e631fb74a4fa73403" category="inline-link-rx"></block>。在大多数情况下，您可能在尝试激活 Data Classification 之前已经设置了 Console 代理，因为大多数<block ref="5a10f16ec2dbaf433a4be955405143be" category="inline-link-rx"></block>，但在某些情况下，您需要立即进行设置。</block>
   <block id="2024235cc750e8a78398d856645b6221" category="paragraph">在某些情况下，必须使用部署在特定云提供商中的控制台代理：</block>
   <block id="8be6fc274612dd95c5c61096d76101f7" category="doc">在专用模式下在 Linux 主机上安装 NetApp Data Classification</block>
-  <block id="f986d80be616be392eef42e61eaa03f3" category="paragraph">使用“私有模式”在无互联网访问的本地站点中的 Linux 主机上安装 NetApp Data Classification。此部署使用安装脚本，并使 Data Classification 实例与 NetApp Console SaaS 层保持断开连接，从而允许您在隔离的环境中扫描本地数据源。</block>
   <block id="52cc6c5c5119ce23df5222266c788298" category="paragraph">数据分类安装脚本检查系统和环境是否满足所需的先决条件。如果是，则开始安装。如果您想独立于运行数据分类安装来验证先决条件，则可以下载一个单独的软件包，该软件包仅测试先决条件。<block ref="73a6280d3a4870acf61b76881089c551" category="inline-link-macro-rx"></block>。</block>
   <block id="65f8261465925974e48975862e4b3526" category="paragraph">使用预先验证的 Open Virtual Appliance (OVA) （一种可简化安装和操作的托管包）在本地 VMware vSphere 环境中部署 NetApp Data Classification。</block>
   <block id="408d01175a02c0b79ef407289a1d2244" category="list-text">打开 vSphere 客户端。右键单击目标集群或主机，然后选择 *Deploy OVF Template* &gt; *Create VM from OVA*。</block>
@@ -2875,4 +2860,20 @@
   <block id="a482ccaec906fdea018c252d7b469289" category="paragraph">包含个人或敏感个人信息的文件，最近一次修改时间超过七年</block>
   <block id="750f1f9e452fdbe4031761e5c11be5fd" category="paragraph">超过三年未被访问的文件</block>
   <block id="97717d7dfa17c00b3d260b7c4e76dca4" category="paragraph">包含个人数据标识符的文件或数据库列，包括身份证件号码、税号、驾驶执照号码、医疗 ID 或护照号码</block>
+  <block id="aac4e2f0b9cd012a3e7cd42bb201c04a" category="section-title">数据分类基础知识</block>
+  <block id="55a6f2bbfb71a03a8e09a07f24a58d12" category="list-text">对于 Azure 或 Azure NetApp Files 中的 Cloud Volumes ONTAP：Console agent 位于 Azure 中。</block>
+  <block id="489072d67dfc54145ece46785f09270c" category="paragraph-title">我可以将 Console 代理或 NetApp Data Classification 实例迁移到非公开站点部署中的其他主机吗？</block>
+  <block id="2bb582bce9724f3e0434030873deb300" category="paragraph">否。在 Console 代理上部署 Data Classification 时，不支持将 Console 代理迁移到其他主机。如果需要在暗站点中的其他 Console 代理上进行 Classification，请在新主机上部署新的 Console 代理和 Data Classification 实例。</block>
+  <block id="50cd194d2bcd6780d11151849819e983" category="section-title">数据分类管理</block>
+  <block id="3408e3f8292083a29e32f660b42f82d5" category="paragraph">以下问题提供了有关如何管理 NetApp Data Classification 的信息。</block>
+  <block id="1043813bb181c8e39242e3e14019b739" category="section-title">源系统和数据类型</block>
+  <block id="d5ca92a08491d72ffb0fca19f2f5470e" category="list-text">*仅映射扫描*：NetApp Data Classification 仅扫描元数据。这对于整体数据管理和治理、快速项目范围界定、超大规模资产以及优先级排序非常有用。数据映射基于元数据，被视为*快速*扫描。</block>
+  <block id="1147c7664f8a8cf1767b978acdd69446" category="list-text">*完全扫描*：NetApp Data Classification 在整个环境中使用标准协议和只读权限扫描数据。选定文件将被打开并扫描，以查找与业务相关的敏感数据、私人信息和与勒索软件相关的问题。</block>
+  <block id="e28dafe26ab29c32d4d8c5fd325bbbc3" category="section-title">隐私和数据访问</block>
+  <block id="e1866edff45a3209960a0641d82f44d2" category="paragraph">以下问题与 NetApp Data Classification 处理私有数据和数据访问有关。</block>
+  <block id="9da5a16eea29ebfd17fa84c30d1d0b74" category="paragraph">使用_私有模式_在没有互联网访问权限的本地站点（也称为离线安装或暗站点）的 Linux 主机上安装 NetApp Data Classification。此部署使用安装脚本，并保持 Data Classification 实例与 NetApp Console SaaS 层断开连接，允许您在隔离环境中扫描本地数据源。</block>
+  <block id="8ed7a7d677867187b11d0e61dd946195" category="paragraph">在私有模式下安装时，NetApp Data Classification 只能扫描来自同样位于本地站点的数据源的数据。目前，NetApp Data Classification 可以扫描以下*本地*数据源：</block>
+  <block id="8d5d5a08f12c930e753c9a1de97232bb" category="paragraph">在 Console 代理上部署 Data Classification 时，不支持将 Console 代理迁移到其他主机。如果需要在暗站点中的其他 Console 代理上使用 Classification，请在新主机上部署新的 Console 代理和 Data Classification 实例。</block>
+  <block id="67a8305e7a676d49ebcd08df6486f951" category="paragraph-title"><block ref="58f667aaf05f87159670e12bd9bc076b" category="inline-image-macro-rx" type="image"></block> 安装 Console 代理</block>
+  <block id="081129414efd59217ae2e9d0e25d133f" category="section-title">安装 Console 代理</block>
 </blocks>

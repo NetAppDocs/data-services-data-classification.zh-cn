@@ -792,7 +792,7 @@ BlueXP classification已将其针对 Microsoft Azure 和 Google Cloud Platform (
 * 文件数
 * 文件大小
 * 文件创建
-* 文件上次访问
+* 文件上次访问时间
 * 文件上次修改时间
 * 文件发现时间
 * 权限提取
