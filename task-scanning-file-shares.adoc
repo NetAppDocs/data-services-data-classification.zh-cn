@@ -81,10 +81,10 @@ image:add-shares.png["添加共享模式的屏幕截图，显示了选择协议�
 
 
 
-NOTE: 系统概述页面具有默认情况下禁用的 *Scan without write permissions* 选项。如果 Data Classification 没有相应的权限，它将不会扫描文件，因为 Data Classification 无法将"上次访问时间"还原为原始时间戳。+ 您可以使用 *Scan without write permissions* 选项覆盖此设置。要了解有关此选项的详细信息，请参阅 link:reference-collected-metadata.html#last-accessed-time-timestamp["从数据分类中的数据源收集的元数据"]。
+NOTE: 系统概述页面具有默认情况下禁用的 *Scan without write permissions* 选项。如果 Data Classification 没有相应的权限，它将不会扫描文件，因为 Data Classification 无法将"上次访问时间"还原为原始时间戳。+ 您可以使用 *Scan without write permissions* 选项覆盖此设置。要了解有关此选项的详细信息，请参阅 link:reference-collected-metadata.html#last-accessed-time["从数据分类中的数据源收集的元数据"]。
 
 .结果
-数据分类开始扫描您添加的文件共享中的文件。你可以xref:#track-the-scanning-progress[跟踪扫描进度]并在**仪表板**中查看扫描结果。
+数据分类开始扫描您添加的文件共享中的文件。您可以<<跟踪扫描进度>>在 **仪表板**中查看扫描结果。
 
 
 NOTE: 如果对于使用 Kerberos 身份验证的 CIFS 配置的扫描未成功完成，请检查**配置**选项卡中是否存在错误。
@@ -152,7 +152,7 @@ image:add-shares.png["添加共享模式的屏幕截图，显示了选择协议�
 
 您可以随时从配置菜单开始或停止对任何系统的扫描。您还可以将扫描从仅映射扫描切换为完全扫描，反之亦然。
 
-默认情况下，*无写入权限扫描*选项处于禁用状态。这意味着，如果 Data Classification 没有适当的写入权限，系统将不会扫描文件，因为 Data Classification 无法将"上次访问时间"还原为原始时间戳。如果您的系统可以容忍上次访问时间被修改，请选择此选项。link:reference-collected-metadata.html#last-accessed-time-timestamp["了解更多"^]。
+默认情况下，*无写入权限扫描*选项处于禁用状态。这意味着，如果 Data Classification 没有适当的写入权限，系统将不会扫描文件，因为 Data Classification 无法将"上次访问时间"还原为原始时间戳。如果您的系统可以容忍上次访问时间被修改，请选择此选项。link:reference-collected-metadata.html#last-accessed-time["了解更多"^]。
 
 
 NOTE: 仅当您为所有卷启用了扫描时，添加到系统中的新卷才会自动被扫描。如果您仅在某些卷上启用了扫描，则必须在新添加的卷上手动启用扫描。

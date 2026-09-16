@@ -1685,7 +1685,6 @@
   <block id="17ac351ddbea073b035b83b540983f6f" category="list-text">确认对话框显示已添加的共享数量。</block>
   <block id="7dddb69b6a0edfdc36d8b02a6d9df2ce" category="inline-link-macro">从数据分类中的数据源收集的元数据</block>
   <block id="6fd2d8d813fca5453b27470ce0140b6e" category="inline-xref-macro">跟踪扫描进度</block>
-  <block id="449d5e7cbe79f73cd89251e014e63c5d" category="paragraph">数据分类开始扫描您添加的文件共享中的文件。你可以<block ref="49703064e6182ae52c2dba4f03d70acb" category="inline-xref-macro-rx"></block>并在**仪表板**中查看扫描结果。</block>
   <block id="20a9fbab57f89c185c5017371353fc11" category="admonition">如果对于使用 Kerberos 身份验证的 CIFS 配置的扫描未成功完成，请检查**配置**选项卡中是否存在错误。</block>
   <block id="e2d60b9b5e0846af58489521d58499d3" category="section-title">编辑文件共享组</block>
   <block id="199ff00c8f3fbd1675f230538f44f442" category="paragraph">创建文件共享组后，您可以编辑 CIFS 协议或添加和删除文件共享。</block>
@@ -2763,7 +2762,6 @@
   <block id="7bcb97cafb36c44f084efcbc1c5be830" category="paragraph"><block ref="7bcb97cafb36c44f084efcbc1c5be830" category="inline-image-macro-rx" type="image"></block></block>
   <block id="8cdefa787a746da6737b670208407756" category="list-text">默认情况下，如果 Data Classification 在 CIFS 中没有写属性权限，或者在 NFS 中没有写权限，系统将不会扫描卷中的文件，因为 Data Classification 无法将"上次访问时间"还原为原始时间戳。如果您不在乎上次访问时间是否重置，请选择 *Or select scanning type for each volume*。生成的页面有一个您可以启用的设置，以便 Data Classification 将扫描卷，而不管其权限如何。</block>
   <block id="48d7af530cc27d49af5ade8fe42c3203" category="list-text">Data Classification 无法从 7-Mode 系统中提取权限或"上次访问时间"。</block>
-  <block id="d286f8a3091b047a9ce2123e0d54cc64" category="admonition">系统概述页面具有默认情况下禁用的 *Scan without write permissions* 选项。如果 Data Classification 没有相应的权限，它将不会扫描文件，因为 Data Classification 无法将"上次访问时间"还原为原始时间戳。+ 您可以使用 *Scan without write permissions* 选项覆盖此设置。要了解有关此选项的详细信息，请参阅 <block ref="475bb2fa4f19f7292416b967e8d92ecb" category="inline-link-macro-rx"></block>。</block>
   <block id="308857218552b597ea9cae644ef5a86a" category="admonition">Data Classification 安装程序保留 UID 4321 和 GID 4321。在开始安装之前，请确保主机上未使用 UID 4321 和 GID 4321。如果它们正在使用中，安装将失败，并显示"invalid user"错误消息。</block>
   <block id="7a6e24dc300a73a85d44ed828d28c3db" category="paragraph">数据分类是 NetApp Console 核心功能的一部分。您无需从云市场部署数据分类。</block>
   <block id="e99dacbe5fb8f13a88a038ccac0ae040" category="section-title">如果我在扫描期间重新启动虚拟机，会对扫描产生什么影响？</block>
@@ -2788,7 +2786,6 @@
   <block id="f011267af7448f5cee47e71e75b30301" category="paragraph">在调查仪表板上筛选数据以发现节省空间和成本的机会时，您可以删除这些文件。您只能删除非结构化文件。</block>
   <block id="83acebb976e3ef6ea0b5028ba9f6ec61" category="paragraph">+ 若要确保数据分类扫描不会更改文件的"上次访问时间"，请在 CIFS 中为 Active Directory 用户配置写入属性权限，或在 NFS 中配置写入权限。如果可能，请将 Active Directory 用户配置为组织中对所有文件具有权限的父组的一部分。</block>
   <block id="820ccacca4d9b319f70ac3b2d6a554d0" category="paragraph">您可以随时从配置菜单开始或停止对任何系统的扫描。您还可以将扫描从仅映射扫描切换为完全扫描，反之亦然。</block>
-  <block id="d924df34155c96f7b69a4670206f2357" category="paragraph">默认情况下，*无写入权限扫描*选项处于禁用状态。这意味着，如果 Data Classification 没有适当的写入权限，系统将不会扫描文件，因为 Data Classification 无法将"上次访问时间"还原为原始时间戳。如果您的系统可以容忍上次访问时间被修改，请选择此选项。<block ref="916573eea998ab8bbc3e4ef591a53b7d" category="inline-link-macro-rx"></block>。</block>
   <block id="c95d86ab5258661f46b408abab24b335" category="admonition">仅当您为所有卷启用了扫描时，添加到系统中的新卷才会自动被扫描。如果您仅在某些卷上启用了扫描，则必须在新添加的卷上手动启用扫描。</block>
   <block id="533019dd2d13b284e4074d5fc5486981" category="list-text">Data Classification 必须在专用主机上。该主机不能与其他应用程序或第三方软件（如防病毒软件）共享。</block>
   <block id="6f8540c98f414e05fe3d89ecd544ad3c" category="list-text">*Red Hat Subscription Management*：主机必须在 Red Hat Subscription Management 中注册。如果未注册，则系统无法在安装过程中访问存储库以更新所需的第三方软件。</block>
@@ -2876,4 +2873,9 @@
   <block id="8d5d5a08f12c930e753c9a1de97232bb" category="paragraph">在 Console 代理上部署 Data Classification 时，不支持将 Console 代理迁移到其他主机。如果需要在暗站点中的其他 Console 代理上使用 Classification，请在新主机上部署新的 Console 代理和 Data Classification 实例。</block>
   <block id="67a8305e7a676d49ebcd08df6486f951" category="paragraph-title"><block ref="58f667aaf05f87159670e12bd9bc076b" category="inline-image-macro-rx" type="image"></block> 安装 Console 代理</block>
   <block id="081129414efd59217ae2e9d0e25d133f" category="section-title">安装 Console 代理</block>
+  <block id="6b5142975d1a9ae313680c5d4d9ebc84" category="paragraph">默认情况下，*无写入权限扫描*选项处于禁用状态。这意味着，如果 Data Classification 没有适当的写入权限，系统将不会扫描文件，因为 Data Classification 无法将"上次访问时间"还原为原始时间戳。如果您的系统可以容忍上次访问时间被修改，请选择此选项。<block ref="dc5dc6a34f4d93f63278e3178de9dfbf" category="inline-link-macro-rx"></block>。</block>
+  <block id="c83ea6ee515e995e19ee9c47217b48c5" category="admonition">系统概述页面具有默认情况下禁用的 *Scan without write permissions* 选项。如果 Data Classification 没有相应的权限，它将不会扫描文件，因为 Data Classification 无法将"上次访问时间"还原为原始时间戳。+ 您可以使用 *Scan without write permissions* 选项覆盖此设置。要了解有关此选项的详细信息，请参阅 <block ref="dafafd90d969cb1149320df4921f9837" category="inline-link-macro-rx"></block>。</block>
+  <block id="2cc407af9cea07161223fabe8016e6de" category="paragraph">数据分类开始扫描您添加的文件共享中的文件。您可以<block ref="f6f8ee4d6f4e6f825c36ff6c3e10d87d" category="inline-xref-macro-rx"></block>在 **仪表板**中查看扫描结果。</block>
+  <block id="9d26347bf9049c082d482aa87b79d702" category="section-title">2026年9月16日</block>
+  <block id="119694a90256d7f33a7bdbec2bee8755" category="paragraph">*版本 1.57*</block>
 </blocks>
