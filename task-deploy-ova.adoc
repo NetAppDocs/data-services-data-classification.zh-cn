@@ -48,6 +48,10 @@ summary: 'NetApp Data Classification 支持使用 Open Virtual Appliance (OVA) �
 
 | `DataClassification-<version>-XL.ova` | 大型生产工作负载：32 个 CPU、128 GB RAM、1 TB 磁盘 | 5 亿个文件 
 |===
++
+
+NOTE: OVA 文件是基础映像，不与特定的 Data Classification 版本绑定。NetApp 支持站点上提供了多个 OVA 版本，其中任何一个都可用于部署设备。在 <<安装 Data Classification,下一节>> 中的 OVA 之上安装所需的 Data Classification 版本。您不需要与您的 Data Classification 版本相匹配的 OVA 版本。
+
 . 打开 vSphere 客户端。右键单击目标集群或主机，然后选择 *Deploy OVF Template* > *Create VM from OVA*。
 . 上传您在第一步中下载的 OVA 文件。
 . 指定 *VM 名称* 和目标数据中心、主机或集群和数据存储库。
@@ -78,12 +82,14 @@ NOTE: 密码用于 root 访问、SSH 访问和系统管理。请安全存储密�
 [[install-data-classification]]
 == 安装 Data Classification
 
+
+NOTE: 您下载的安装程序版本决定了在设备上运行的 Data Classification 版本。与 OVA 不同，安装程序版本很重要。下载要使用的 Data Classification 版本的安装程序。
+
 . 从 link:https://mysupport.netapp.com/site/products/all/details/cloud-data-sense/downloads-tab/["NetApp 支持站点"^] 下载 Data Classification 软件。
 +
-选择名为 *DATASENSE-INSTALLER-<version>.tar.gz* 的文件。
+选择名为 *DATASENSE-INSTALLER-<version>.tar.gz* 的文件，确认您已选择适当的版本。在 link:whats-new.html["发行说明"] 中查看最新版本。
 
-. 通过运行  `tar -xzf DATASENSE-INSTALLER-<version>.tar.gz` 在 VM 主机上提取安装程序存档。
-. 在主机上提取安装程序存档。
+. 在主机上提取安装程序存档： `tar -xzf DATASENSE-INSTALLER-<version>.tar.gz`。
 . 在控制台中，选择*治理>分类*。
 . 选择 *Deploy Classification*。
 +

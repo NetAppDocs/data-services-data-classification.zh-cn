@@ -2594,7 +2594,6 @@
   <block id="2c6b86d7e99472d3dc260c2363c69efa" category="list-text">部署完成后，打开 VM。</block>
   <block id="7020b99b4452945edfa566eb18678316" category="section-title">安装 Data Classification</block>
   <block id="f1cbf08f5744cd499f0689de8053c832" category="list-text">从 <block ref="1853466d175c8da4cfe77a84a98fc767" category="inline-link-macro-rx"></block> 下载 Data Classification 软件。</block>
-  <block id="6cac65ee9c5b85cb06427233e5bdb208" category="paragraph">选择名为 *DATASENSE-INSTALLER-&lt;version&gt;.tar.gz* 的文件。</block>
   <block id="4d4bda9c294a00ba7df9db822f19e797" category="list-text">选择 *Deploy Classification*。</block>
   <block id="b49d72dce505eca7dd3d8a331d97211c" category="list-text">运行生成的安装命令以完成安装并向组织注册系统。</block>
   <block id="30dabb33051152f55606045c5b5163f8" category="section-title">本地安装脚本</block>
@@ -2830,8 +2829,6 @@
   <block id="52cc6c5c5119ce23df5222266c788298" category="paragraph">数据分类安装脚本检查系统和环境是否满足所需的先决条件。如果是，则开始安装。如果您想独立于运行数据分类安装来验证先决条件，则可以下载一个单独的软件包，该软件包仅测试先决条件。<block ref="73a6280d3a4870acf61b76881089c551" category="inline-link-macro-rx"></block>。</block>
   <block id="65f8261465925974e48975862e4b3526" category="paragraph">使用预先验证的 Open Virtual Appliance (OVA) （一种可简化安装和操作的托管包）在本地 VMware vSphere 环境中部署 NetApp Data Classification。</block>
   <block id="408d01175a02c0b79ef407289a1d2244" category="list-text">打开 vSphere 客户端。右键单击目标集群或主机，然后选择 *Deploy OVF Template* &gt; *Create VM from OVA*。</block>
-  <block id="f4bc6166e7df940fd2d75df3d3224895" category="list-text">通过运行 <block ref="074de13e1cbe978eb55769428ed6d266" prefix=" " category="inline-code"></block> 在 VM 主机上提取安装程序存档。</block>
-  <block id="40bd417b10a370fe4b3217e008ed97af" category="list-text">在主机上提取安装程序存档。</block>
   <block id="56d16acd0e3bc0d5c59016cbba576fbd" category="list-text">为实例类型选择适当的*部署*选项：云或本地。</block>
   <block id="51b7b19fce3b6bb7307e430297627254" category="list-text">出现 _Deploy Data Classification On Premises_ 对话框。将提供的命令（例如<block ref="a402a6c8a10b4c24d7596599c6dfb7db" prefix=" " category="inline-code"></block>）复制到文本文件以供日后使用。选择 *Close* 以关闭对话框。</block>
   <block id="44ff83113f1a40ebb141ea0894346f8e" category="list-text">使用 SSH 以管理员用户身份连接到 OVA 设备。</block>
@@ -2876,6 +2873,10 @@
   <block id="6b5142975d1a9ae313680c5d4d9ebc84" category="paragraph">默认情况下，*无写入权限扫描*选项处于禁用状态。这意味着，如果 Data Classification 没有适当的写入权限，系统将不会扫描文件，因为 Data Classification 无法将"上次访问时间"还原为原始时间戳。如果您的系统可以容忍上次访问时间被修改，请选择此选项。<block ref="dc5dc6a34f4d93f63278e3178de9dfbf" category="inline-link-macro-rx"></block>。</block>
   <block id="c83ea6ee515e995e19ee9c47217b48c5" category="admonition">系统概述页面具有默认情况下禁用的 *Scan without write permissions* 选项。如果 Data Classification 没有相应的权限，它将不会扫描文件，因为 Data Classification 无法将"上次访问时间"还原为原始时间戳。+ 您可以使用 *Scan without write permissions* 选项覆盖此设置。要了解有关此选项的详细信息，请参阅 <block ref="dafafd90d969cb1149320df4921f9837" category="inline-link-macro-rx"></block>。</block>
   <block id="2cc407af9cea07161223fabe8016e6de" category="paragraph">数据分类开始扫描您添加的文件共享中的文件。您可以<block ref="f6f8ee4d6f4e6f825c36ff6c3e10d87d" category="inline-xref-macro-rx"></block>在 **仪表板**中查看扫描结果。</block>
-  <block id="9d26347bf9049c082d482aa87b79d702" category="section-title">2026年9月16日</block>
-  <block id="119694a90256d7f33a7bdbec2bee8755" category="paragraph">*版本 1.57*</block>
+  <block id="cbad356d2a2c08e20ea2766c2d78305f" category="inline-xref">下一节</block>
+  <block id="d3661928ac94155d9af8b9588602606a" category="admonition">OVA 文件是基础映像，不与特定的 Data Classification 版本绑定。NetApp 支持站点上提供了多个 OVA 版本，其中任何一个都可用于部署设备。在 <block ref="cc63dda17851968fa834d28d198fa758" category="inline-xref-macro-rx"></block> 中的 OVA 之上安装所需的 Data Classification 版本。您不需要与您的 Data Classification 版本相匹配的 OVA 版本。</block>
+  <block id="cf71fd1d20fc4d05c1d49a308d1652a4" category="admonition">您下载的安装程序版本决定了在设备上运行的 Data Classification 版本。与 OVA 不同，安装程序版本很重要。下载要使用的 Data Classification 版本的安装程序。</block>
+  <block id="e31839b826a7cabea3b4dd340a10c5f6" category="inline-link-macro">发行说明</block>
+  <block id="31ea2cee1aa13d2744efce0d61094122" category="paragraph">选择名为 *DATASENSE-INSTALLER-&lt;version&gt;.tar.gz* 的文件，确认您已选择适当的版本。在 <block ref="f08bf23b5fb2866e10784388c02bd637" category="inline-link-macro-rx"></block> 中查看最新版本。</block>
+  <block id="26a834f02973c22b12d831ddd70ef359" category="list-text">在主机上提取安装程序存档：<block ref="074de13e1cbe978eb55769428ed6d266" prefix=" " category="inline-code"></block>。</block>
 </blocks>
